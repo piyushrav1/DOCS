@@ -7,6 +7,7 @@ difficulty: "Beginner"
 priority: "🟢 Essential"
 estimated_hours: "24"
 prerequisites: "None (absolute beginner friendly)"
+depends_on: []
 learning_outcomes:
   - "Understand how physical hardware (CPU, RAM, storage) executes instructions."
   - "Convert fluently between binary, decimal, and hexadecimal representations."
@@ -41,7 +42,7 @@ learning_outcomes:
 - **Estimated Duration:** 24 Hours (~2 weeks at 2 hrs/day, 6 days/week)
 - **Recommended Study Hours/Day:** 1.5–2 hours/day
 - **Prerequisites:** None (absolute beginner friendly)
-- **Parallelizable With:** Phase 1 (environment setup)
+- **Parallelizable With:** —
 
 ### Learning Objectives
 - Understand how physical hardware (CPU, RAM, storage) executes instructions.
@@ -120,6 +121,7 @@ learning_outcomes:
 ### Recommended Resources & Methodology
 - **Resources:** *CS50x* (Week 0–1, free), *Teach Yourself Computer Science* overview, *LearnCpp* Chapter 0.
 - **Methodology:** 60% conceptual reading & diagramming, 30% pen-and-paper drills, 10% terminal practice.
+
 ---
 
 ← Start | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 1 →](./01-cpp-introduction.md)

@@ -122,3 +122,40 @@ All 12 specialization tracks are technically relevant, well-scoped (90–120h ea
 
 *Awaiting your approval before applying any edits to the source curriculum files (`CPP-Complete-Roadmap.md`, `phases/*.md`, or `specializations/*.md`).*
 
+---
+
+## 9. Resolution Status Appendix (Added in v1.1.0 Refinement)
+
+All 27 audit findings from Sections 2–7 above have been tracked and addressed while preserving the original audit record intact above.
+
+| Audit ID | Severity | Status | Evidence (Files & Sections Updated) |
+|---|---|---|---|
+| **D-01** | Critical | **Resolved** | `CPP-Complete-Roadmap.md` (`8.2`, `15.3`), `phases/08-intermediate-cpp-features.md` (`p08-t02`), `phases/15-exception-handling.md` (`p15-t03`) |
+| **D-02** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`1.2`, `6.4`, `20`), `phases/01-cpp-introduction.md`, `phases/06-pointers-memory-management.md` (`p06-t04`), `phases/20-debugging-testing-quality.md` |
+| **D-03** | High | **Resolved** | `CPP-Complete-Roadmap.md` (Master Table, Flowchart, `13`, `14`), `phases/13-templates-generic-programming.md`, `phases/14-advanced-memory-management.md`, `README.md`, `assets/roadmap-overview.mmd` |
+| **D-04** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`4.4`), `phases/04-functions.md` (`p04-t04`) |
+| **T-01** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`11.5`), `phases/11-modern-cpp.md` (`p11-t05`) |
+| **T-02** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`5.2`), `phases/05-arrays-strings-data-handling.md` (`p05-t02`) |
+| **T-03** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`7.5`), `phases/07-object-oriented-programming.md` (`p07-t05`) |
+| **T-04** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`9.4`), `phases/09-standard-template-library.md` (`p09-t04`) |
+| **T-05** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`5.1`), `phases/05-arrays-strings-data-handling.md` (`p05-t01`) |
+| **T-06** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`17.5`, `Track 2`), `phases/17-multithreading-concurrency.md` (`p17-t05`), `specializations/embedded-systems.md` |
+| **T-07** | Low | **Resolved** | `CPP-Complete-Roadmap.md` (`5.3`, `11.3`), `phases/05-arrays-strings-data-handling.md`, `phases/11-modern-cpp.md` |
+| **M-01** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`7.3`), `phases/07-object-oriented-programming.md` (`p07-t03`) |
+| **M-02** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`15.2`, `20.1`), `phases/15-exception-handling.md` (`p15-t02`), `phases/20-debugging-testing-quality.md` (`p20-t01`) |
+| **M-03** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`9.6`), `phases/09-standard-template-library.md` (`p09-t06`) |
+| **M-04** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`17.2`), `phases/17-multithreading-concurrency.md` (`p17-t02`) |
+| **M-05** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`15.2`), `phases/15-exception-handling.md` (`p15-t02`) |
+| **M-06** | Low | **Resolved** | `CPP-Complete-Roadmap.md` (`21.4`), `phases/21-build-systems-toolchains.md` (`p21-t04`) |
+| **H-01** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`26.3`, `26.4` scoped to realistic 35h MVPs + post-MVP stretch), `phases/26-production-projects-portfolio.md` |
+| **H-02** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (Phase 10 revised 80h → 100h with `10.7`), `phases/10-data-structures-algorithms.md` |
+| **H-03** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (Study Distribution 5% → 10%–15% spaced revision), `CPP-Quick-Roadmap.md`, `README.md` |
+| **H-04** | Low | **Resolved** | `CPP-Complete-Roadmap.md` (Phase 20 revised 34h → 40h), `phases/20-debugging-testing-quality.md` |
+| **P-01** | High | **Resolved** | Dedicated mini-projects & completion criteria added to Phases 11, 13, 14, 15, 16, 19, 20, 21, 22, 24, 25 (`CPP-Complete-Roadmap.md` & `phases/*.md`) |
+| **P-02** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (Phase 27 footer), `phases/27-specialization-tracks.md` |
+| **S-01** | High | **Resolved** | `CPP-Complete-Roadmap.md` (`Track 2`), `specializations/embedded-systems.md` |
+| **S-02** | Medium | **Resolved** | `CPP-Complete-Roadmap.md` (`Track 3`), `specializations/game-development.md` |
+| **S-03** | Low | **Resolved** | `CPP-Complete-Roadmap.md` (`Track 4`), `specializations/competitive-programming.md` |
+| **S-04** | Low | **Resolved** | `CPP-Complete-Roadmap.md` (`Track 10`), `specializations/networking-backend.md` |
+
+

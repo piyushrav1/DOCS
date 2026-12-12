@@ -7,6 +7,7 @@ difficulty: "Advanced"
 priority: "🔵 Recommended"
 estimated_hours: "40"
 prerequisites: "Phase 16, Phase 17"
+depends_on: ["phase-16", "phase-17"]
 learning_outcomes:
   - "Understand TCP/IP, UDP, DNS, and client-server socket lifecycles."
   - "Build synchronous and asynchronous networked C++ applications using OS sockets and Asio / Boost.Asio."
@@ -40,7 +41,7 @@ learning_outcomes:
 - **Estimated Duration:** 40 Hours (~3.5 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 16, Phase 17
-- **Parallelizable With:** Phase 22
+- **Parallelizable With:** Phase 19, Phase 22, Phase 23, Phase 24
 
 ### Learning Objectives
 - Understand TCP/IP, UDP, DNS, and client-server socket lifecycles.
@@ -101,11 +102,12 @@ learning_outcomes:
 
 **Phase 18 Total:** 40 Hours
 
-### Learning Resources
-- See curated references for Phase 18 in [`CPP-Resources.md`](../CPP-Resources.md).
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Run the multi-client asynchronous TCP chat server (`18.4`) under concurrent clients with clean graceful shutdown, length-prefixed message framing, and zero ASan/TSan errors.
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 18 (`phase-18`).
+### Recommended Resources & Methodology
+- **Resources:** Standalone Asio / Boost.Asio documentation, Beej's Guide to Network Programming (socket concepts), gRPC C++ Quickstart.
+- **Methodology:** 20% protocol theory, 40% socket/Asio exercises, 25% async chat server project, 15% spaced revision.
 
 ---
 

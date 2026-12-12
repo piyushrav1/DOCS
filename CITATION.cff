@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this C++ curriculum in educational or open-source work, please cite it using the metadata below."
+title: "C++ Complete Learning Roadmap (Beginner to Expert)"
+version: "1.1.0-rc"
+date-released: "2026-12-12"
+authors:
+  - family-names: "Ravi"
+    given-names: "Piyush"
+repository-code: "https://github.com/piyushrav1/DOCS"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - cpp
+  - cplusplus
+  - cpp-roadmap
+  - learning-roadmap
+  - modern-cpp
+  - computer-science
+  - systems-programming
+  - data-structures
+  - algorithms
+

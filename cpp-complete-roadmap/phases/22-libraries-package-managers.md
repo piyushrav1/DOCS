@@ -5,8 +5,9 @@ title: "Libraries, Package Managers and Frameworks"
 stage: "5. Professional Engineering"
 difficulty: "Intermediate"
 priority: "🔵 Recommended"
-estimated_hours: "24"
+estimated_hours: "27"
 prerequisites: "Phase 21"
+depends_on: ["phase-21"]
 learning_outcomes:
   - "Manage third-party C++ dependencies cleanly using `vcpkg` and `Conan`."
   - "Know the C++ library ecosystem and **which specializations** require each library (never try to learn all of them)."
@@ -22,7 +23,7 @@ learning_outcomes:
 | **Stage** | 5. Professional Engineering |
 | **Difficulty** | Intermediate |
 | **Priority** | 🔵 Recommended |
-| **Estimated Hours** | 24 |
+| **Estimated Hours** | 27 |
 | **Prerequisites** | Phase 21 |
 
 ## Table of Contents
@@ -30,12 +31,13 @@ learning_outcomes:
 - [22.1 Package Managers: `vcpkg` & `Conan` — 8 Hours 🟢 Essential](#p22-t01) (`p22-t01`)
 - [22.2 Essential Everyday Libraries — 8 Hours 🔵 Recommended](#p22-t02) (`p22-t02`)
 - [22.3 Domain Ecosystem Orientation — 8 Hours ⚪ Optional](#p22-t03) (`p22-t03`)
+- [22.4 Phase 22 Mini-Project — 3 Hours 🔵 Recommended](#p22-t04) (`p22-t04`)
 
 ---
 
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 24 Hours (~2 weeks at 2 hrs/day)
+- **Estimated Duration:** 27 Hours (~2.3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 21
 - **Parallelizable With:** Phase 16, Phase 18
@@ -94,13 +96,28 @@ learning_outcomes:
 | `p22-t03-s01` | Evaluating & integrating 1–2 domain libraries via `vcpkg` | Practice | 8.0 |
 | — | **Topic Total** |  | **8.0** |
 
-**Phase 22 Total:** 24 Hours
+<a id="p22-t04"></a>
+#### 22.4 Phase 22 Mini-Project — 3 Hours 🔵 Recommended <!-- id: p22-t04 -->
+- [ ] **Mini-Project: *Cross-Platform CLI Tool Packaged with `vcpkg` & `Conan`***
+  - **Purpose:** Verify reproducible third-party dependency management without vendoring raw libraries.
+  - **Prerequisites:** Phase 22.1–22.3.
+  - **Required Features & Technical Concepts:** Build a JSON-to-formatted-report CLI utility using `fmt`, `spdlog`, and `nlohmann/json`, consuming dependencies via both `vcpkg.json` manifest mode and a `conanfile.txt` profile.
+  - **Expected Deliverable & Testing Criteria:** Clean out-of-source CMake build using `find_package()` with zero manual `-I`/`-L` paths.
+  - **Optional Extensions:** Integrate `GoogleTest` via the package manager and pin exact dependency versions.
 
-### Learning Resources
-- See curated references for Phase 22 in [`CPP-Resources.md`](../CPP-Resources.md).
+| ID | Subtopic | Type | Estimated Hours |
+|---|---|---|---|
+| `p22-t04-s01` | `vcpkg` & `Conan` packaged CLI tool build & verification | Project | 3.0 |
+| — | **Topic Total** |  | **3.0** |
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 22 (`phase-22`).
+**Phase 22 Total:** 27 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Consume and build at least 3 third-party C++ libraries cleanly via `vcpkg` manifest mode and `Conan` using `find_package()` in CMake, and justify which ecosystem libraries belong to which career tracks.
+
+### Recommended Resources & Methodology
+- **Resources:** `vcpkg.io`, `docs.conan.io`, `{fmt}`, `spdlog`, and `nlohmann/json` official documentation.
+- **Methodology:** 20% ecosystem orientation, 45% package-manager integration labs, 20% mini-project, 15% spaced revision.
 
 ---
 

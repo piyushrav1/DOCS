@@ -5,8 +5,9 @@ title: "Design Patterns and Software Engineering"
 stage: "4. Advanced C++"
 difficulty: "Advanced"
 priority: "🟣 Advanced"
-estimated_hours: "32"
+estimated_hours: "36"
 prerequisites: "Phase 12"
+depends_on: ["phase-12"]
 learning_outcomes:
   - "Implement classic and modern-C++ idiomatic design patterns without bloated Java-style boilerplate."
   - "Apply Pimpl, RAII, Dependency Injection, DRY, KISS, and YAGNI judiciously."
@@ -22,7 +23,7 @@ learning_outcomes:
 | **Stage** | 4. Advanced C++ |
 | **Difficulty** | Advanced |
 | **Priority** | 🟣 Advanced |
-| **Estimated Hours** | 32 |
+| **Estimated Hours** | 36 |
 | **Prerequisites** | Phase 12 |
 
 ## Table of Contents
@@ -31,15 +32,16 @@ learning_outcomes:
 - [24.2 Structural Patterns — 8 Hours 🟣 Advanced](#p24-t02) (`p24-t02`)
 - [24.3 Behavioral Patterns — 9 Hours 🟣 Advanced](#p24-t03) (`p24-t03`)
 - [24.4 Engineering Principles & Maintainability — 8 Hours 🔵 Recommended](#p24-t04) (`p24-t04`)
+- [24.5 Phase 24 Mini-Project — 4 Hours 🔵 Recommended](#p24-t05) (`p24-t05`)
 
 ---
 
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 32 Hours (~2.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 36 Hours (~3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 12
-- **Parallelizable With:** Phase 12
+- **Parallelizable With:** Phase 17, Phase 18, Phase 19, Phase 23
 
 ### Learning Objectives
 - Implement classic and modern-C++ idiomatic design patterns without bloated Java-style boilerplate.
@@ -86,13 +88,28 @@ learning_outcomes:
 | `p24-t04-s01` | API design, refactoring & code review exercises | Practice | 8.0 |
 | — | **Topic Total** |  | **8.0** |
 
-**Phase 24 Total:** 32 Hours
+<a id="p24-t05"></a>
+#### 24.5 Phase 24 Mini-Project — 4 Hours 🔵 Recommended <!-- id: p24-t05 -->
+- [ ] **Mini-Project: *Extensible Document/Canvas Engine with Undo/Redo & Pimpl Boundary***
+  - **Purpose:** Apply modern C++ creational, structural, and behavioral patterns without bloated inheritance hierarchies.
+  - **Prerequisites:** Phase 24.1–24.4.
+  - **Required Features & Technical Concepts:** Pimpl compilation firewall (`std::unique_ptr`), Command pattern undo/redo stack, Observer event notifications (`std::function`), and `std::variant` + `std::visit` Visitor dispatch.
+  - **Expected Deliverable & Testing Criteria:** Unit tests verifying undo/redo state transitions, observer callbacks, and clean header isolation.
+  - **Optional Extensions:** Add Strategy-based export formats (JSON/SVG text).
 
-### Learning Resources
-- See curated references for Phase 24 in [`CPP-Resources.md`](../CPP-Resources.md).
+| ID | Subtopic | Type | Estimated Hours |
+|---|---|---|---|
+| `p24-t05-s01` | Extensible Engine with Pimpl, Command & Visitor patterns | Project | 4.0 |
+| — | **Topic Total** |  | **4.0** |
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 24 (`phase-24`).
+**Phase 24 Total:** 36 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Implement Pimpl with `std::unique_ptr` (remembering out-of-line destructor definition in `.cpp`) and demonstrate value-based Visitor/Strategy alternatives alongside classic patterns.
+
+### Recommended Resources & Methodology
+- **Resources:** *C++ Software Design* (Klaus Iglberger), *Game Programming Patterns* (Robert Nystrom), *C++ Core Guidelines*.
+- **Methodology:** 20% reading, 40% pattern drills, 25% mini-project, 15% spaced revision.
 
 ---
 

@@ -7,8 +7,10 @@ difficulty: "Expert"
 priority: "🟣 Advanced"
 estimated_hours: "120"
 prerequisites: "Phases 0–25"
+depends_on: ["phase-00", "phase-01", "phase-02", "phase-03", "phase-04", "phase-05", "phase-06", "phase-07", "phase-08", "phase-09", "phase-10", "phase-11", "phase-12", "phase-13", "phase-14", "phase-15", "phase-16", "phase-17", "phase-18", "phase-19", "phase-20", "phase-21", "phase-22", "phase-23", "phase-24", "phase-25"]
 learning_outcomes:
-  - "See phase details below"
+  - "Architect, build, test, fuzz, and benchmark four production-grade C++ systems projects end-to-end."
+  - "Ship clean, CI-verified, sanitizer-clean repositories suitable for senior engineering portfolio review."
 ---
 
 [← Phase 25](./25-advanced-cpp-internals.md) | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 27 →](./27-specialization-tracks.md)
@@ -28,8 +30,8 @@ learning_outcomes:
 
 - [26.1 Project 1: Custom Arena & Pool Memory Allocator + Benchmark Suite — 20 Hours 🟣 Advanced](#p26-t01) (`p26-t01`)
 - [26.2 Project 2: Asynchronous Multithreaded HTTP Server — 30 Hours 🟣 Advanced](#p26-t02) (`p26-t02`)
-- [26.3 Project 3: Mini Key-Value / Log-Structured Storage Engine — 35 Hours 🟣 Advanced](#p26-t03) (`p26-t03`)
-- [26.4 Project 4: Bytecode Virtual Machine / Expression Compiler (or Mini-Shell) — 35 Hours 🟣 Advanced](#p26-t04) (`p26-t04`)
+- [26.3 Project 3: Mini Key-Value Storage Engine (MVP Scope) — 35 Hours 🟣 Advanced](#p26-t03) (`p26-t03`)
+- [26.4 Project 4: Bytecode Virtual Machine / Expression Language (MVP Scope) — 35 Hours 🟣 Advanced](#p26-t04) (`p26-t04`)
 
 ---
 
@@ -40,6 +42,10 @@ learning_outcomes:
 - **Prerequisites:** Phases 0–25
 
 > **Portfolio Standard:** Every project in Phase 26 must use CMake, Git/GitHub, unit tests (GoogleTest/Catch2), ASan/UBSan/TSan clean CI, `clang-format`/`clang-tidy`, and a clear README with benchmarks.
+
+### Learning Objectives
+- Architect, build, test, fuzz, and benchmark four production-grade C++ systems projects end-to-end.
+- Ship clean, CI-verified, sanitizer-clean repositories suitable for senior engineering portfolio review.
 
 ### Capstone Projects & Detailed Time Breakdown
 
@@ -68,36 +74,46 @@ learning_outcomes:
 | — | **Topic Total** |  | **30.0** |
 
 <a id="p26-t03"></a>
-#### 26.3 Project 3: Mini Key-Value / Log-Structured Storage Engine — 35 Hours 🟣 Advanced <!-- id: p26-t03 -->
-- **Skills Required:** File I/O, binary serialization, B+Tree or LSM-Tree (Memtable + SSTable + WAL), checksums.
-- **Features:** `put`/`get`/`delete`, Write-Ahead Log (WAL) crash recovery, compaction, range scans.
-- **Expected Outcome:** Persistent, crash-safe embedded storage engine with benchmarked read/write throughput.
+#### 26.3 Project 3: Mini Key-Value Storage Engine (MVP Scope) — 35 Hours 🟣 Advanced <!-- id: p26-t03 -->
+- **Skills Required:** File I/O, binary serialization, in-memory index, append-only log, checksums.
+- **MVP Scope (Required within 35h):**
+  - *In-Memory Storage & Indexing:* `std::unordered_map` / sorted index supporting `put(key, val)`, `get(key)`, `del(key)`, and prefix/range scan.
+  - *Persistence:* Append-only Write-Ahead / Log file with CRC32/hash checksums and startup replay recovery.
+  - *Simple Querying & Testing:* CLI/API test harness verifying crash-restart recovery and read/write benchmarks.
+- **Optional Stretch Extensions (Post-MVP, +15–25h):** Log compaction/SSTable merging, B+Tree page manager, multi-threaded reader-writer locking, or ACID transactions.
+- **Expected Outcome:** Persistent, crash-safe embedded key-value MVP engine with benchmarked throughput and ASan/UBSan-clean tests.
 
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
-| `p26-t03-s01` | WAL, Memtable, SSTable/B+Tree & binary format | Project | 25.0 |
-| `p26-t03-s02` | Crash-recovery tests, fuzzing & benchmarks | Testing | 10.0 |
+| `p26-t03-s01` | In-memory index, binary record framing & append-only log MVP | Project | 25.0 |
+| `p26-t03-s02` | Crash-recovery tests, fuzzing & throughput benchmarks | Testing | 10.0 |
 | — | **Topic Total** |  | **35.0** |
 
 <a id="p26-t04"></a>
-#### 26.4 Project 4: Bytecode Virtual Machine / Expression Compiler (or Mini-Shell) — 35 Hours 🟣 Advanced <!-- id: p26-t04 -->
-- **Skills Required:** Lexer, recursive-descent parser, AST (`std::variant`), bytecode compiler, stack-based VM.
-- **Features:** Variables, control flow, functions, closures or arithmetic/logic expressions, disassembler, REPL.
-- **Expected Outcome:** Complete, tested language runtime or Unix-style shell demonstrating systems & compiler engineering.
+#### 26.4 Project 4: Bytecode Virtual Machine / Expression Language (MVP Scope) — 35 Hours 🟣 Advanced <!-- id: p26-t04 -->
+- **Skills Required:** Lexer, recursive-descent/Pratt parser, bytecode representation, stack-based VM.
+- **MVP Scope (Required within 35h):**
+  - *Instruction Set & Bytecode:* Compact opcode enum (`OP_CONST`, `OP_ADD`, `OP_JMP`, `OP_CALL`, `OP_RET`), constant pool, and disassembler.
+  - *Lexer / Parser:* Tokenizing and compiling arithmetic, variables, `if`/`while`, and simple functions into bytecode.
+  - *VM Execution & Error Handling:* Stack-based interpreter loop, runtime bounds/stack-underflow checks, clear line-numbered errors.
+  - *Testing:* GoogleTest suite covering valid programs, syntax errors, and runtime errors.
+- **Optional Stretch Extensions (Post-MVP, +15–25h):** Closures/upvalues, mark-and-sweep garbage collector, computed-goto dispatch optimization, or JIT compilation.
+- **Expected Outcome:** Complete, fuzzed, well-tested bytecode VM and REPL demonstrating compiler & runtime fundamentals.
 
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
-| `p26-t04-s01` | Lexer, parser, AST & bytecode emitter/VM | Project | 25.0 |
-| `p26-t04-s02` | Test suite, fuzzing & performance profiling | Testing | 10.0 |
+| `p26-t04-s01` | Instruction set, lexer/parser & stack-based VM MVP | Project | 25.0 |
+| `p26-t04-s02` | Unit test suite, `libFuzzer` & profiler benchmarks | Testing | 10.0 |
 | — | **Topic Total** |  | **35.0** |
 
 **Phase 26 Total:** 120 Hours
 
-### Learning Resources
-- See curated references for Phase 26 in [`CPP-Resources.md`](../CPP-Resources.md).
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Complete all 4 Phase 26 projects meeting their MVP scopes with CMake builds, $\ge$ 80% test coverage on core logic, clean ASan/UBSan/TSan CI runs, and documented benchmarks.
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 26 (`phase-26`).
+### Recommended Resources & Methodology
+- **Resources:** *Crafting Interpreters* (Robert Nystrom — bytecode VM design), *Database Internals* (Alex Petrov), *cppreference*, Google Benchmark docs.
+- **Methodology:** 10% design & architecture specs, 65% iterative MVP implementation, 15% testing/fuzzing/benchmarking, 10% code review & documentation.
 
 ---
 

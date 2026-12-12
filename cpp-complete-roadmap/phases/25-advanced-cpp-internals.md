@@ -5,8 +5,9 @@ title: "Advanced C++ Internals and Expert Concepts"
 stage: "6. Expert Concepts"
 difficulty: "Expert"
 priority: "🟣 Advanced"
-estimated_hours: "46"
+estimated_hours: "50"
 prerequisites: "Phase 13, Phase 19, Phase 23"
+depends_on: ["phase-13", "phase-19", "phase-23"]
 learning_outcomes:
   - "Reason accurately about the C++ Abstract Machine, object model, and value categories."
   - "Avoid subtle Undefined Behavior (strict aliasing, lifetime, evaluation order)."
@@ -23,7 +24,7 @@ learning_outcomes:
 | **Stage** | 6. Expert Concepts |
 | **Difficulty** | Expert |
 | **Priority** | 🟣 Advanced |
-| **Estimated Hours** | 46 |
+| **Estimated Hours** | 50 |
 | **Prerequisites** | Phase 13, Phase 19, Phase 23 |
 
 ## Table of Contents
@@ -33,15 +34,16 @@ learning_outcomes:
 - [25.3 Undefined, Unspecified & Implementation-Defined Behavior — 9 Hours 🟣 Advanced](#p25-t03) (`p25-t03`)
 - [25.4 Evaluation Order, Coroutine & Linker Internals — 10 Hours 🟣 Advanced](#p25-t04) (`p25-t04`)
 - [25.5 Assembly Fundamentals & Compiler Explorer Mastery — 8 Hours 🟣 Advanced](#p25-t05) (`p25-t05`)
+- [25.6 Phase 25 Mini-Project — 4 Hours 🟣 Advanced](#p25-t06) (`p25-t06`)
 
 ---
 
 
 - **Difficulty Level:** Expert
-- **Estimated Duration:** 46 Hours (~4 weeks at 2 hrs/day)
+- **Estimated Duration:** 50 Hours (~4.2 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2–3 hours/day
 - **Prerequisites:** Phase 13, Phase 19, Phase 23
-- **Parallelizable With:** Phase 19
+- **Parallelizable With:** —
 
 ### Learning Objectives
 - Reason accurately about the C++ Abstract Machine, object model, and value categories.
@@ -77,6 +79,29 @@ learning_outcomes:
 - [ ] **Categories:** UB (time-travel optimizations), unspecified behavior, implementation-defined behavior.
 - [ ] **Strict Aliasing:** Type punning safely with `std::memcpy` / `std::bit_cast` (C++20) instead of `reinterpret_cast`.
 
+##### Concept Spotlight: Safe Type Punning with `std::bit_cast` vs. Strict Aliasing UB
+
+**What it is:** C++'s strict aliasing rule forbids accessing an object of one type (e.g., `float`) through a pointer or reference to an unrelated type (e.g., `uint32_t*`), making `*reinterpret_cast<uint32_t*>(&f)` Undefined Behavior. `std::bit_cast<To>(from)` (`<bit>`, C++20) safely reinterprets object representations at runtime or compile time (`constexpr`).  
+**Why it matters:** Compilers assume strict aliasing holds and may optimize away or miscompile `reinterpret_cast` type punning under `-O2`/`-O3`.  
+**Prerequisites:** Phase 25.1 (object representation, triviality).  
+**Example (Requires C++20 or later — uses `std::bit_cast`):**
+```cpp
+// Requires C++20 or later (uses std::bit_cast)
+#include <bit>
+#include <cstdint>
+#include <iostream>
+
+int main() {
+    constexpr float f = 1.0f;
+    // UNDEFINED BEHAVIOR: std::uint32_t bad = *reinterpret_cast<const std::uint32_t*>(&f);
+    constexpr auto bits = std::bit_cast<std::uint32_t>(f); // Safe & constexpr!
+    std::cout << std::hex << bits << '\n'; // 3f800000 on IEEE-754 little/big-endian
+}
+```
+**Common mistakes:** Thinking `union` type punning is standard C++ (it is UB in C++ for inactive members, unlike C99) or using `reinterpret_cast` instead of `std::bit_cast` / `std::memcpy`.  
+**Practice:** Inspect `std::bit_cast<std::uint32_t>(f)` vs `std::memcpy` under `-O2` on `godbolt.org` to verify both compile down to zero instructions (`mov` / `vmovd`).  
+**Further reading:** [cppreference: `std::bit_cast`](https://en.cppreference.com/cpp/numeric/bit_cast) and Phase 25.5 (`godbolt.org` assembly verification).
+
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
 | `p25-t03-s01` | UB vs unspecified vs implementation-defined behavior | Theory | 4.5 |
@@ -105,13 +130,28 @@ learning_outcomes:
 | `p25-t05-s01` | Reading x86-64/ARM64 assembly & `godbolt.org` analysis | Practice | 8.0 |
 | — | **Topic Total** |  | **8.0** |
 
-**Phase 25 Total:** 46 Hours
+<a id="p25-t06"></a>
+#### 25.6 Phase 25 Mini-Project — 4 Hours 🟣 Advanced <!-- id: p25-t06 -->
+- [ ] **Mini-Project: *ABI, Type-Erasure & Zero-Overhead Assembly Verification Report***
+  - **Purpose:** Prove deep understanding of the C++ object model, ABI, strict aliasing, and compiler code generation.
+  - **Prerequisites:** Phase 25.1–25.5.
+  - **Required Features & Technical Concepts:** Small-Buffer-Optimized (SBO) type-erased `AnyCallable` or `Drawable` wrapper, `std::bit_cast` type-punning utility, `c++filt` symbol/ABI inspection, and annotated `-O2` x86-64/ARM64 assembly verification via `godbolt.org`.
+  - **Expected Deliverable & Testing Criteria:** Compilable, UBSan-clean implementation plus a written Markdown analysis comparing virtual dispatch vs SBO type erasure vs template assembly output.
+  - **Optional Extensions:** Inspect coroutine frame allocation elision (HALO) assembly under Clang/GCC.
 
-### Learning Resources
-- See curated references for Phase 25 in [`CPP-Resources.md`](../CPP-Resources.md).
+| ID | Subtopic | Type | Estimated Hours |
+|---|---|---|---|
+| `p25-t06-s01` | SBO type-erasure implementation & assembly analysis report | Project | 4.0 |
+| — | **Topic Total** |  | **4.0** |
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 25 (`phase-25`).
+**Phase 25 Total:** 50 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Correctly classify arbitrary expressions into `lvalue`/`prvalue`/`xvalue`, eliminate strict-aliasing UB with `std::bit_cast`/`std::memcpy`, and verify zero-overhead abstraction in `-O2` assembly output.
+
+### Recommended Resources & Methodology
+- **Resources:** *Compiler Explorer* (`godbolt.org`), *Itanium C++ ABI* specification, *cppreference* Value Categories & Object Model, CppCon talks by Chandler Carruth & Timur Doumler.
+- **Methodology:** 25% specification/internals reading, 35% `godbolt.org` & ABI experiments, 25% mini-project, 15% spaced revision.
 
 ---
 

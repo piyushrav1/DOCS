@@ -7,6 +7,7 @@ difficulty: "Beginner"
 priority: "🟢 Essential"
 estimated_hours: "28"
 prerequisites: "Phase 3"
+depends_on: ["phase-03"]
 learning_outcomes:
   - "Decompose programs into cohesive, single-responsibility functions."
   - "Understand parameter passing semantics (value, reference, pointer) and return mechanisms."
@@ -93,6 +94,7 @@ learning_outcomes:
 #### 4.4 Multi-File Organization, Headers & Exercises — 6 Hours 🟢 Essential <!-- id: p04-t04 -->
 - [ ] **Header Guards:** `#pragma once` and `#ifndef` include guards.
 - [ ] **Separating Interface & Implementation:** `.hpp` declarations vs `.cpp` definitions, compiling multiple `.cpp` files together.
+- [ ] **Optional Early Build Tip:** Using a minimal 10-line `CMakeLists.txt` (`add_executable(app main.cpp math.cpp)`) so you don't have to retype long `g++` commands in Phases 5–9 (full CMake mastery is covered in Phase 21).
 
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
@@ -108,6 +110,7 @@ learning_outcomes:
 ### Recommended Resources & Methodology
 - **Resources:** *LearnCpp* Chapters 2, 12, 20; *C++ Core Guidelines* (Functions F.1–F.60).
 - **Methodology:** 20% reading, 50% exercises, 30% multi-file refactoring.
+
 ---
 
 [← Phase 3](./03-control-flow.md) | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 5 →](./05-arrays-strings-data-handling.md)

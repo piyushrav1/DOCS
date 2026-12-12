@@ -7,6 +7,7 @@ difficulty: "Advanced"
 priority: "🟣 Advanced"
 estimated_hours: "34"
 prerequisites: "Phase 14, Phase 17"
+depends_on: ["phase-14", "phase-17"]
 learning_outcomes:
   - "Interact directly with OS kernels via POSIX / Win32 system calls."
   - "Understand virtual memory, IPC mechanisms, signals, and low-level hardware/bit manipulation."
@@ -35,10 +36,10 @@ learning_outcomes:
 
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 34 Hours (~3 weeks at 2 hrs/day)
+- **Estimated Duration:** 34 Hours (~2.8 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 14, Phase 17
-- **Parallelizable With:** Phase 17
+- **Parallelizable With:** Phase 18, Phase 19, Phase 24
 
 ### Learning Objectives
 - Interact directly with OS kernels via POSIX / Win32 system calls.
@@ -79,11 +80,12 @@ learning_outcomes:
 
 **Phase 23 Total:** 34 Hours
 
-### Learning Resources
-- See curated references for Phase 23 in [`CPP-Resources.md`](../CPP-Resources.md).
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Pass functional tests on the Mini-Shell (`23.3`) supporting pipelines, I/O redirection, and `SIGINT` handling without zombie processes or file-descriptor leaks.
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 23 (`phase-23`).
+### Recommended Resources & Methodology
+- **Resources:** *Operating Systems: Three Easy Pieces (OSTEP)*, *The Linux Programming Interface* (or Win32 API docs), *cppreference* `<bit>`.
+- **Methodology:** 20% OS theory, 35% syscall/IPC drills, 30% Mini-Shell project, 15% spaced revision.
 
 ---
 

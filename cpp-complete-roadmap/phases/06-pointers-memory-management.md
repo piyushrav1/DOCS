@@ -7,6 +7,7 @@ difficulty: "Intermediate"
 priority: "🟢 Essential"
 estimated_hours: "42"
 prerequisites: "Phase 5"
+depends_on: ["phase-05"]
 learning_outcomes:
   - "Master C++ memory regions (stack, heap, static, code)."
   - "Use references and raw pointers strictly for **non-owning** access, and smart pointers (`std::unique_ptr`, `std::shared_ptr`) for **ownership** via RAII."
@@ -90,12 +91,38 @@ learning_outcomes:
 #### 6.4 Dynamic Memory Allocation & Pitfalls — 7 Hours 🟢 Essential <!-- id: p06-t04 -->
 - [ ] **Manual Allocation:** `new` / `delete`, `new[]` / `delete[]` (understanding mechanics, even though smart pointers are preferred).
 - [ ] **Memory Bugs:** Memory leaks, dangling pointers, double-free, use-after-free, buffer overflows, Undefined Behavior (UB).
+- [ ] **Sanitizer Quickstart (ASan & UBSan):** Enabling compiler runtime checks early (advanced sanitizer tooling, TSan, MSan, and Valgrind are covered in Phase 20).
+
+##### Concept Spotlight: AddressSanitizer & UndefinedBehaviorSanitizer Quickstart
+
+**What it is:** Compiler-inserted runtime checks (`-fsanitize=address,undefined` on GCC/Clang; `/fsanitize=address` on MSVC) that catch memory errors and undefined behavior immediately when your program runs.  
+**Why it matters:** Memory leaks, out-of-bounds writes, and use-after-free bugs often appear to "work" silently without sanitizers—turning into catastrophic crashes later.  
+**Prerequisites:** Phase 1.2 (compiler flags), Phase 6.4 (dynamic allocation & UB).  
+**Example & Compilation:**
+```cpp
+#include <iostream>
+int main() {
+    int* p = new int{42};
+    delete p;
+    // std::cout << *p << '\n'; // Triggers ASan heap-use-after-free if uncommented
+    return 0;
+}
+```
+```bash
+# GCC / Clang (Linux/macOS/MinGW-Clang):
+g++ -std=c++20 -g -O1 -fsanitize=address,undefined main.cpp -o app && ./app
+# MSVC (Developer Command Prompt):
+cl /std:c++20 /Zi /fsanitize=address main.cpp
+```
+**Common mistakes:** Running sanitizers without `-g` (missing file/line numbers in stack traces) or treating "it compiled without warnings" as proof of memory safety.  
+**Practice:** Intentionally create a 1-byte heap buffer overflow and a missing `delete`, observe the ASan report, then fix both.  
+**Further reading:** [Clang AddressSanitizer Docs](https://clang.llvm.org/docs/AddressSanitizer.html), Phase 20.2 (Sanitizers & Dynamic Analysis).
 
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
 | `p06-t04-s01` | `new`/`delete` and `new[]`/`delete[]` mechanics | Coding | 2.5 |
 | `p06-t04-s02` | Memory leaks, dangling pointers & double-free | Theory/Code | 2.5 |
-| `p06-t04-s03` | Detecting leaks with AddressSanitizer (ASan) | Practice | 2.0 |
+| `p06-t04-s03` | Sanitizer Quickstart (ASan & UBSan compilation & diagnosis) | Practice | 2.0 |
 | — | **Topic Total** |  | **7.0** |
 
 <a id="p06-t05"></a>
@@ -130,6 +157,7 @@ learning_outcomes:
 ### Recommended Resources & Methodology
 - **Resources:** *LearnCpp* Chapters 12 & 22; *C++ Core Guidelines* (Resource Management R.1–R.37).
 - **Methodology:** 25% reading, 40% exercises + sanitizer runs, 35% project.
+
 ---
 
 [← Phase 5](./05-arrays-strings-data-handling.md) | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 7 →](./07-object-oriented-programming.md)

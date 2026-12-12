@@ -5,10 +5,12 @@ title: "Data Structures and Algorithms"
 stage: "3. Intermediate C++"
 difficulty: "Intermediate"
 priority: "🟢 Essential"
-estimated_hours: "80"
+estimated_hours: "100"
 prerequisites: "Phase 9"
+depends_on: ["phase-09"]
 learning_outcomes:
-  - "See phase details below"
+  - "Implement foundational linear, hash-based, tree, heap, trie, and graph data structures from scratch in modern C++."
+  - "Prove time and space complexity bounds and select optimal algorithmic paradigms (DP, greedy, backtracking, two pointers, sliding window, range queries)."
 ---
 
 [← Phase 9](./09-standard-template-library.md) | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 11 →](./11-modern-cpp.md)
@@ -21,7 +23,7 @@ learning_outcomes:
 | **Stage** | 3. Intermediate C++ |
 | **Difficulty** | Intermediate |
 | **Priority** | 🟢 Essential |
-| **Estimated Hours** | 80 |
+| **Estimated Hours** | 100 |
 | **Prerequisites** | Phase 9 |
 
 ## Table of Contents
@@ -31,18 +33,23 @@ learning_outcomes:
 - [10.3 Trees, Heaps & Tries — 16 Hours 🟢 Essential](#p10-t03) (`p10-t03`)
 - [10.4 Graph Algorithms — 16 Hours 🟢 Essential](#p10-t04) (`p10-t04`)
 - [10.5 Advanced Competitive/Systems Data Structures — 10 Hours 🔵 Recommended](#p10-t05) (`p10-t05`)
-- [10.6 Algorithmic Paradigms & Problem-Solving Techniques — 18 Hours 🟢 Essential](#p10-t06) (`p10-t06`)
+- [10.6 Algorithmic Paradigms & Problem-Solving Techniques — 26 Hours 🟢 Essential](#p10-t06) (`p10-t06`)
+- [10.7 Spaced Revision, Retrieval Practice & DSA Assessment — 12 Hours 🟢 Essential](#p10-t07) (`p10-t07`)
 
 ---
 
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 80 Hours (~6.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 100 Hours (~5.5 weeks at 3 hrs/day)
 - **Recommended Study Hours/Day:** 2–3 hours/day
 - **Prerequisites:** Phase 9
-- **Parallelizable With:** Phase 11, Phase 20
+- **Parallelizable With:** Phase 11, Phase 20, Phase 21
 
 > **Note:** DSA is *not* a replacement for learning the C++ language. This phase builds algorithmic problem-solving and from-scratch implementation skills using C++.
+
+### Learning Objectives
+- Implement foundational linear, hash-based, tree, heap, trie, and graph data structures from scratch in modern C++.
+- Prove time and space complexity bounds and select optimal algorithmic paradigms (DP, greedy, backtracking, two pointers, sliding window, range queries).
 
 ### Topics & Detailed Time Breakdown
 
@@ -112,29 +119,41 @@ learning_outcomes:
 | — | **Topic Total** |  | **10.0** |
 
 <a id="p10-t06"></a>
-#### 10.6 Algorithmic Paradigms & Problem-Solving Techniques — 18 Hours 🟢 Essential <!-- id: p10-t06 -->
+#### 10.6 Algorithmic Paradigms & Problem-Solving Techniques — 26 Hours 🟢 Essential <!-- id: p10-t06 -->
 - [ ] **Core Paradigms:** Recursion & backtracking, greedy algorithms, divide and conquer.
 - [ ] **Dynamic Programming:** Memoization (top-down), tabulation (bottom-up), 1D/2D/knapsack/LCS patterns.
 - [ ] **Array & String Techniques:** Sliding window, two pointers, prefix sums, bit manipulation, KMP/Rabin-Karp string matching.
 
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
-| `p10-t06-s01` | Two pointers, sliding window & prefix sums | Exercises | 4.0 |
-| `p10-t06-s02` | Backtracking, greedy & divide and conquer | Exercises | 4.5 |
-| `p10-t06-s03` | Dynamic programming (memoization & tabulation) | Exercises | 6.0 |
-| `p10-t06-s04` | Bit manipulation & string matching (KMP/Rabin-Karp) | Exercises | 3.5 |
-| — | **Topic Total** |  | **18.0** |
+| `p10-t06-s01` | Two pointers, sliding window & prefix sums | Exercises | 6.0 |
+| `p10-t06-s02` | Backtracking, greedy & divide and conquer | Exercises | 6.5 |
+| `p10-t06-s03` | Dynamic programming (memoization & tabulation) | Exercises | 8.5 |
+| `p10-t06-s04` | Bit manipulation & string matching (KMP/Rabin-Karp) | Exercises | 5.0 |
+| — | **Topic Total** |  | **26.0** |
 
-**Phase 10 Total:** 80 Hours
+<a id="p10-t07"></a>
+#### 10.7 Spaced Revision, Retrieval Practice & DSA Assessment — 12 Hours 🟢 Essential <!-- id: p10-t07 -->
+- [ ] **Cumulative Recall:** Re-implementing core structures (HashMap, BST, Dijkstra, 1D/2D DP) from memory without reference.
+- [ ] **Timed Problem Sets & Complexity Audit:** Solving mixed unseen problems and proving time/space bounds.
+
+| ID | Subtopic | Type | Estimated Hours |
+|---|---|---|---|
+| `p10-t07-s01` | Closed-book structure & algorithm re-implementation | Revision | 6.0 |
+| `p10-t07-s02` | Timed mixed-problem assessment & complexity review | Assessment | 6.0 |
+| — | **Topic Total** |  | **12.0** |
+
+**Phase 10 Total:** 100 Hours
 
 ### Practical Exercises & Project
 - **Project:** *DSA Library & Benchmark Suite* (included across 10.1–10.5) — Implement custom Vector, LinkedList, HashMap, BST, Trie, and Graph algorithms with test cases.
 
 ### Expected Learning Outcomes & Completion Criteria
-- **Checkpoint:** Solve 30–50 curated medium-level algorithmic problems (arrays, trees, graphs, DP) in C++ with clean time/space complexity analysis.
+- **Checkpoint:** Solve 30–50 curated medium-level algorithmic problems (arrays, trees, graphs, DP) in C++ with clean time/space complexity analysis, and pass closed-book implementations of BFS/DFS, Dijkstra, and Binary Search without syntax errors.
 
-### Learning Resources
-- See curated references for Phase 10 in [`CPP-Resources.md`](../CPP-Resources.md).
+### Recommended Resources & Methodology
+- **Resources:** *CP-Algorithms* (`cp-algorithms.com`), *Competitive Programmer's Handbook*, *cppreference* `<algorithm>`.
+- **Methodology:** 15% theory, 55% problem-solving & from-scratch implementation, 15% debugging/profiling, 15% spaced retrieval practice.
 
 ---
 

@@ -39,38 +39,38 @@
 
 ```mermaid
 flowchart TD
-    P0["Phase 0: CS & Programming Foundations (24h)"] --> P1["Phase 1: Intro to C++ & Environment (16h)"]
-    P1 --> P2["Phase 2: C++ Fundamentals & Syntax (30h)"]
-    P2 --> P3["Phase 3: Control Flow & Logic (24h)"]
-    P3 --> P4["Phase 4: Functions & Organization (28h)"]
-    P4 --> P5["Phase 5: Arrays, Strings & Data Handling (34h)"]
-    P5 --> P6["Phase 6: Pointers, References & Memory (42h)"]
-    P6 --> P7["Phase 7: Object-Oriented Programming (48h)"]
-    P7 --> P8["Phase 8: Intermediate Language Features (30h)"]
-    P8 --> P9["Phase 9: Standard Template Library (52h)"]
+    P0["Phase 0: CS & Foundations (24h)"] --> P1["Phase 1: Intro to C++ (16h)"]
+    P1 --> P2["Phase 2: C++ Fundamentals (30h)"]
+    P2 --> P3["Phase 3: Control Flow (24h)"]
+    P3 --> P4["Phase 4: Functions (28h)"]
+    P4 --> P5["Phase 5: Arrays & Strings (36h)"]
+    P5 --> P6["Phase 6: Pointers & Memory (42h)"]
+    P6 --> P7["Phase 7: OOP (50h)"]
+    P7 --> P8["Phase 8: Intermediate C++ (32h)"]
+    P8 --> P9["Phase 9: STL (55h)"]
 
-    P9 --> P10["Phase 10: Data Structures & Algorithms (80h)"]
-    P9 --> P11["Phase 11: Modern C++ C++11 to C++26 (46h)"]
-    P9 --> P20["Phase 20: Debugging, Testing & Quality (34h)"]
-    P9 --> P21["Phase 21: Build Systems & Toolchains (30h)"]
+    P9 --> P10["Phase 10: DSA (100h)"]
+    P9 --> P11["Phase 11: Modern C++ (50h)"]
+    P9 --> P20["Phase 20: Debugging & Testing (40h)"]
+    P9 --> P21["Phase 21: Build Systems (33h)"]
 
-    P11 --> P12["Phase 12: Advanced OOP & Architecture (32h)"]
-    P11 --> P13["Phase 13: Templates & Generic Programming (48h)"]
-    P11 --> P14["Phase 14: Advanced Memory Management (36h)"]
-    P11 --> P15["Phase 15: Error Handling & Exceptions (22h)"]
-    P11 --> P16["Phase 16: File Handling & Serialization (26h)"]
+    P11 --> P12["Phase 12: Advanced OOP (32h)"]
+    P11 --> P13["Phase 13: Templates (52h)"]
+    P13 --> P14["Phase 14: Advanced Memory (40h)"]
+    P11 --> P15["Phase 15: Error Handling (26h)"]
+    P15 --> P16["Phase 16: File I/O & Serialization (29h)"]
 
-    P21 --> P22["Phase 22: Libraries & Package Managers (24h)"]
-    P14 --> P17["Phase 17: Multithreading & Concurrency (56h)"]
-    P16 --> P18["Phase 18: Networking & Sockets (40h)"]
-    P17 --> P19["Phase 19: Performance & Profiling (36h)"]
-    P17 --> P23["Phase 23: OS & Low-Level Programming (34h)"]
-    P12 --> P24["Phase 24: Design Patterns & SE (32h)"]
+    P21 --> P22["Phase 22: Libraries & Pkg Mgrs (27h)"]
+    P14 --> P17["Phase 17: Concurrency (58h)"]
+    P16 --> P18["Phase 18: Networking (40h)"]
+    P17 --> P19["Phase 19: Performance (40h)"]
+    P17 --> P23["Phase 23: OS & Low-Level (34h)"]
+    P12 --> P24["Phase 24: Design Patterns (36h)"]
 
-    P13 --> P25["Phase 25: Advanced C++ Internals (46h)"]
+    P13 --> P25["Phase 25: C++ Internals (50h)"]
     P19 --> P25
     P23 --> P25
-    P24 --> P26["Phase 26: Production Portfolio Projects (120h)"]
+    P24 --> P26["Phase 26: Portfolio Projects (120h)"]
     P25 --> P26
     P26 --> P27["Phase 27: Specialization Tracks"]
 ```
@@ -98,20 +98,22 @@ flowchart LR
 ## Time Budget, Study Schedules & Milestones
 
 > **Disclaimer — Learning Hours vs. Calendar Duration vs. True Mastery:**
-> - **Estimated Learning Hours** represent focused, first-pass study and deliberate coding practice (e.g., ~18–20 hours to learn pointer syntax, ownership semantics, and pass basic exercises).
-> - **Calendar Duration** depends on your weekly schedule (6 study days + 1 rest/revision day).
-> - **True Mastery** is *not* achieved at the end of a phase's hour budget. Mastery of pointers, concurrency, templates, or architecture develops over months and years of debugging real systems, reading production code, and spaced repetition.
+> - **First-Pass Learning Hours** cover conceptual reading, syntax drills, guided coding, and debugging exercises.
+> - **Revision & Retrieval Hours** account for spaced repetition, cumulative recall, and periodic coding challenges (10%–15% of study time).
+> - **Project Development Hours** reflect building and testing realistic MVPs/mini-projects.
+> - **Calendar Duration** depends on your weekly study schedule (6 study days + 1 rest/revision day).
+> - **True Mastery** is *not* achieved when you finish a phase's hour budget. Mastery of pointers, concurrency, templates, and architecture develops over months and years of debugging real systems and reading production code.
 
 ### 7-Stage Curriculum Architecture
 
 | Stage | Curriculum Focus | Phases Included | Hours |
 |---|---|---|---:|
 | **1. Foundation** | CS fundamentals, programming logic & dev environment | Phases 0–1 | 40 |
-| **2. Core C++** | Syntax, control flow, functions, data, pointers & OOP | Phases 2–7 | 206 |
-| **3. Intermediate C++** | Intermediate features, STL, DSA, Modern C++, errors & I/O | Phases 8–11, 15–16 | 256 |
-| **4. Advanced C++** | Architecture, templates, custom memory, concurrency, networking, perf & patterns | Phases 12–14, 17–19, 24 | 280 |
-| **5. Professional Engineering** | Debugging, testing, CI/CD, CMake, package managers & OS/low-level | Phases 20–23 | 122 |
-| **6. Expert Concepts** | Object model, ABI, UB/aliasing, assembly & production portfolio | Phases 25–26 | 166 |
+| **2. Core C++** | Syntax, control flow, functions, data, pointers & OOP | Phases 2–7 | 210 |
+| **3. Intermediate C++** | Intermediate features, STL, DSA, Modern C++, errors & I/O | Phases 8–11, 15–16 | 292 |
+| **4. Advanced C++** | Architecture, templates, custom memory, concurrency, networking, perf & patterns | Phases 12–14, 17–19, 24 | 298 |
+| **5. Professional Engineering** | Debugging, testing, CI/CD, CMake, package managers & OS/low-level | Phases 20–23 | 134 |
+| **6. Expert Concepts** | Object model, ABI, UB/aliasing, assembly & production portfolio | Phases 25–26 | 170 |
 | **7. Specialization** | Optional career tracks (Systems, Embedded, Game, Quant, AI/ML, etc.) | Phase 27 (12 tracks) | 90–120 / track |
 
 ### Master Phase Time Summary
@@ -119,69 +121,69 @@ flowchart LR
 | Phase | Title | Difficulty | Hours | Parallelizable With |
 |---:|---|---|---:|---|
 | 0 | Computer Science and Programming Foundations | Beginner | 24 | — |
-| 1 | Introduction to C++ and Development Environment | Beginner | 16 | Phase 0 |
+| 1 | Introduction to C++ and Development Environment | Beginner | 16 | — |
 | 2 | C++ Fundamentals and Basic Syntax | Beginner | 30 | — |
 | 3 | Control Flow and Program Logic | Beginner | 24 | — |
 | 4 | Functions and Program Organization | Beginner | 28 | — |
-| 5 | Arrays, Strings and Data Handling | Beginner | 34 | — |
+| 5 | Arrays, Strings and Data Handling | Beginner | 36 | — |
 | 6 | Pointers, References and Memory Management | Intermediate | 42 | — |
-| 7 | Object-Oriented Programming | Intermediate | 48 | — |
-| 8 | Intermediate C++ Language Features | Intermediate | 30 | Phase 20 (Debugging) |
-| 9 | Standard Template Library (STL) | Intermediate | 52 | Phase 21 (CMake basics) |
-| 10 | Data Structures and Algorithms | Intermediate | 80 | Phase 11, Phase 20 |
-| 11 | Modern C++ (C++11, C++14, C++17, C++20, C++23, C++26) | Intermediate | 46 | Phase 10, Phase 15 |
-| 12 | Advanced Object-Oriented Design and Software Architecture | Advanced | 32 | Phase 24 |
-| 13 | Templates and Generic Programming | Advanced | 48 | Phase 14 |
-| 14 | Advanced Memory Management and Resource Management | Advanced | 36 | Phase 13 |
-| 15 | Exception Handling and Error Management | Intermediate | 22 | Phase 11, Phase 16 |
-| 16 | File Handling, Streams and Serialization | Intermediate | 26 | Phase 15, Phase 22 |
-| 17 | Multithreading and Concurrency | Advanced | 56 | Phase 23 |
-| 18 | Networking and Socket Programming | Advanced | 40 | Phase 22 |
-| 19 | Performance Optimization and Profiling | Advanced | 36 | Phase 25 |
-| 20 | Debugging, Testing and Code Quality | Intermediate | 34 | Phase 8–11 |
-| 21 | Build Systems, Compilers and Toolchains | Intermediate | 30 | Phase 9–11 |
-| 22 | Libraries, Package Managers and Frameworks | Intermediate | 24 | Phase 16, Phase 18 |
-| 23 | Operating Systems and Low-Level Programming | Advanced | 34 | Phase 17 |
-| 24 | Design Patterns and Software Engineering | Advanced | 32 | Phase 12 |
-| 25 | Advanced C++ Internals and Expert Concepts | Expert | 46 | Phase 19 |
+| 7 | Object-Oriented Programming | Intermediate | 50 | — |
+| 8 | Intermediate C++ Language Features | Intermediate | 32 | Phase 20 (Debugging) |
+| 9 | Standard Template Library (STL) | Intermediate | 55 | Phase 20, Phase 21 |
+| 10 | Data Structures and Algorithms | Intermediate | 100 | Phase 11, Phase 20, Phase 21 |
+| 11 | Modern C++ (C++11, C++14, C++17, C++20, C++23, C++26 Working Draft) | Intermediate | 50 | Phase 10, Phase 20, Phase 21 |
+| 12 | Advanced Object-Oriented Design and Software Architecture | Advanced | 32 | Phase 13, Phase 15 |
+| 13 | Templates and Generic Programming | Advanced | 52 | Phase 12, Phase 15 |
+| 14 | Advanced Memory Management and Resource Management | Advanced | 40 | Phase 12, Phase 15 |
+| 15 | Exception Handling and Error Management | Intermediate | 26 | Phase 12, Phase 13 |
+| 16 | File Handling, Streams and Serialization | Intermediate | 29 | Phase 12, Phase 13, Phase 22 |
+| 17 | Multithreading and Concurrency | Advanced | 58 | Phase 12, Phase 22, Phase 24 |
+| 18 | Networking and Socket Programming | Advanced | 40 | Phase 19, Phase 22, Phase 23, Phase 24 |
+| 19 | Performance Optimization and Profiling | Advanced | 40 | Phase 18, Phase 23, Phase 24 |
+| 20 | Debugging, Testing and Code Quality | Intermediate | 40 | Phase 8–11 |
+| 21 | Build Systems, Compilers and Toolchains | Intermediate | 33 | Phase 9–11 |
+| 22 | Libraries, Package Managers and Frameworks | Intermediate | 27 | Phase 16, Phase 18 |
+| 23 | Operating Systems and Low-Level Programming | Advanced | 34 | Phase 18, Phase 19, Phase 24 |
+| 24 | Design Patterns and Software Engineering | Advanced | 36 | Phase 17, Phase 18, Phase 19, Phase 23 |
+| 25 | Advanced C++ Internals and Expert Concepts | Expert | 50 | — |
 | 26 | Production-Level Projects and Portfolio Development | Expert | 120 | — |
-| **Total** | **Core Curriculum (Phases 0–26)** | **All Levels** | **1,070** | — |
+| **Total** | **Core Curriculum (Phases 0–26)** | **All Levels** | **1,144** | — |
 
 ### Milestone-Based Hour Breakdown
 
 | Proficiency Milestone | Included Phases | Total Hours |
 |---|---|---:|
-| **Core Language Foundation** | Phases 0–9 | **328** |
-| **Intermediate C++ Proficiency** | Phases 0–11, 15, 16, 20, 21, 22 | **590** |
-| **Job-Ready C++ Developer** | Phases 0–11, 15–17, 20–22, 24 + 2 Portfolio Projects (60h from Phase 26) | **738** |
-| **Advanced C++ Proficiency** | Phases 0–25 | **950** |
-| **Complete Core Mastery + Full Portfolio** | Phases 0–26 | **1,070** |
-| **Core + One Specialization Track** | Phases 0–26 + 1 Track (90–120h) | **1,160–1,190** |
+| **Core Language Foundation** | Phases 0–9 | **337** |
+| **Intermediate C++ Proficiency** | Phases 0–11, 15, 16, 20, 21, 22 | **642** |
+| **Job-Ready C++ Developer** | Phases 0–11, 15–17, 20–22, 24 + 2 Portfolio Projects (60h from Phase 26) | **796** |
+| **Advanced C++ Proficiency** | Phases 0–25 | **1,024** |
+| **Complete Core Mastery + Full Portfolio** | Phases 0–26 | **1,144** |
+| **Core + One Specialization Track** | Phases 0–26 + 1 Track (90–120h) | **1,234–1,264** |
 
 ### Timeline Projections (6 Study Days/Week, 1 Revision/Rest Day)
 
-| Daily Study Commitment | Weekly Hours | Core Language (328h) | Intermediate (590h) | Job-Ready (738h) | Advanced (950h) | Complete Core (1,070h) |
+| Daily Study Commitment | Weekly Hours | Core Language (337h) | Intermediate (642h) | Job-Ready (796h) | Advanced (1,024h) | Complete Core (1,144h) |
 |---|---|---:|---:|---:|---:|---:|
-| **1 hour/day** | 6 hrs/wk | ~55 weeks (~12.6 mos) | ~98 weeks (~22.6 mos) | ~123 weeks (~28.3 mos) | ~158 weeks (~36.4 mos) | ~178 weeks (~41.0 mos) |
-| **2 hours/day** | 12 hrs/wk | ~27 weeks (~6.3 mos) | ~49 weeks (~11.3 mos) | ~62 weeks (~14.2 mos) | ~79 weeks (~18.2 mos) | ~89 weeks (~20.5 mos) |
-| **3 hours/day** | 18 hrs/wk | ~18 weeks (~4.2 mos) | ~33 weeks (~7.6 mos) | ~41 weeks (~9.5 mos) | ~53 weeks (~12.2 mos) | ~59 weeks (~13.7 mos) |
-| **4 hours/day** | 24 hrs/wk | ~14 weeks (~3.2 mos) | ~25 weeks (~5.7 mos) | ~31 weeks (~7.1 mos) | ~40 weeks (~9.1 mos) | ~45 weeks (~10.3 mos) |
-| **6 hours/day** | 36 hrs/wk | ~9 weeks (~2.1 mos) | ~16 weeks (~3.8 mos) | ~21 weeks (~4.7 mos) | ~26 weeks (~6.1 mos) | ~30 weeks (~6.9 mos) |
+| **1 hour/day** | 6 hrs/wk | ~56 weeks (~12.9 mos) | ~107 weeks (~24.6 mos) | ~133 weeks (~30.5 mos) | ~171 weeks (~39.3 mos) | ~191 weeks (~43.9 mos) |
+| **2 hours/day** | 12 hrs/wk | ~28 weeks (~6.5 mos) | ~54 weeks (~12.3 mos) | ~66 weeks (~15.3 mos) | ~85 weeks (~19.6 mos) | ~95 weeks (~21.9 mos) |
+| **3 hours/day** | 18 hrs/wk | ~19 weeks (~4.3 mos) | ~36 weeks (~8.2 mos) | ~44 weeks (~10.2 mos) | ~57 weeks (~13.1 mos) | ~64 weeks (~14.6 mos) |
+| **4 hours/day** | 24 hrs/wk | ~14 weeks (~3.2 mos) | ~27 weeks (~6.2 mos) | ~33 weeks (~7.6 mos) | ~43 weeks (~9.8 mos) | ~48 weeks (~11.0 mos) |
+| **6 hours/day** | 36 hrs/wk | ~9 weeks (~2.2 mos) | ~18 weeks (~4.1 mos) | ~22 weeks (~5.1 mos) | ~28 weeks (~6.5 mos) | ~32 weeks (~7.3 mos) |
 
 ---
 
 ## Learning Methodology & Study Distribution
 
-Do **not** treat passive video watching as your primary learning method. C++ mastery requires writing, compiling, breaking, debugging, and reading real code.
+Do **not** treat passive video watching as your primary learning method. C++ mastery requires writing, compiling, breaking, debugging, and reading real code. Allocate **10%–15% of study time** to evidence-based **spaced revision** (immediate end-of-session review, Day-3/Day-7/Day-21 retrieval practice, cumulative coding recall, and closed-book debugging drills).
 
 | Activity | Beginner (Phases 0–5) | Intermediate (Phases 6–11, 15–16, 20–22) | Advanced & Expert (Phases 12–14, 17–19, 23–26) |
 |---|---:|---:|---:|
-| **Conceptual Reading & Notes** | 25% | 20% | 20% |
-| **Syntax & Small Coding Exercises** | 35% | 25% | 15% |
-| **Debugging & Compiler/Tooling Practice** | 15% | 20% | 20% |
+| **Conceptual Reading & Notes** | 25% | 20% | 15% |
+| **Syntax & Small Coding Exercises** | 30% | 20% | 15% |
+| **Debugging & Compiler/Tooling Practice** | 15% | 18% | 18% |
 | **Reading Existing C++ / STL Code** | 5% | 10% | 15% |
-| **Mini-Projects & Production Builds** | 15% | 20% | 25% |
-| **Spaced Revision & Assessments** | 5% | 5% | 5% |
+| **Mini-Projects & Production Builds** | 15% | 20% | 22% |
+| **Spaced Revision, Retrieval & Assessments** | 10% | 12% | 15% |
 
 ---
 
@@ -191,7 +193,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 - **Estimated Duration:** 24 Hours (~2 weeks at 2 hrs/day, 6 days/week)
 - **Recommended Study Hours/Day:** 1.5–2 hours/day
 - **Prerequisites:** None (absolute beginner friendly)
-- **Parallelizable With:** Phase 1 (environment setup)
+- **Parallelizable With:** —
 
 ### Learning Objectives
 - Understand how physical hardware (CPU, RAM, storage) executes instructions.
@@ -275,7 +277,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 - **Estimated Duration:** 16 Hours (~1.5 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 1.5–2 hours/day
 - **Prerequisites:** Phase 0
-- **Parallelizable With:** Phase 0
+- **Parallelizable With:** —
 
 ### Learning Objectives
 - Understand C++'s evolution, design philosophy, and differences from C.
@@ -297,7 +299,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 #### 1.2 Toolchains, Compilers & IDEs Setup — 5 Hours 🟢 Essential
 - [ ] **Compilers:** GCC (`g++`), Clang (`clang++`), MSVC (`cl.exe`).
 - [ ] **Editors/IDEs:** VS Code (with clangd/C++ extension), CLion, or Visual Studio Community.
-- [ ] **Compiler Flags:** `-std=c++20` (or `c++23`), `-Wall -Wextra -Wpedantic -Werror` (or `/W4 /permissive-` on MSVC).
+- [ ] **Compiler Flags & Diagnostics:** `-std=c++20` (or `c++23`), `-g` (debug symbols), `-Wall -Wextra -Wpedantic -Werror` (or `/W4 /permissive- /Zi` on MSVC), and reading compiler error diagnostics cleanly.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
@@ -557,6 +559,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 #### 4.4 Multi-File Organization, Headers & Exercises — 6 Hours 🟢 Essential
 - [ ] **Header Guards:** `#pragma once` and `#ifndef` include guards.
 - [ ] **Separating Interface & Implementation:** `.hpp` declarations vs `.cpp` definitions, compiling multiple `.cpp` files together.
+- [ ] **Optional Early Build Tip:** Using a minimal 10-line `CMakeLists.txt` (`add_executable(app main.cpp math.cpp)`) so you don't have to retype long `g++` commands in Phases 5–9 (full CMake mastery is covered in Phase 21).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
@@ -578,7 +581,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 ## PHASE 5: Arrays, Strings and Data Handling
 
 - **Difficulty Level:** Beginner
-- **Estimated Duration:** 34 Hours (~3 weeks at 2 hrs/day)
+- **Estimated Duration:** 36 Hours (~3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 4
 
@@ -588,36 +591,86 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 ### Topics & Detailed Time Breakdown
 
-#### 5.1 Arrays & Contiguous Sequences — 9 Hours 🟢 Essential
+#### 5.1 Arrays & Contiguous Sequences — 10 Hours 🟢 Essential
 - [ ] **C-Style Arrays:** Fixed-size arrays, array-to-pointer decay, out-of-bounds UB.
 - [ ] **`std::array` (C++11):** Fixed-size zero-overhead container, `.size()`, `.at()`.
 - [ ] **`std::vector`:** Dynamic arrays, `.push_back()`, `.emplace_back()`, `.size()`, `.capacity()`, `.reserve()`.
 - [ ] **Multidimensional Arrays:** 2D `std::vector<std::vector<T>>` vs flattened 1D indexing.
+- [ ] **`std::initializer_list` & Brace-Init Overload Trap:** Understanding why `std::vector<int>{5, 1}` creates 2 elements while `std::vector<int>(5, 1)` creates 5 elements.
+
+##### Concept Spotlight: `std::initializer_list` & Brace-Initialization Pitfalls
+
+**What it is:** In C++, `{}` uniform initialization prevents narrowing conversions, but when a class has a constructor taking `std::initializer_list<T>`, brace syntax strongly prefers that overload over other constructors.  
+**Why it matters:** Writing `std::vector<int> v{5, 1}` when intending "5 copies of `1`" silently creates `{5, 1}` instead—a classic bug in numeric and container code.  
+**Prerequisites:** Phase 2.1 (`{}` initialization), Phase 5.1 (`std::vector`).  
+**Example:**
+```cpp
+#include <vector>
+#include <iostream>
+
+int main() {
+    std::vector<int> a(5, 1); // 5 elements: {1, 1, 1, 1, 1}
+    std::vector<int> b{5, 1}; // 2 elements: {5, 1} (calls initializer_list<int>)
+    // int x{3.5};            // Compile error: narrowing conversion prevented by {}
+    std::cout << a.size() << " vs " << b.size() << '\n';
+}
+```
+**Common mistakes:** Mixing `{}` and `()` indiscriminately on `std::vector`, `std::string` (`std::string{65, 'a'}` vs `(65, 'a')`), or generic template factories (`std::make_unique<std::vector<int>>(5, 1)` uses `()`).  
+**Practice:** Write a small test printing `.size()` and elements for `std::vector<int>{10}`, `(10)`, `{10, 2}`, and `(10, 2)`.  
+**Further reading:** [cppreference: `std::initializer_list`](https://en.cppreference.com/cpp/utility/initializer_list), [C++ Core Guidelines ES.23](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es23-prefer-the--initializer-syntax).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | C-style arrays & array decay pitfalls | Theory/Code | 2.0 |
 | `std::array` & safe indexing | Coding | 2.0 |
-| `std::vector` basics, capacity & iteration | Coding | 3.0 |
+| `std::vector` basics, capacity & `std::initializer_list` trap | Coding | 4.0 |
 | Multidimensional arrays & matrix exercises | Exercises | 2.0 |
-| **Topic Total** | | **9.0** |
+| **Topic Total** | | **10.0** |
 
-#### 5.2 Strings & String Views — 8 Hours 🟢 Essential
+#### 5.2 Strings & String Views — 9 Hours 🟢 Essential
 - [ ] **C-Style Strings:** `char[]`, null terminator `'\0'`, `<cstring>` hazards.
 - [ ] **`std::string`:** Concatenation, substrings, searching, `std::getline`, SSO (Small String Optimization) concept.
-- [ ] **`std::string_view` (C++17):** Non-owning string slices, avoiding copies, dangling view lifetime danger.
+- [ ] **`std::string_view` (C++17):** Non-owning string slices, avoiding copies, dangling view lifetime danger, and `data()` null-termination hazards.
+
+##### Concept Spotlight: `std::string_view` Lifetime & Null-Termination Safety
+
+**What it is:** `std::string_view` (`<string_view>`, C++17) is a lightweight `(pointer, length)` non-owning view over contiguous characters.  
+**Why it matters:** It avoids heap allocations on read-only string parameters, but because it can slice substrings without copying, it does **not** own memory and is **not** guaranteed to be null-terminated (`'\0'`).  
+**Prerequisites:** Phase 4.1 (`const&`), Phase 5.2 (`std::string`).  
+**Example:**
+```cpp
+// Requires C++17 or later (uses <string_view>)
+#include <cstdio>
+#include <string>
+#include <string_view>
+
+void log_c_api(std::string_view sv) {
+    // UNSAFE: std::printf("%s\n", sv.data()); // sv may NOT be null-terminated!
+    std::string owned(sv);                     // Safe: guarantees '\0' for C APIs
+    std::printf("%s\n", owned.c_str());
+}
+
+int main() {
+    std::string full = "hello_world";
+    std::string_view slice = std::string_view{full}.substr(0, 5); // "hello" (no '\0' at [5])
+    log_c_api(slice);
+}
+```
+**Common mistakes:** Returning a `std::string_view` bound to a temporary `std::string` (dangling view = UB), or passing `sv.data()` directly to `printf`/`fopen`/`atoi`.  
+**Practice:** Write a `trim_whitespace(std::string_view)` function and verify with a sliced string that `sv.data()` reads past the slice unless converted to `std::string` or bounded by `sv.size()`.  
+**Further reading:** [cppreference: `std::basic_string_view`](https://en.cppreference.com/cpp/string/basic_string_view), [LearnCpp: `std::string_view`](https://www.learncpp.com/cpp-tutorial/introduction-to-stdstring_view/).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | C-style strings & null-termination pitfalls | Theory/Code | 1.5 |
 | `std::string` operations & `std::getline` | Coding | 3.0 |
-| `std::string_view` & lifetime rules | Theory/Code | 2.0 |
+| `std::string_view`, lifetime rules & C-interop safety | Theory/Code | 3.0 |
 | String parsing & manipulation exercises | Exercises | 1.5 |
-| **Topic Total** | | **8.0** |
+| **Topic Total** | | **9.0** |
 
 #### 5.3 Enumerations, Structures, Unions & Type Aliases — 7 Hours 🟢 Essential
 - [ ] **Enumerations:** Unscoped `enum` vs scoped `enum class` (C++11).
-- [ ] **Structures (`struct`):** Member variables, aggregate initialization, designated initializers (C++20).
+- [ ] **Structures (`struct`):** Member variables, aggregate initialization, designated initializers (C++20 — aggregates only, members must appear in **declaration order** unlike C99).
 - [ ] **Unions:** C-style `union` mechanics and why `std::variant` is safer.
 - [ ] **Type Aliases:** `using` vs `typedef`.
 
@@ -649,7 +702,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Student Management System implementation & testing | Project | 5.0 |
 | **Topic Total** | | **5.0** |
 
-**Phase 5 Total:** 34 Hours
+**Phase 5 Total:** 36 Hours
 
 ### Expected Learning Outcomes & Completion Criteria
 - **Checkpoint:** Complete the Student Management System using `std::vector`, `std::string`, `std::string_view` for read-only string params, `enum class`, and `std::optional` for lookups.
@@ -710,12 +763,38 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 #### 6.4 Dynamic Memory Allocation & Pitfalls — 7 Hours 🟢 Essential
 - [ ] **Manual Allocation:** `new` / `delete`, `new[]` / `delete[]` (understanding mechanics, even though smart pointers are preferred).
 - [ ] **Memory Bugs:** Memory leaks, dangling pointers, double-free, use-after-free, buffer overflows, Undefined Behavior (UB).
+- [ ] **Sanitizer Quickstart (ASan & UBSan):** Enabling compiler runtime checks early (advanced sanitizer tooling, TSan, MSan, and Valgrind are covered in Phase 20).
+
+##### Concept Spotlight: AddressSanitizer & UndefinedBehaviorSanitizer Quickstart
+
+**What it is:** Compiler-inserted runtime checks (`-fsanitize=address,undefined` on GCC/Clang; `/fsanitize=address` on MSVC) that catch memory errors and undefined behavior immediately when your program runs.  
+**Why it matters:** Memory leaks, out-of-bounds writes, and use-after-free bugs often appear to "work" silently without sanitizers—turning into catastrophic crashes later.  
+**Prerequisites:** Phase 1.2 (compiler flags), Phase 6.4 (dynamic allocation & UB).  
+**Example & Compilation:**
+```cpp
+#include <iostream>
+int main() {
+    int* p = new int{42};
+    delete p;
+    // std::cout << *p << '\n'; // Triggers ASan heap-use-after-free if uncommented
+    return 0;
+}
+```
+```bash
+# GCC / Clang (Linux/macOS/MinGW-Clang):
+g++ -std=c++20 -g -O1 -fsanitize=address,undefined main.cpp -o app && ./app
+# MSVC (Developer Command Prompt):
+cl /std:c++20 /Zi /fsanitize=address main.cpp
+```
+**Common mistakes:** Running sanitizers without `-g` (missing file/line numbers in stack traces) or treating "it compiled without warnings" as proof of memory safety.  
+**Practice:** Intentionally create a 1-byte heap buffer overflow and a missing `delete`, observe the ASan report, then fix both.  
+**Further reading:** [Clang AddressSanitizer Docs](https://clang.llvm.org/docs/AddressSanitizer.html), Phase 20.2 (Sanitizers & Dynamic Analysis).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | `new`/`delete` and `new[]`/`delete[]` mechanics | Coding | 2.5 |
 | Memory leaks, dangling pointers & double-free | Theory/Code | 2.5 |
-| Detecting leaks with AddressSanitizer (ASan) | Practice | 2.0 |
+| Sanitizer Quickstart (ASan & UBSan compilation & diagnosis) | Practice | 2.0 |
 | **Topic Total** | | **7.0** |
 
 #### 6.5 Smart Pointers & RAII Fundamentals (C++11/14) — 10 Hours 🟢 Essential
@@ -754,7 +833,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 ## PHASE 7: Object-Oriented Programming
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 48 Hours (~4 weeks at 2 hrs/day)
+- **Estimated Duration:** 50 Hours (~4.2 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 6
 
@@ -788,17 +867,37 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | `this` pointer & self-assignment safety | Exercises | 1.5 |
 | **Topic Total** | | **10.0** |
 
-#### 7.3 `const` Member Functions, `static` & `friend` — 5 Hours 🟢 Essential
+#### 7.3 `const` Member Functions, `static` & `friend` — 6 Hours 🟢 Essential
 - [ ] **`const` Methods:** Logical vs bitwise constness, `const` overloading.
 - [ ] **`static` Members:** Class-wide data (`inline static` C++17) and static methods.
+- [ ] **Static Initialization Order Fiasco & Magic Statics:** Cross-translation-unit global initialization pitfalls and the Construct-On-First-Use idiom.
 - [ ] **`friend`:** Friend functions/classes and when they are appropriate (e.g., `operator<<`).
+
+##### Concept Spotlight: Static Initialization Order Fiasco & Magic Statics
+
+**What it is:** Dynamic initialization of non-local `static` / global variables across separate `.cpp` translation units occurs in an **unspecified order**. Accessing a global defined in `b.cpp` from a global constructor in `a.cpp` causes subtle UB.  
+**Why it matters:** Uninitialized or partially constructed globals cause crashes before `main()` even starts.  
+**Prerequisites:** Phase 4.4 (multi-file `.cpp`), Phase 7.3 (`static` members).  
+**Example (Construct-On-First-Use Idiom):**
+```cpp
+#include <string>
+
+// Safe: C++11 guarantees thread-safe initialization of function-local statics ("Magic Statics")
+const std::string& app_name() {
+    static const std::string name = "CppRoadmapApp";
+    return name;
+}
+```
+**Common mistakes:** Creating global objects in separate `.cpp` files that depend on each other at startup (or ignoring destruction-order issues if they outlive dependencies). Prefer dependency injection, `constinit`/`constexpr` (C++20), or Construct-On-First-Use.  
+**Practice:** Create two `.cpp` files with cross-dependent globals to observe initialization order issues, then fix using a function-local static accessor.  
+**Further reading:** [C++ Core Guidelines I.2 / I.3](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#i2-avoid-non-const-global-variables), [cppreference: Storage duration](https://en.cppreference.com/cpp/language/storage_duration).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | `const` member functions & `mutable` | Coding | 2.0 |
-| `static` data members & member functions | Coding | 1.5 |
+| `static` data members & Static Init Order Fiasco | Theory/Code | 2.5 |
 | `friend` declarations & encapsulation trade-offs | Theory/Code | 1.5 |
-| **Topic Total** | | **5.0** |
+| **Topic Total** | | **6.0** |
 
 #### 7.4 Inheritance & Class Hierarchies — 9 Hours 🟢 Essential
 - [ ] **Inheritance Modes:** `public`, `protected`, `private` inheritance; `is-a` vs `has-a` (composition).
@@ -812,17 +911,45 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Composition vs inheritance design exercises | Exercises | 2.5 |
 | **Topic Total** | | **9.0** |
 
-#### 7.5 Polymorphism, Virtual Functions & Vtables — 9 Hours 🟢 Essential
+#### 7.5 Polymorphism, Virtual Functions & Vtables — 10 Hours 🟢 Essential
 - [ ] **Virtual Dispatch:** `virtual`, `override` (C++11), `final` (C++11), object slicing.
 - [ ] **Abstract Classes:** Pure virtual functions (`= 0`), interfaces, **virtual destructors** (mandatory for polymorphic bases).
+- [ ] **Virtual Dispatch in Constructors & Destructors:** Why virtual calls during construction/destruction resolve to the current class, never the derived class.
 - [ ] **Under the Hood:** Vtables and `vptr` conceptual model and cost.
+
+##### Concept Spotlight: Virtual Dispatch During Construction & Destruction
+
+**What it is:** Inside a base class constructor or destructor, the derived subobject either has not been constructed yet or has already been destroyed. Therefore, C++ restricts dynamic dispatch to the **currently executing class**.  
+**Why it matters:** Calling a virtual `log()` or `init()` method from a base constructor silently invokes `Base::log()` instead of `Derived::log()`, and calling a pure virtual function there causes Undefined Behavior (often a pure-virtual crash).  
+**Prerequisites:** Phase 7.4 (inheritance order), Phase 7.5 (`virtual` functions).  
+**Example:**
+```cpp
+#include <iostream>
+
+struct Base {
+    Base() { identify(); } // Always calls Base::identify(), never Derived::identify()!
+    virtual ~Base() = default;
+    virtual void identify() const { std::cout << "Base\n"; }
+};
+
+struct Derived : Base {
+    void identify() const override { std::cout << "Derived\n"; }
+};
+
+int main() {
+    Derived d; // Prints "Base"
+}
+```
+**Common mistakes:** Trying to do two-phase polymorphic setup inside a base constructor instead of using a factory function or passing configuration into the constructor.  
+**Practice:** Run the snippet above, then refactor it to use a factory function `make_derived()` that calls `identify()` after construction completes.  
+**Further reading:** [C++ Core Guidelines C.82](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c82-dont-call-virtual-functions-in-constructors-and-destructors), [cppreference: `virtual`](https://en.cppreference.com/cpp/language/virtual).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | `virtual`, `override`, `final` & object slicing | Coding | 3.5 |
 | Pure virtual functions, interfaces & virtual destructors | Coding | 3.5 |
-| Vtables, `vptr` & dynamic dispatch cost | Theory | 2.0 |
-| **Topic Total** | | **9.0** |
+| Virtual dispatch in ctors/dtors, vtables & `vptr` | Theory/Code | 3.0 |
+| **Topic Total** | | **10.0** |
 
 #### 7.6 Phase 7 Project — 8 Hours 🟢 Essential
 - [ ] **Project:** *Library Management System* (Polymorphic `LibraryItem` hierarchy: `Book`, `Magazine`, `DigitalMedia`; `Member`, `Library` composition; borrowing/returning with smart pointers).
@@ -832,7 +959,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Library Management System design, implementation & testing | Project | 8.0 |
 | **Topic Total** | | **8.0** |
 
-**Phase 7 Total:** 48 Hours
+**Phase 7 Total:** 50 Hours
 
 ### Expected Learning Outcomes & Completion Criteria
 - **Checkpoint:** Library Management System compiles cleanly, uses `override` and virtual destructors on polymorphic bases, follows Rule of Zero where possible, and passes ASan.
@@ -846,7 +973,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 ## PHASE 8: Intermediate C++ Language Features
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 30 Hours (~2.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 32 Hours (~2.7 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 7
 - **Parallelizable With:** Phase 20 (Debugging basics)
@@ -870,17 +997,76 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | User-defined literals & exercises | Coding | 2.0 |
 | **Topic Total** | | **8.0** |
 
-#### 8.2 Move Semantics & Value Categories Intro — 8 Hours 🟢 Essential
+#### 8.2 Move Semantics & Value Categories Intro — 10 Hours 🟢 Essential
 - [ ] **Lvalues vs Rvalues:** Conceptual distinction, `std::move` (cast to rvalue, does not move by itself).
 - [ ] **Move Operations:** Writing a move constructor and move assignment operator (`noexcept`), moved-from state validity.
+- [ ] **`noexcept` & Basic Exception Safety Primer:** Why `noexcept` matters for `std::vector` reallocation (`std::move_if_noexcept`), conditional `noexcept(expr)`, and Basic vs Strong vs Nothrow guarantees (full error-handling treatment in Phase 15).
 - [ ] **Copy Elision:** RVO / NRVO and guaranteed copy elision (C++17).
+
+##### Concept Spotlight: `noexcept`, Conditional `noexcept`, and Move Safety
+
+**What it is:** `noexcept` declares that a function will not throw exceptions (calling `std::terminate` if one escapes). `noexcept(expr)` enables conditional non-throwing guarantees based on compile-time conditions.  
+**Why it matters:** `std::vector` must preserve the **strong exception guarantee** when growing and reallocating. If your move constructor is *not* `noexcept`, `std::vector` falls back to **copying** elements instead of moving them (`std::move_if_noexcept`), silently destroying performance! Furthermore, resource-owning classes must implement the complete **Rule of Five** (or Rule of Zero) with self-assignment and self-move safety.  
+**Prerequisites:** Phase 7.2 (special member functions & Rule of Five), Phase 8.2 (move semantics).  
+**Example (Requires C++14 or later — uses `std::exchange`):**
+```cpp
+// Requires C++14 or later (uses std::exchange)
+#include <cassert>
+#include <utility>
+#include <vector>
+
+struct FastBuffer {
+    int* data = nullptr;
+
+    FastBuffer() = default;
+    explicit FastBuffer(int v) : data(new int(v)) {}
+    ~FastBuffer() { delete data; }
+
+    FastBuffer(const FastBuffer& other)
+        : data(other.data ? new int(*other.data) : nullptr) {}
+
+    FastBuffer& operator=(const FastBuffer& other) {
+        if (this == &other) return *this;
+        int* copy = other.data ? new int(*other.data) : nullptr; // strong exception safety
+        delete data;
+        data = copy;
+        return *this;
+    }
+
+    FastBuffer(FastBuffer&& other) noexcept
+        : data(std::exchange(other.data, nullptr)) {}
+
+    FastBuffer& operator=(FastBuffer&& other) noexcept {
+        if (this == &other) return *this; // self-move safe
+        delete data;
+        data = std::exchange(other.data, nullptr);
+        return *this;
+    }
+};
+
+template <typename T>
+void swap_if_safe(T& a, T& b) noexcept(noexcept(T(std::move(a))) && noexcept(a = std::move(b))) {
+    T tmp(std::move(a));
+    a = std::move(b);
+    b = std::move(tmp);
+}
+
+int main() {
+    FastBuffer a(10), b(20);
+    swap_if_safe(a, b);
+    assert(*a.data == 20 && *b.data == 10);
+}
+```
+**Common mistakes:** Omitting `noexcept` on move constructors or move assignment operators, omitting assignment operators when defining custom copy/move constructors (breaking Rule of Five), deleting before allocating in copy assignment (breaking strong exception safety), or failing to guard against self-move (`a = std::move(a)`).  
+**Practice:** Create a class logging `"Copy"` and `"Move"`, push 10 elements into a `std::vector`, and compare output with and without `noexcept` on the move constructor.  
+**Further reading:** [cppreference: `noexcept` specifier](https://en.cppreference.com/cpp/language/noexcept_spec), [C++ Core Guidelines F.6](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#f6-if-your-function-must-not-throw-declare-it-noexcept).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | Lvalues, rvalues & rvalue references (`T&&`) | Theory/Code | 3.0 |
-| `std::move`, move constructors & `noexcept` | Coding | 3.5 |
+| `std::move`, move constructors & `noexcept` / `move_if_noexcept` | Coding | 5.5 |
 | Copy elision (RVO/NRVO) | Theory | 1.5 |
-| **Topic Total** | | **8.0** |
+| **Topic Total** | | **10.0** |
 
 #### 8.3 Attributes, Nested Types & Keywords — 5 Hours 🔵 Recommended
 - [ ] **Attributes:** `[[nodiscard]]`, `[[maybe_unused]]`, `[[deprecated]]`, `[[fallthrough]]`.
@@ -911,20 +1097,24 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Implementation & unit assertions | Project | 5.0 |
 | **Topic Total** | | **5.0** |
 
-**Phase 8 Total:** 30 Hours
+**Phase 8 Total:** 32 Hours
 
 ### Expected Learning Outcomes & Completion Criteria
 - **Checkpoint:** Implement a resource-owning class (e.g., `Buffer` or `Matrix`) with Rule of Five, `noexcept` move operations, and idiomatic `operator+`, `operator==`, and `operator<<`.
+
+### Recommended Resources & Methodology
+- **Resources:** *LearnCpp* Chapters 21 & 22 (Operator Overloading & Move Semantics), *cppreference* Named Casts & Attributes.
+- **Methodology:** 20% reading, 45% coding & operator drills, 20% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 9: Standard Template Library (STL)
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 52 Hours (~4.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 55 Hours (~4.6 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 8
-- **Parallelizable With:** Phase 21 (CMake basics)
+- **Parallelizable With:** Phase 20, Phase 21 (CMake basics)
 
 ### Learning Objectives
 - Select the optimal STL container for any access, insertion, and memory pattern.
@@ -968,17 +1158,41 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Custom key comparators & hashers | Exercises | 2.5 |
 | **Topic Total** | | **10.0** |
 
-#### 9.4 Iterators & Invalidation Rules — 7 Hours 🟢 Essential
+#### 9.4 Iterators & Invalidation Rules — 8 Hours 🟢 Essential
 - [ ] **Iterator Categories:** Input, Output, Forward, Bidirectional, Random Access, Contiguous (C++20).
-- [ ] **Invalidation:** When `vector`, `deque`, `map`, `unordered_map` invalidate iterators/references.
+- [ ] **Invalidation vs Reference Stability:** Distinguishing iterator invalidation from pointer/reference stability across `vector`, `deque`, `map`, and `unordered_map`.
 - [ ] **Iterator Adapters:** `std::back_inserter`, `reverse_iterator`, `std::move_iterator`.
+
+##### Concept Spotlight: `std::unordered_map` Invalidation & Reference Stability
+
+**What it is:** In node-based associative/unordered containers (`std::unordered_map`, `std::map`), erasing an element invalidates only iterators/references to the erased element. On **rehash** (`insert`/`emplace` exceeding `max_load_factor`), `std::unordered_map` invalidates **all iterators**, **but pointers and references to existing elements remain valid**.  
+**Why it matters:** Storing a `const Value&` or `Value*` to an element inside `std::unordered_map` remains valid across insertions (unlike `std::vector`, where reallocation invalidates *everything*), whereas storing an `iterator` breaks on rehash! Conversely, `std::deque` `push_front`/`push_back` invalidates *iterators* while preserving *references*.  
+**Prerequisites:** Phase 9.1 (`vector`, `deque`), Phase 9.3 (`unordered_map`).  
+**Example:**
+```cpp
+#include <unordered_map>
+#include <cassert>
+
+int main() {
+    std::unordered_map<int, int> m{{1, 100}};
+    int& ref = m[1];
+    auto it = m.find(1);
+    assert(it != m.end() && it->second == 100); // `it` is valid before rehash
+    m.rehash(1024); // Invalidates `it` (do not dereference `it` after this!),
+                    // but `ref` remains valid per the C++ standard.
+    assert(ref == 100);
+}
+```
+**Common mistakes:** Holding `std::vector` iterators/references across `push_back`, or holding `std::unordered_map` iterators across `insert` without calling `reserve()`.  
+**Practice:** Write a small test demonstrating `vector` reference invalidation vs `unordered_map` reference stability across rehash under ASan.  
+**Further reading:** [cppreference: `std::unordered_map`](https://en.cppreference.com/cpp/container/unordered_map), [Iterator Invalidation Rules](https://en.cppreference.com/cpp/container#Iterator_invalidation).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | Iterator hierarchy & categories | Theory/Code | 2.5 |
-| Container-specific iterator invalidation rules | Theory/Code | 2.5 |
+| Container iterator invalidation vs pointer/reference stability | Theory/Code | 3.5 |
 | Iterator adapters (`back_inserter`, reverse, stream) | Coding | 2.0 |
-| **Topic Total** | | **7.0** |
+| **Topic Total** | | **8.0** |
 
 #### 9.5 STL Algorithms & Numeric Utilities — 10 Hours 🟢 Essential
 - [ ] **Non-Modifying & Modifying:** `find`, `find_if`, `count_if`, `all_of`/`any_of`, `transform`, `copy_if`, `std::erase_if` (C++20).
@@ -992,16 +1206,18 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Heap, set & `<numeric>` algorithms + complexity | Coding | 3.0 |
 | **Topic Total** | | **10.0** |
 
-#### 9.6 `std::span` & `std::ranges` / Views (C++20) — 5 Hours 🔵 Recommended
-- [ ] **`std::span`:** Non-owning view over contiguous memory (`vector`, `array`, C-array).
-- [ ] **`std::ranges` & Views:** Lazy range pipelines (`views::filter`, `views::transform`, `views::take`), projections.
+#### 9.6 `std::span`, `std::ranges` & Core Utilities — 7 Hours 🔵 Recommended
+- [ ] **`std::span` (C++20):** Non-owning view over contiguous memory (`vector`, `array`, C-array).
+- [ ] **`std::ranges` & Views (C++20):** Lazy range pipelines (`views::filter`, `views::transform`, `views::take`), projections.
 - [ ] **Core Utilities:** `std::pair`, `std::tuple`, `std::exchange`, `<chrono>` (`steady_clock`, `duration`, C++20 calendar/timezones), `std::byte`, and why C++11 disallowed Copy-on-Write (CoW) for `std::string`.
+- [ ] **Regular Expressions (`<regex>`, C++11):** `std::regex`, `std::smatch`, `std::regex_search` / `regex_match` — pattern matching use cases and why `std::regex` has slow compile/runtime performance (prefer string algorithms or CTRE in hot paths).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | `std::span` for container-agnostic interfaces | Coding | 2.0 |
 | `std::ranges` algorithms & lazy `views` pipelines | Coding | 3.0 |
-| **Topic Total** | | **5.0** |
+| `<chrono>`, `<tuple>`, and `<regex>` (with performance caveats) | Coding | 2.0 |
+| **Topic Total** | | **7.0** |
 
 #### 9.7 Phase 9 Project — 5 Hours 🟢 Essential
 - [ ] **Project:** *File-Based Inventory or Expense Tracker* (Uses `unordered_map`, `vector`, `sort`, `ranges` filtering, and `priority_queue` for top-N queries).
@@ -1011,22 +1227,30 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Inventory / Expense Tracker implementation | Project | 5.0 |
 | **Topic Total** | | **5.0** |
 
-**Phase 9 Total:** 52 Hours
+**Phase 9 Total:** 55 Hours
 
 ### Expected Learning Outcomes & Completion Criteria
 - **Checkpoint:** Given 10 problem scenarios, select the right STL container and algorithm with exact time/space complexity and zero iterator invalidation bugs.
+
+### Recommended Resources & Methodology
+- **Resources:** *cppreference* Containers/Algorithms/Ranges, *A Tour of C++ (3rd Ed.)* (Ch. 10–13), CppCon *105 STL Algorithms in Less Than an Hour* (Jonathan Boccara).
+- **Methodology:** 20% reading, 45% STL & ranges coding drills, 20% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 10: Data Structures and Algorithms
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 80 Hours (~6.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 100 Hours (~5.5 weeks at 3 hrs/day)
 - **Recommended Study Hours/Day:** 2–3 hours/day
 - **Prerequisites:** Phase 9
-- **Parallelizable With:** Phase 11, Phase 20
+- **Parallelizable With:** Phase 11, Phase 20, Phase 21
 
 > **Note:** DSA is *not* a replacement for learning the C++ language. This phase builds algorithmic problem-solving and from-scratch implementation skills using C++.
+
+### Learning Objectives
+- Implement foundational linear, hash-based, tree, heap, trie, and graph data structures from scratch in modern C++.
+- Prove time and space complexity bounds and select optimal algorithmic paradigms (DP, greedy, backtracking, two pointers, sliding window, range queries).
 
 ### Topics & Detailed Time Breakdown
 
@@ -1090,36 +1314,50 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Fenwick trees (BIT) & Sparse tables | Coding | 3.5 |
 | **Topic Total** | | **10.0** |
 
-#### 10.6 Algorithmic Paradigms & Problem-Solving Techniques — 18 Hours 🟢 Essential
+#### 10.6 Algorithmic Paradigms & Problem-Solving Techniques — 26 Hours 🟢 Essential
 - [ ] **Core Paradigms:** Recursion & backtracking, greedy algorithms, divide and conquer.
 - [ ] **Dynamic Programming:** Memoization (top-down), tabulation (bottom-up), 1D/2D/knapsack/LCS patterns.
 - [ ] **Array & String Techniques:** Sliding window, two pointers, prefix sums, bit manipulation, KMP/Rabin-Karp string matching.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
-| Two pointers, sliding window & prefix sums | Exercises | 4.0 |
-| Backtracking, greedy & divide and conquer | Exercises | 4.5 |
-| Dynamic programming (memoization & tabulation) | Exercises | 6.0 |
-| Bit manipulation & string matching (KMP/Rabin-Karp) | Exercises | 3.5 |
-| **Topic Total** | | **18.0** |
+| Two pointers, sliding window & prefix sums | Exercises | 6.0 |
+| Backtracking, greedy & divide and conquer | Exercises | 6.5 |
+| Dynamic programming (memoization & tabulation) | Exercises | 8.5 |
+| Bit manipulation & string matching (KMP/Rabin-Karp) | Exercises | 5.0 |
+| **Topic Total** | | **26.0** |
 
-**Phase 10 Total:** 80 Hours
+#### 10.7 Spaced Revision, Retrieval Practice & DSA Assessment — 12 Hours 🟢 Essential
+- [ ] **Cumulative Recall:** Re-implementing core structures (HashMap, BST, Dijkstra, 1D/2D DP) from memory without reference.
+- [ ] **Timed Problem Sets & Complexity Audit:** Solving mixed unseen problems and proving time/space bounds.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Closed-book structure & algorithm re-implementation | Revision | 6.0 |
+| Timed mixed-problem assessment & complexity review | Assessment | 6.0 |
+| **Topic Total** | | **12.0** |
+
+**Phase 10 Total:** 100 Hours
 
 ### Practical Exercises & Project
 - **Project:** *DSA Library & Benchmark Suite* (included across 10.1–10.5) — Implement custom Vector, LinkedList, HashMap, BST, Trie, and Graph algorithms with test cases.
 
 ### Expected Learning Outcomes & Completion Criteria
-- **Checkpoint:** Solve 30–50 curated medium-level algorithmic problems (arrays, trees, graphs, DP) in C++ with clean time/space complexity analysis.
+- **Checkpoint:** Solve 30–50 curated medium-level algorithmic problems (arrays, trees, graphs, DP) in C++ with clean time/space complexity analysis, and pass closed-book implementations of BFS/DFS, Dijkstra, and Binary Search without syntax errors.
+
+### Recommended Resources & Methodology
+- **Resources:** *CP-Algorithms* (`cp-algorithms.com`), *Competitive Programmer's Handbook*, *cppreference* `<algorithm>`.
+- **Methodology:** 15% theory, 55% problem-solving & from-scratch implementation, 15% debugging/profiling, 15% spaced retrieval practice.
 
 ---
 
-## PHASE 11: Modern C++ (C++11, C++14, C++17, C++20, C++23, C++26)
+## PHASE 11: Modern C++ (C++11, C++14, C++17, C++20, C++23, C++26 Working Draft)
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 46 Hours (~4 weeks at 2 hrs/day)
+- **Estimated Duration:** 50 Hours (~4.2 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 9
-- **Parallelizable With:** Phase 10, Phase 15
+- **Parallelizable With:** Phase 10, Phase 20, Phase 21
 
 ### Learning Objectives
 - Distinguish standardized C++ features across C++11, C++14, C++17, C++20, and C++23.
@@ -1152,7 +1390,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 #### 11.3 C++20 Paradigm Shifts — 15 Hours 🔵 Recommended
 - [ ] **The Big Four:** **Concepts** (`requires`, `concept`), **Ranges** (`std::ranges`, `std::views`), **Coroutines** (`co_await`, `co_yield`, `co_return`), **Modules** (`export module`, `import`).
-- [ ] **Other Key C++20:** Three-way comparison (`<=>` spaceship operator), `consteval` & `constinit`, designated initializers, `std::format`, `std::span`, `std::jthread` & `std::stop_token`.
+- [ ] **Other Key C++20:** Three-way comparison (`<=>` spaceship operator), `consteval` & `constinit`, designated initializers (aggregates only, declaration order required), `std::format`, `std::span`, `std::jthread` & `std::stop_token`.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
@@ -1175,20 +1413,42 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | **Topic Total** | | **7.0** |
 
 #### 11.5 C++26 Evolving Landscape — 5 Hours ⚪ Optional
-- [ ] **Status Awareness (Standardized vs In-Progress vs Compiler Support):**
-  - *Adopted/Standardized for C++26:* Contracts (assertions/pre/post-conditions), `std::execution` (`sender`/`receiver` async model), hazard pointers & RCU, `= delete("reason")`, pack indexing, placeholder `_`.
-  - *Evolving / Experimental:* Static Reflection (P2996).
+- [ ] **Standardization Status Distinction (Published Standard vs. Working Draft vs. Experimental Support):**
+  - *Published ISO Standards:* C++11, C++14, C++17, C++20, C++23 (officially published ISO standards with broad compiler support).
+  - *Voted into the C++26 Working Draft (NOT yet a published ISO standard; compiler/stdlib support varies from experimental to absent):*
+    - **Static Reflection (`P2996`):** Adopted into the C++26 Working Draft in **June 2025** (`<meta>`, `^^` reflection operator, `[: :]` splicers). Currently available only via experimental flags/forks (e.g., GCC 16 `-freflection` or experimental Clang `p2996` forks)—**not production-ready**.
+    - **Contracts (`P2900`):** Preconditions/postconditions and `contract_assert` voted into the C++26 Working Draft; implementation support remains experimental/incomplete.
+    - **`std::execution` (`P2300`):** `sender`/`receiver` asynchronous execution model voted into the C++26 Working Draft; standard-library shipping coverage is still emerging.
+    - **Other Working-Draft Additions:** Hazard pointers (`P2530`), RCU, `= delete("reason")`, pack indexing, placeholder `_`, and `<simd>` (`P1928`).
+  - *Rule for Production Codebases:* Working-draft adoption means WG21 has accepted the wording into the draft standard—it does **not** mean universal compiler availability or final publication stability.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
-| Reviewing C++26 adopted papers (`std::execution`, Contracts, RCU) | Theory | 3.0 |
-| Static reflection (P2996) & checking compiler support matrices | Theory | 2.0 |
+| Reviewing C++26 working-draft features (`std::execution`, Contracts, RCU) | Theory | 3.0 |
+| C++26 Working Draft Reflection (`P2996`) & checking `cppreference` compiler support matrices | Theory | 2.0 |
 | **Topic Total** | | **5.0** |
 
-**Phase 11 Total:** 46 Hours
+#### 11.6 Phase 11 Mini-Project — 4 Hours 🔵 Recommended
+- [ ] **Mini-Project: *C++20/23 Log Analyzer & Modernizer***
+  - **Purpose:** Apply modern C++ idioms end-to-end by refactoring a C++98-style log processor into idiomatic C++20/23.
+  - **Prerequisites:** Phase 11.1–11.4.
+  - **Required Features & Technical Concepts:** `std::string_view`, structured bindings, `if constexpr`, `std::ranges`/`views` filtering pipeline, `std::format`, and `std::expected` error returns.
+  - **Expected Deliverable & Testing Criteria:** Warning-free C++20/23 build passing ASan/UBSan with unit assertions on malformed log lines.
+  - **Optional Extensions:** Add C++20 `<=>` three-way comparison on log timestamps and a custom C++20 Concept for filter predicates.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| C++20/23 Log Analyzer & Modernizer implementation & tests | Project | 4.0 |
+| **Topic Total** | | **4.0** |
+
+**Phase 11 Total:** 50 Hours
 
 ### Expected Learning Outcomes & Completion Criteria
-- **Checkpoint:** Modernize a legacy C++98/03-style codebase into idiomatic C++20/23 using smart pointers, `std::string_view`, structured bindings, `std::ranges`, `std::format`, and `std::expected`.
+- **Checkpoint:** Modernize a legacy C++98/03-style codebase into idiomatic C++20/23 using smart pointers, `std::string_view`, structured bindings, `std::ranges`, `std::format`, and `std::expected`, without using unstandardized C++26 working-draft features in production targets.
+
+### Recommended Resources & Methodology
+- **Resources:** *Effective Modern C++* (Scott Meyers), *A Tour of C++ (3rd Ed.)*, *cppreference* Compiler Support Matrix (`en.cppreference.com/w/cpp/compiler_support`).
+- **Methodology:** 25% reading, 40% refactoring & feature drills, 20% mini-project, 15% spaced revision.
 
 ---
 
@@ -1198,7 +1458,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 - **Estimated Duration:** 32 Hours (~2.5 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 11
-- **Parallelizable With:** Phase 24
+- **Parallelizable With:** Phase 13, Phase 15
 
 ### Learning Objectives
 - Apply SOLID principles without over-engineering.
@@ -1252,15 +1512,24 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 **Phase 12 Total:** 32 Hours
 
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Refactor a tightly coupled multi-class hierarchy into decoupled Hexagonal/Event-Driven modules using value semantics (`std::variant`/type erasure) and dependency inversion, verified with zero circular `#include` dependencies.
+
+### Recommended Resources & Methodology
+- **Resources:** *C++ Core Guidelines* (Interfaces `I.*`, Classes `C.*`), Sean Parent's *Inheritance Is The Base Class of Evil* (GoingNative), *C++ Software Design* (Klaus Iglberger).
+- **Methodology:** 25% reading, 30% architecture diagramming & exercises, 30% refactoring project, 15% spaced review.
+
 ---
 
 ## PHASE 13: Templates and Generic Programming
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 48 Hours (~4 weeks at 2 hrs/day)
+- **Estimated Duration:** 52 Hours (~4.3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 11
-- **Parallelizable With:** Phase 14
+- **Parallelizable With:** Phase 12, Phase 15
+
+> **Sequencing Note:** Completing `13.1–13.2` (template basics & variadics) unlocks `14.3–14.4` (`std::allocator_traits` and templated pools).
 
 ### Learning Objectives
 - Write reusable, type-safe function and class templates with clean error messages.
@@ -1307,6 +1576,39 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 - [ ] **Concepts:** Defining `concept`, `requires` clauses, `requires` expressions, standard `<concepts>` header.
 - [ ] **Subsumption:** Why Concepts replace SFINAE with readable diagnostics and better overload ordering.
 
+##### Concept Spotlight: C++20 Concepts & Constraint Subsumption
+
+**What it is:** A `concept` is a compile-time predicate constraining template parameters (`<concepts>`, C++20), replacing verbose SFINAE (`std::enable_if`). Subsumption orders overloads so a more specific concept automatically wins over a less specific one.  
+**Why it matters:** Concepts turn pages of unreadable template instantiation errors into single-line diagnostics at the call site and eliminate ambiguous overloads cleanly.  
+**Prerequisites:** Phase 13.1 (templates), Phase 13.3 (type traits/SFINAE).  
+**Example (Requires C++20 or later):**
+```cpp
+// Requires C++20 or later (Concepts)
+#include <concepts>
+#include <iostream>
+
+template <typename T>
+concept Addable = requires(T a, T b) {
+    { a + b } -> std::convertible_to<T>;
+};
+
+template <typename T>
+concept SignedAddable = Addable<T> && std::signed_integral<T>; // subsumes Addable<T>
+
+template <Addable T>
+T combine(T a, T b) { return a + b; }
+
+template <SignedAddable T>
+T combine(T a, T b) { return a + b; } // Unambiguously preferred for int!
+
+int main() {
+    std::cout << combine(3, 4) << '\n';
+}
+```
+**Common mistakes:** Writing two unrelated `requires` expressions instead of composing named `concept`s (subsumption only works on atomic constraints / named concepts, not arbitrary `std::is_..._v` booleans).  
+**Practice:** Rewrite an existing `std::enable_if_t<std::is_integral_v<T>>` function template using `std::integral<T>` and compare error output when passing a `std::string`.  
+**Further reading:** [cppreference: Constraints and concepts](https://en.cppreference.com/cpp/language/constraints) and Phase 13.4 above.
+
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | Defining concepts & `requires` expressions | Coding | 4.0 |
@@ -1334,17 +1636,39 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | `constexpr`, `consteval`, `constinit` & compile-time computation | Coding | 5.0 |
 | **Topic Total** | | **5.0** |
 
-**Phase 13 Total:** 48 Hours
+#### 13.7 Phase 13 Mini-Project — 4 Hours 🟣 Advanced
+- [ ] **Mini-Project: *Generic `FixedVector<T, N>` & Concept-Constrained Formatter***
+  - **Purpose:** Apply template parameterization, variadic perfect forwarding, type traits, and C++20 Concepts in a zero-heap-allocation container.
+  - **Prerequisites:** Phase 13.1–13.6.
+  - **Required Features & Technical Concepts:** Class template with NTTP capacity `N`, `emplace_back` via variadic perfect forwarding, `requires` constraints for `std::copyable`/`std::movable`, and `if constexpr` optimizations for trivially copyable types.
+  - **Expected Deliverable & Testing Criteria:** Header-only `FixedVector<T, N>` passing `static_assert` trait checks and runtime ASan/UBSan tests for non-trivial types (`std::string`).
+  - **Optional Extensions:** Add C++20 `std::ranges` compatibility and compile-time `constexpr` `FixedVector` support.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Generic `FixedVector<T, N>` implementation & `static_assert` tests | Project | 4.0 |
+| **Topic Total** | | **4.0** |
+
+**Phase 13 Total:** 52 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Build `FixedVector<T, N>` and convert a legacy SFINAE `std::enable_if` API to C++20 Concepts with clean compiler diagnostics on invalid types.
+
+### Recommended Resources & Methodology
+- **Resources:** *C++ Templates: The Complete Guide (2nd Ed.)*, *cppreference* `<type_traits>` & `<concepts>`, *C++ Insights* (`cppinsights.io`).
+- **Methodology:** 25% reading, 40% template drills & `cppinsights.io` inspection, 20% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 14: Advanced Memory Management and Resource Management
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 36 Hours (~3 weeks at 2 hrs/day)
+- **Estimated Duration:** 40 Hours (~3.3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
-- **Prerequisites:** Phase 6, Phase 13 (basics)
-- **Parallelizable With:** Phase 13
+- **Prerequisites:** Phase 6, Phase 11, Phase 13 (13.1–13.2 template basics required for 14.3–14.4)
+- **Parallelizable With:** Phase 12, Phase 15
+
+> **Sequencing Note:** Topics `14.1–14.2` (alignment, padding, placement `new`, lifetime) build directly on Phase 6 & 11; topics `14.3–14.4` (`std::allocator_traits`, `std::pmr`, templated pools) build on Phase 13.1–13.2.
 
 ### Learning Objectives
 - Control object alignment, padding, and manual object lifetime safely.
@@ -1366,6 +1690,39 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 #### 14.2 Placement `new` & Manual Lifetime — 6 Hours 🟣 Advanced
 - [ ] **Placement `new`:** Constructing objects in pre-allocated raw buffers, explicit destructor calls (`ptr->~T()`).
 - [ ] **`std::launder` & `std::start_lifetime_as` (C++23):** Avoiding pointer optimization UB.
+
+##### Concept Spotlight: Aligned Placement `new`, Explicit Destruction & `std::launder`
+
+**What it is:** Placement `new` (`new (addr) T(args...)`, `<new>`) constructs an object at an already-allocated, properly aligned memory address without calling the global heap allocator.  
+**Why it matters:** Arena allocators, fixed pools, `std::optional`, and `std::variant` rely on separating raw storage allocation from object lifetime. Calling `delete` on placement-`new` storage is UB; you must call `ptr->~T()` manually and use `std::launder` (C++17) when reusing storage for a new object through an old pointer.  
+**Prerequisites:** Phase 14.1 (`alignas`, `alignof`, object lifetime).  
+**Example (Requires C++17 or later — uses `std::byte` and `std::launder`):**
+```cpp
+// Requires C++17 or later (uses std::byte and std::launder)
+#include <cassert>
+#include <cstddef>
+#include <new>
+
+struct Packet {
+    const int id; // const member makes std::launder important on reuse
+    explicit Packet(int i) : id(i) {}
+};
+
+int main() {
+    alignas(Packet) std::byte storage[sizeof(Packet)];
+    Packet* p1 = ::new (static_cast<void*>(storage)) Packet(1);
+    assert(p1->id == 1);
+    p1->~Packet(); // Must destroy explicitly; never call `delete p1`
+
+    ::new (static_cast<void*>(storage)) Packet(2);
+    Packet* p2 = std::launder(reinterpret_cast<Packet*>(storage));
+    assert(p2->id == 2);
+    p2->~Packet();
+}
+```
+**Common mistakes:** Forgetting `alignas(T)` on the backing byte buffer (misaligned UB), calling `delete` instead of `~T()`, or reading through a pre-existing pointer after reconstructing a `const`-membered object without `std::launder`.  
+**Practice:** Construct and destroy three `std::string` objects sequentially inside a single `alignas(std::string) std::byte` buffer under ASan/UBSan.  
+**Further reading:** [cppreference: `std::launder`](https://en.cppreference.com/cpp/utility/launder) and Phase 14.3–14.4 (`std::pmr` & custom allocators).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
@@ -1405,16 +1762,36 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Allocation profiling & benchmarking | Practice | 2.0 |
 | **Topic Total** | | **6.0** |
 
-**Phase 14 Total:** 36 Hours
+#### 14.6 Phase 14 Mini-Project — 4 Hours 🟣 Advanced
+- [ ] **Mini-Project: *Arena vs. Pool Allocator Prototype & `std::pmr` Comparison***
+  - **Purpose:** Verify manual object lifetime, alignment, and allocator performance on real workloads.
+  - **Prerequisites:** Phase 14.1–14.5.
+  - **Required Features & Technical Concepts:** Aligned bump/arena allocator (`alignas`), fixed-size free-list pool allocator, placement `new` / explicit `~T()`, and `std::pmr::monotonic_buffer_resource` test harness.
+  - **Expected Deliverable & Testing Criteria:** Zero leaks, zero misalignment UB under UBSan/ASan, and measured allocation throughput comparison vs `std::allocator`.
+  - **Optional Extensions:** Wrap the Arena allocator as a custom `std::pmr::memory_resource` subclass.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Arena/Pool prototype implementation, ASan/UBSan & timing tests | Project | 4.0 |
+| **Topic Total** | | **4.0** |
+
+**Phase 14 Total:** 40 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Pass ASan and UBSan (`-fsanitize=address,undefined`) on manual placement `new` and custom Arena/Pool allocator code with zero alignment or lifetime violations.
+
+### Recommended Resources & Methodology
+- **Resources:** *cppreference* `<memory_resource>` & Object Lifetime, CppCon talks on `std::pmr` (Pablo Halpern) & Data-Oriented Design (Mike Acton).
+- **Methodology:** 20% reading, 40% allocator coding & sanitizer checks, 25% mini-project, 15% spaced revision.
 
 ---
 ## PHASE 15: Exception Handling and Error Management
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 22 Hours (~2 weeks at 2 hrs/day)
+- **Estimated Duration:** 26 Hours (~2.2 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 11
-- **Parallelizable With:** Phase 11, Phase 16
+- **Parallelizable With:** Phase 12, Phase 13
 
 ### Learning Objectives
 - Choose appropriately between exceptions, error codes, `std::optional`, and `std::expected`.
@@ -1432,21 +1809,22 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | `assert`, `static_assert` & defensive invariants | Coding | 2.5 |
 | **Topic Total** | | **5.0** |
 
-#### 15.2 Exceptions & Stack Unwinding — 6 Hours 🟢 Essential
+#### 15.2 Exceptions, Stack Unwinding & Diagnostics — 7 Hours 🟢 Essential
 - [ ] **Mechanics:** `try`, `catch`, `throw`, catching by `const` reference, `std::exception` hierarchy.
-- [ ] **Custom Exceptions:** Inheriting from `std::runtime_error` / `std::logic_error`.
+- [ ] **Custom Exceptions & Propagation:** Inheriting from `std::runtime_error` / `std::logic_error`, `std::exception_ptr` & `std::nested_exception` (propagating exceptions across threads and layered error context).
+- [ ] **Modern Diagnostics:** `std::source_location` (`<source_location>`, C++20) and `std::stacktrace` (`<stacktrace>`, C++23 — note partial stdlib/linker flag requirements such as `-lstdc++exp` on some GCC versions).
 - [ ] **Stack Unwinding:** Deterministic destructor execution during unwinding; why destructors must never throw.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | `try`/`catch`/`throw` & `std::exception` hierarchy | Coding | 2.5 |
-| Custom exception classes & stack unwinding | Coding | 2.5 |
-| Exception cost & when exceptions are disabled (`-fno-exceptions`) | Theory | 1.0 |
-| **Topic Total** | | **6.0** |
+| Custom exceptions, `exception_ptr` & `nested_exception` | Coding | 2.5 |
+| `std::source_location`, `<stacktrace>` & unwinding | Coding | 2.0 |
+| **Topic Total** | | **7.0** |
 
 #### 15.3 Exception Safety Guarantees & `noexcept` — 6 Hours 🔵 Recommended
 - [ ] **Guarantees:** Nothrow (`noexcept`), Strong (commit-or-rollback, copy-and-swap), Basic (no leaks, valid state), No guarantee.
-- [ ] **`noexcept` Specifier & Operator:** Why `noexcept` matters for `std::vector` move reallocation.
+- [ ] **`noexcept` Specifier & Operator:** Building on the Phase 8.2 primer—formal rules for `std::terminate`, conditional `noexcept(expr)`, and `std::move_if_noexcept`.
 - [ ] **RAII-Based Safety:** Eliminating manual `try/catch` cleanup blocks.
 
 | Subtopic | Type | Estimated Hours |
@@ -1463,17 +1841,37 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | `std::expected` & monadic error composition | Coding | 5.0 |
 | **Topic Total** | | **5.0** |
 
-**Phase 15 Total:** 22 Hours
+#### 15.5 Phase 15 Mini-Project — 3 Hours 🔵 Recommended
+- [ ] **Mini-Project: *Resilient Config Parser with `std::expected` & `std::source_location`***
+  - **Purpose:** Combine value-based error handling with structured diagnostics and exception-safe RAII resource boundaries.
+  - **Prerequisites:** Phase 15.1–15.4.
+  - **Required Features & Technical Concepts:** Parse key-value config files returning `std::expected<Config, ParseError>` enriched with `std::source_location` and line numbers, plus `noexcept` move operations.
+  - **Expected Deliverable & Testing Criteria:** Unit tests verifying invalid syntax, missing files, and strong safety guarantees without resource leaks under ASan.
+  - **Optional Extensions:** Add `std::error_code` OS file-open error mapping and `std::nested_exception` wrapping for boundary adapters.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Resilient Config Parser implementation & error-path tests | Project | 3.0 |
+| **Topic Total** | | **3.0** |
+
+**Phase 15 Total:** 26 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Design an API boundary clearly separating programmer bugs (`assert`) from recoverable domain errors (`std::expected`) and exceptional failures, passing leak-free stack-unwinding tests.
+
+### Recommended Resources & Methodology
+- **Resources:** *C++ Core Guidelines* (Error Handling `E.*`), *cppreference* `<expected>`, `<source_location>`, `<exception>`.
+- **Methodology:** 20% reading, 45% error-path exercises, 20% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 16: File Handling, Streams and Serialization
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 26 Hours (~2 weeks at 2 hrs/day)
+- **Estimated Duration:** 29 Hours (~2.4 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 11, Phase 15
-- **Parallelizable With:** Phase 15, Phase 22
+- **Parallelizable With:** Phase 12, Phase 13, Phase 22
 
 ### Learning Objectives
 - Read and write text and binary files safely using C++ streams and `std::filesystem`.
@@ -1521,17 +1919,37 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | JSON & XML parsing/serialization in C++ | Coding | 4.0 |
 | **Topic Total** | | **8.0** |
 
-**Phase 16 Total:** 26 Hours
+#### 16.5 Phase 16 Mini-Project — 3 Hours 🔵 Recommended
+- [ ] **Mini-Project: *Binary/JSON Snapshot & `std::filesystem` Directory Indexer***
+  - **Purpose:** Combine filesystem traversal, safe binary framing, and JSON serialization.
+  - **Prerequisites:** Phase 16.1–16.4.
+  - **Required Features & Technical Concepts:** Recursively index a directory tree (`std::filesystem`), serialize metadata to both a versioned binary file (length-prefixed strings, explicit fixed-width fields) and JSON, and print a summary table via `std::format`.
+  - **Expected Deliverable & Testing Criteria:** Round-trip verification confirming identical deserialized records from both binary and JSON snapshots.
+  - **Optional Extensions:** Add memory-mapped file checksum computation for large files.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Directory Indexer & round-trip serialization tests | Project | 3.0 |
+| **Topic Total** | | **3.0** |
+
+**Phase 16 Total:** 29 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Serialize and deserialize a non-trivial record collection to both JSON and portable binary format with stream error checking and `std::filesystem` path safety.
+
+### Recommended Resources & Methodology
+- **Resources:** *cppreference* `<filesystem>`, `<fstream>`, `<format>`, `nlohmann/json` documentation.
+- **Methodology:** 20% reading, 45% I/O exercises, 20% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 17: Multithreading and Concurrency
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 56 Hours (~4.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 58 Hours (~4.8 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2–3 hours/day
 - **Prerequisites:** Phase 14, Phase 15
-- **Parallelizable With:** Phase 23
+- **Parallelizable With:** Phase 12, Phase 22, Phase 24
 
 ### Learning Objectives
 - Write data-race-free concurrent C++ programs using `std::jthread`, mutexes, and condition variables.
@@ -1550,17 +1968,18 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | `std::jthread`, `std::stop_token` & passing arguments safely | Coding | 4.0 |
 | **Topic Total** | | **8.0** |
 
-#### 17.2 Mutexes, Locks & Deadlock Prevention — 10 Hours 🟢 Essential
+#### 17.2 Mutexes, Locks & Deadlock Prevention — 11 Hours 🟢 Essential
 - [ ] **Race Conditions & Mutual Exclusion:** `std::mutex`, `std::recursive_mutex`, `std::shared_mutex` (readers-writer lock, C++17).
 - [ ] **RAII Lock Wrappers:** `std::lock_guard`, `std::unique_lock`, `std::scoped_lock` (C++17 deadlock-free multi-lock).
+- [ ] **One-Time & Thread-Local Init:** `std::call_once` / `std::once_flag` (`<mutex>`) and `thread_local` storage duration in concurrent workloads.
 - [ ] **Hazards:** Deadlocks, livelocks, starvation, lock ordering.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | Data races, `std::mutex` & `lock_guard` | Coding | 3.5 |
-| `unique_lock`, `scoped_lock` & `shared_mutex` | Coding | 3.5 |
+| `unique_lock`, `scoped_lock`, `shared_mutex` & `call_once`/`thread_local` | Coding | 4.5 |
 | Deadlock, starvation & ThreadSanitizer (TSan) verification | Practice | 3.0 |
-| **Topic Total** | | **10.0** |
+| **Topic Total** | | **11.0** |
 
 #### 17.3 Synchronization Primitives — 8 Hours 🔵 Recommended
 - [ ] **Condition Variables:** `std::condition_variable`, spurious wakeups, producer-consumer queues.
@@ -1582,15 +2001,46 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Building a reusable C++ Thread Pool | Project | 4.5 |
 | **Topic Total** | | **8.0** |
 
-#### 17.5 Atomics & C++ Memory Model — 10 Hours 🟣 Advanced
+#### 17.5 Atomics, `volatile` Misconceptions & C++ Memory Model — 11 Hours 🟣 Advanced
 - [ ] **Atomics:** `std::atomic<T>`, `is_lock_free()`, compare-and-swap (`compare_exchange_weak`/`strong`).
 - [ ] **Memory Ordering:** `memory_order_seq_cst`, `acquire`/`release`, `relaxed`, happens-before relationships.
+- [ ] **`volatile` vs `std::atomic`:** Why `volatile` is strictly for Memory-Mapped I/O (MMIO) and `sig_atomic_t`, never thread synchronization.
+
+##### Concept Spotlight: `volatile` vs. `std::atomic`
+
+**What it is:** `volatile` instructs the compiler not to optimize away or cache reads/writes to an object (essential for hardware MMIO registers or `sig_atomic_t` in signal handlers). `std::atomic<T>` (`<atomic>`, C++11) guarantees indivisible operations and cross-thread memory visibility/ordering.  
+**Why it matters:** Using `volatile bool ready = false;` for thread synchronization is a **data race (Undefined Behavior)** in C++11+ and fails on multi-core CPUs with store buffers and weak memory models (ARM64).  
+**Prerequisites:** Phase 17.1–17.2 (threads & data races).  
+**Example:**
+```cpp
+#include <atomic>
+#include <thread>
+
+std::atomic<bool> ready{false}; // SAFE for inter-thread signaling
+// volatile bool ready = false; // DATA RACE! Not atomic, emits no CPU memory fences
+
+int payload = 0;
+
+void producer() {
+    payload = 42;
+    ready.store(true, std::memory_order_release);
+}
+
+void consumer() {
+    while (!ready.load(std::memory_order_acquire)) {}
+    // payload == 42 is guaranteed by acquire-release synchronization
+}
+```
+**Common mistakes:** Assuming `volatile` prevents CPU reordering or makes `++counter` atomic, or assuming `volatile` alone replaces hardware-specific memory barriers required by certain embedded MMIO peripherals (always consult your MCU/architecture documentation).  
+**Practice:** Run a `volatile int counter` multi-threaded increment under `-fsanitize=thread` (TSan) to observe the data race report, then fix with `std::atomic<int>`.  
+**Further reading:** [cppreference: `std::atomic`](https://en.cppreference.com/cpp/atomic/atomic), [C++ Core Guidelines CP.8](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#cp8-dont-try-to-use-volatile-for-synchronization).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | `std::atomic` & CAS loops | Coding | 4.5 |
 | C++ memory model & acquire-release semantics | Theory/Code | 5.5 |
-| **Topic Total** | | **10.0** |
+| `volatile` (MMIO/signals) vs `std::atomic` verification | Theory/Code | 1.0 |
+| **Topic Total** | | **11.0** |
 
 #### 17.6 Lock-Free Structures, Parallel Algorithms & Coroutines — 12 Hours 🟣 Advanced
 - [ ] **Lock-Free Programming:** SPSC ring buffer, ABA problem, hazard pointers overview.
@@ -1604,7 +2054,14 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | C++20 coroutines for async concurrency | Theory/Code | 4.0 |
 | **Topic Total** | | **12.0** |
 
-**Phase 17 Total:** 56 Hours
+**Phase 17 Total:** 58 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Pass ThreadSanitizer (`-fsanitize=thread`) with zero data races on both the reusable Thread Pool (17.4) and the lock-free SPSC ring buffer (17.6), and explain why `volatile` cannot replace `std::atomic`.
+
+### Recommended Resources & Methodology
+- **Resources:** *C++ Concurrency in Action (2nd Ed.)* (Anthony Williams), *cppreference* `<thread>`, `<atomic>`, `<mutex>`.
+- **Methodology:** 20% theory/memory-model diagrams, 40% concurrent coding & TSan drills, 25% thread-pool/SPSC builds, 15% spaced revision.
 
 ---
 
@@ -1614,7 +2071,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 - **Estimated Duration:** 40 Hours (~3.5 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 16, Phase 17
-- **Parallelizable With:** Phase 22
+- **Parallelizable With:** Phase 19, Phase 22, Phase 23, Phase 24
 
 ### Learning Objectives
 - Understand TCP/IP, UDP, DNS, and client-server socket lifecycles.
@@ -1670,15 +2127,22 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 **Phase 18 Total:** 40 Hours
 
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Run the multi-client asynchronous TCP chat server (`18.4`) under concurrent clients with clean graceful shutdown, length-prefixed message framing, and zero ASan/TSan errors.
+
+### Recommended Resources & Methodology
+- **Resources:** Standalone Asio / Boost.Asio documentation, Beej's Guide to Network Programming (socket concepts), gRPC C++ Quickstart.
+- **Methodology:** 20% protocol theory, 40% socket/Asio exercises, 25% async chat server project, 15% spaced revision.
+
 ---
 
 ## PHASE 19: Performance Optimization and Profiling
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 36 Hours (~3 weeks at 2 hrs/day)
+- **Estimated Duration:** 40 Hours (~3.3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 14, Phase 17
-- **Parallelizable With:** Phase 25
+- **Parallelizable With:** Phase 18, Phase 23, Phase 24
 
 ### Learning Objectives
 - Measure before optimizing using rigorous microbenchmarking and CPU/memory profilers.
@@ -1698,8 +2162,34 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 #### 19.2 CPU Architecture, Caches & False Sharing — 10 Hours 🟣 Advanced
 - [ ] **Cache Hierarchy:** L1/L2/L3 cache lines (64 bytes), prefetching, TLB misses.
-- [ ] **Concurrency Bottleneck:** False sharing (`std::hardware_destructive_interference_size`, `alignas(64)`).
+- [ ] **Concurrency Bottleneck:** False sharing (`alignas(64)` and C++17 `std::hardware_destructive_interference_size` — noting GCC 12+ / modern libc++ availability caveats due to cross-CPU ABI differences).
 - [ ] **Branch Prediction:** Branchless programming, `[[likely]]`/`[[unlikely]]` (C++20).
+
+##### Concept Spotlight: Eliminating False Sharing on Cache Lines
+
+**What it is:** False sharing occurs when two threads on different CPU cores modify *independent* variables that happen to reside on the **same 64-byte CPU cache line**, forcing the hardware cache-coherency protocol to bounce ownership back and forth.  
+**Why it matters:** A multi-threaded loop with zero locks and zero shared logical data can run *slower* than a single thread if counters sit adjacent in memory.  
+**Prerequisites:** Phase 14.1 (`alignas`), Phase 17.1 (`std::thread`).  
+**Example:**
+```cpp
+#include <cstdint>
+
+//BAD: c1 and c2 likely share a 64-byte cache line -> severe false sharing across cores
+struct UnpaddedCounters {
+    std::uint64_t c1 = 0;
+    std::uint64_t c2 = 0;
+};
+
+// GOOD: Each thread-owned counter occupies its own cache line (64B typical x86-64/ARM64;
+// C++17 provides std::hardware_destructive_interference_size on GCC 12+ / modern stdlibs)
+struct PaddedCounters {
+    alignas(64) std::uint64_t c1 = 0;
+    alignas(64) std::uint64_t c2 = 0;
+};
+```
+**Common mistakes:** Assuming "no shared variables means no contention," or relying unconditionally on `std::hardware_destructive_interference_size` when targeting older toolchains (GCC < 12 / older libc++) where it was omitted for ABI stability reasons.  
+**Practice:** Benchmark two threads incrementing `UnpaddedCounters` vs `PaddedCounters` 100M times each and observe the throughput difference.  
+**Further reading:** [cppreference: `hardware_destructive_interference_size`](https://en.cppreference.com/cpp/thread/hardware_destructive_interference_size) and Phase 19.3 (`perf` & profiling).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
@@ -1719,7 +2209,7 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 #### 19.4 Compiler Optimizations & SIMD Vectorization — 12 Hours 🟣 Advanced
 - [ ] **Compiler Optimizations:** Inlining, LTO (Link-Time Optimization), PGO (Profile-Guided Optimization), devirtualization.
-- [ ] **SIMD:** Auto-vectorization, compiler intrinsics (SSE/AVX/NEON) overview, `std::experimental::simd` / C++26 `std::simd` status.
+- [ ] **SIMD:** Auto-vectorization, compiler intrinsics (SSE/AVX/NEON) overview, `std::experimental::simd` / C++26 Working Draft `<simd>` (`P1928`, partial/evolving support).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
@@ -1727,16 +2217,36 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Auto-vectorization & SIMD intrinsics basics | Coding | 6.0 |
 | **Topic Total** | | **12.0** |
 
-**Phase 19 Total:** 36 Hours
+#### 19.5 Phase 19 Mini-Project — 4 Hours 🟣 Advanced
+- [ ] **Mini-Project: *Cache-Aware AoS-to-SoA Particle Simulation Optimization Report***
+  - **Purpose:** Practice measure-first optimization using Google Benchmark, profiler FlameGraphs/counters, and SIMD/cache-line layout tuning.
+  - **Prerequisites:** Phase 19.1–19.4.
+  - **Required Features & Technical Concepts:** Baseline AoS particle update loop, SoA refactored layout, `alignas(64)` false-sharing fix for multi-threaded reduction, and before/after Google Benchmark + profiler comparison.
+  - **Expected Deliverable & Testing Criteria:** Reproducible benchmark report demonstrating measurable speedup and reduced cache-miss rate without altering numerical output.
+  - **Optional Extensions:** Add PGO (Profile-Guided Optimization) or explicit AVX2/NEON intrinsics comparison.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| AoS-to-SoA optimization & Google Benchmark report | Project | 4.0 |
+| **Topic Total** | | **4.0** |
+
+**Phase 19 Total:** 40 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Produce a reproducible before/after Google Benchmark + profiler FlameGraph report proving measurable cache/throughput improvement with identical functional test results.
+
+### Recommended Resources & Methodology
+- **Resources:** Google Benchmark docs, Brendan Gregg's *Systems Performance* / FlameGraphs, Agner Fog's Optimization Manuals, *Compiler Explorer* (`godbolt.org`).
+- **Methodology:** 20% hardware/compiler theory, 40% benchmarking & profiling labs, 25% optimization mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 20: Debugging, Testing and Code Quality
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 34 Hours (~3 weeks at 2 hrs/day)
+- **Estimated Duration:** 40 Hours (~3.3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
-- **Prerequisites:** Phase 7 (can be studied incrementally from Phase 8 onward)
+- **Prerequisites:** Phase 7 (ASan/UBSan quickstart introduced in Phase 6.4; deep tooling & testing studied incrementally from Phase 8 onward)
 - **Parallelizable With:** Phases 8–11
 
 ### Learning Objectives
@@ -1746,15 +2256,15 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 ### Topics & Detailed Time Breakdown
 
-#### 20.1 Debuggers & Core Dumps — 8 Hours 🟢 Essential
+#### 20.1 Debuggers, Diagnostics & Core Dumps — 9 Hours 🟢 Essential
 - [ ] **Tools:** GDB, LLDB, Visual Studio Debugger.
-- [ ] **Workflow:** Breakpoints, conditional breakpoints, watchpoints, stepping, inspecting registers/memory, stack traces, analyzing core dumps.
+- [ ] **Workflow:** Breakpoints, conditional breakpoints, watchpoints, stepping, inspecting registers/memory, stack traces, analyzing core dumps, structured logging (`spdlog`), `std::source_location` (C++20) & `<stacktrace>` (C++23).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | GDB/LLDB/VS Debugger breakpoints, watchpoints & call stacks | Practice | 5.0 |
-| Post-mortem core dump analysis & logging (`spdlog` basics) | Practice | 3.0 |
-| **Topic Total** | | **8.0** |
+| Core dumps, `spdlog`, `source_location` & `<stacktrace>` diagnostics | Practice | 4.0 |
+| **Topic Total** | | **9.0** |
 
 #### 20.2 Sanitizers & Dynamic Analysis — 7 Hours 🟢 Essential
 - [ ] **Sanitizers:** AddressSanitizer (ASan), UndefinedBehaviorSanitizer (UBSan), ThreadSanitizer (TSan), MemorySanitizer (MSan).
@@ -1766,25 +2276,25 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | TSan for data races & Valgrind Memcheck | Practice | 3.5 |
 | **Topic Total** | | **7.0** |
 
-#### 20.3 Unit Testing, Mocking & Coverage — 9 Hours 🟢 Essential
+#### 20.3 Unit Testing, Mocking & Coverage — 10 Hours 🟢 Essential
 - [ ] **Frameworks:** GoogleTest + GoogleMock, Catch2, doctest.
 - [ ] **Practices:** AAA (Arrange-Act-Assert), test fixtures, parameterized tests, dependency injection for mocking, code coverage (`gcov`/`llvm-cov`).
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | GoogleTest / Catch2 / doctest unit tests & fixtures | Coding | 5.0 |
-| Mocking interfaces & measuring code coverage | Coding | 4.0 |
-| **Topic Total** | | **9.0** |
+| GoogleMock, dependency injection & coverage reporting | Coding | 5.0 |
+| **Topic Total** | | **10.0** |
 
-#### 20.4 Static Analysis, Formatting & Fuzzing — 6 Hours 🔵 Recommended
+#### 20.4 Static Analysis, Formatting & Fuzzing — 7 Hours 🔵 Recommended
 - [ ] **Linting & Formatting:** `clang-tidy`, `clang-format`, `cppcheck`.
 - [ ] **Fuzz Testing:** `libFuzzer` for parser/input robustness.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
-| Configuring `.clang-format` & `.clang-tidy` | Practice | 3.0 |
-| Writing a `libFuzzer` target | Coding | 3.0 |
-| **Topic Total** | | **6.0** |
+| Configuring `.clang-format` & `.clang-tidy` | Practice | 3.5 |
+| Writing & running a `libFuzzer` harness | Coding | 3.5 |
+| **Topic Total** | | **7.0** |
 
 #### 20.5 Git, GitHub & C++ CI/CD — 4 Hours 🟢 Essential
 - [ ] **Version Control & CI:** Git branching/PRs, GitHub Actions matrix builds (Linux/Windows/macOS, GCC/Clang/MSVC, ASan + tests).
@@ -1794,14 +2304,34 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | GitHub Actions CI pipeline for CMake + CTest + ASan | Practice | 4.0 |
 | **Topic Total** | | **4.0** |
 
-**Phase 20 Total:** 34 Hours
+#### 20.6 Phase 20 Mini-Project — 3 Hours 🟢 Essential
+- [ ] **Mini-Project: *CI-Verified, Fuzzed & Tested String/Parser Library***
+  - **Purpose:** Combine unit testing, mocking, sanitizers, static analysis, fuzzing, and CI into a real engineering workflow.
+  - **Prerequisites:** Phase 20.1–20.5.
+  - **Required Features & Technical Concepts:** GoogleTest/Catch2 suite, `libFuzzer` target, `.clang-format` + `.clang-tidy` config, and GitHub Actions workflow running Debug + ASan/UBSan + Release builds.
+  - **Expected Deliverable & Testing Criteria:** Green CI matrix with $\ge$ 85% line coverage, zero `clang-tidy` errors, and 0 crashes across 1M+ fuzzer iterations.
+  - **Optional Extensions:** Add TSan concurrent test job and automated coverage badge upload.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Library test suite, fuzzer & CI matrix integration | Project | 3.0 |
+| **Topic Total** | | **3.0** |
+
+**Phase 20 Total:** 40 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Ship a C++ library whose GitHub Actions CI enforces `clang-format`, `clang-tidy`, unit tests, ASan/UBSan, and a `libFuzzer` smoke run on every push.
+
+### Recommended Resources & Methodology
+- **Resources:** GoogleTest Primer, Catch2 docs, Clang-Tidy & LibFuzzer documentation, `spdlog` docs.
+- **Methodology:** 15% reading, 50% hands-on debugger/sanitizer/CI labs, 20% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 21: Build Systems, Compilers and Toolchains
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 30 Hours (~2.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 33 Hours (~2.8 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 8
 - **Parallelizable With:** Phases 9–11
@@ -1841,23 +2371,44 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Make, Ninja & Meson overview | Theory/Practice | 2.0 |
 | **Topic Total** | | **11.0** |
 
-#### 21.4 Compilers, Flags, PCH & Cross-Compilation — 6 Hours 🔵 Recommended
-- [ ] **Ecosystem:** GCC, Clang, MSVC, LLVM architecture; precompiled headers (PCH), C++20 modules build support, cross-compilation toolchains.
+#### 21.4 Compilers, Flags, Modules & Cross-Compilation — 7 Hours 🔵 Recommended
+- [ ] **Ecosystem:** GCC, Clang, MSVC, LLVM architecture; precompiled headers (PCH), cross-compilation toolchains.
+- [ ] **C++20 Modules in Practice:** Module interfaces (`export module`), **module partitions** (`export module Foo:Bar`), **header units** (`import <vector>;`), and current CMake (`3.28+` `FILE_SET CXX_MODULES`) / Ninja build requirements.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
-| Compiler flags, PCH & C++20 modules build setup | Practice | 4.0 |
+| Compiler flags, PCH & C++20 modules/partitions/header units | Practice | 5.0 |
 | Cross-compilation toolchain concepts | Theory | 2.0 |
-| **Topic Total** | | **6.0** |
+| **Topic Total** | | **7.0** |
 
-**Phase 21 Total:** 30 Hours
+#### 21.5 Phase 21 Mini-Project — 2 Hours 🟢 Essential
+- [ ] **Mini-Project: *Multi-Target CMake Preset Build (Static + Shared + Tests)***
+  - **Purpose:** Consolidate target-based CMake, symbol visibility, `CMakePresets.json`, and `CTest`.
+  - **Prerequisites:** Phase 21.1–21.4.
+  - **Required Features & Technical Concepts:** Separate static core library, shared plugin library with explicit export macros, executable target, and `CMakePresets.json` (`debug-asan`, `release`) using Ninja.
+  - **Expected Deliverable & Testing Criteria:** Clean build and `ctest` pass on both static and shared configurations without exposing private headers.
+  - **Optional Extensions:** Add `CMakeLists.txt` `install()` rules and CPack archive generation.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Multi-target CMake preset project & CTest verification | Project | 2.0 |
+| **Topic Total** | | **2.0** |
+
+**Phase 21 Total:** 33 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Author a clean target-based `CMakeLists.txt` + `CMakePresets.json` building a static library, a shared library with explicit symbol visibility, and a `ctest` executable with zero `include_directories` global pollution.
+
+### Recommended Resources & Methodology
+- **Resources:** *Professional CMake* (Craig Scott), Official CMake Documentation (`cmake.org/documentation`), GCC/Clang/MSVC compiler flag references.
+- **Methodology:** 20% linker/ODR theory, 50% hands-on build labs, 15% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 22: Libraries, Package Managers and Frameworks
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 24 Hours (~2 weeks at 2 hrs/day)
+- **Estimated Duration:** 27 Hours (~2.3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 21
 - **Parallelizable With:** Phase 16, Phase 18
@@ -1913,17 +2464,37 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Evaluating & integrating 1–2 domain libraries via `vcpkg` | Practice | 8.0 |
 | **Topic Total** | | **8.0** |
 
-**Phase 22 Total:** 24 Hours
+#### 22.4 Phase 22 Mini-Project — 3 Hours 🔵 Recommended
+- [ ] **Mini-Project: *Cross-Platform CLI Tool Packaged with `vcpkg` & `Conan`***
+  - **Purpose:** Verify reproducible third-party dependency management without vendoring raw libraries.
+  - **Prerequisites:** Phase 22.1–22.3.
+  - **Required Features & Technical Concepts:** Build a JSON-to-formatted-report CLI utility using `fmt`, `spdlog`, and `nlohmann/json`, consuming dependencies via both `vcpkg.json` manifest mode and a `conanfile.txt` profile.
+  - **Expected Deliverable & Testing Criteria:** Clean out-of-source CMake build using `find_package()` with zero manual `-I`/`-L` paths.
+  - **Optional Extensions:** Integrate `GoogleTest` via the package manager and pin exact dependency versions.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| `vcpkg` & `Conan` packaged CLI tool build & verification | Project | 3.0 |
+| **Topic Total** | | **3.0** |
+
+**Phase 22 Total:** 27 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Consume and build at least 3 third-party C++ libraries cleanly via `vcpkg` manifest mode and `Conan` using `find_package()` in CMake, and justify which ecosystem libraries belong to which career tracks.
+
+### Recommended Resources & Methodology
+- **Resources:** `vcpkg.io`, `docs.conan.io`, `{fmt}`, `spdlog`, and `nlohmann/json` official documentation.
+- **Methodology:** 20% ecosystem orientation, 45% package-manager integration labs, 20% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 23: Operating Systems and Low-Level Programming
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 34 Hours (~3 weeks at 2 hrs/day)
+- **Estimated Duration:** 34 Hours (~2.8 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 14, Phase 17
-- **Parallelizable With:** Phase 17
+- **Parallelizable With:** Phase 18, Phase 19, Phase 24
 
 ### Learning Objectives
 - Interact directly with OS kernels via POSIX / Win32 system calls.
@@ -1961,15 +2532,22 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 
 **Phase 23 Total:** 34 Hours
 
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Pass functional tests on the Mini-Shell (`23.3`) supporting pipelines, I/O redirection, and `SIGINT` handling without zombie processes or file-descriptor leaks.
+
+### Recommended Resources & Methodology
+- **Resources:** *Operating Systems: Three Easy Pieces (OSTEP)*, *The Linux Programming Interface* (or Win32 API docs), *cppreference* `<bit>`.
+- **Methodology:** 20% OS theory, 35% syscall/IPC drills, 30% Mini-Shell project, 15% spaced revision.
+
 ---
 
 ## PHASE 24: Design Patterns and Software Engineering
 
 - **Difficulty Level:** Advanced
-- **Estimated Duration:** 32 Hours (~2.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 36 Hours (~3 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 12
-- **Parallelizable With:** Phase 12
+- **Parallelizable With:** Phase 17, Phase 18, Phase 19, Phase 23
 
 ### Learning Objectives
 - Implement classic and modern-C++ idiomatic design patterns without bloated Java-style boilerplate.
@@ -2012,17 +2590,37 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | API design, refactoring & code review exercises | Practice | 8.0 |
 | **Topic Total** | | **8.0** |
 
-**Phase 24 Total:** 32 Hours
+#### 24.5 Phase 24 Mini-Project — 4 Hours 🔵 Recommended
+- [ ] **Mini-Project: *Extensible Document/Canvas Engine with Undo/Redo & Pimpl Boundary***
+  - **Purpose:** Apply modern C++ creational, structural, and behavioral patterns without bloated inheritance hierarchies.
+  - **Prerequisites:** Phase 24.1–24.4.
+  - **Required Features & Technical Concepts:** Pimpl compilation firewall (`std::unique_ptr`), Command pattern undo/redo stack, Observer event notifications (`std::function`), and `std::variant` + `std::visit` Visitor dispatch.
+  - **Expected Deliverable & Testing Criteria:** Unit tests verifying undo/redo state transitions, observer callbacks, and clean header isolation.
+  - **Optional Extensions:** Add Strategy-based export formats (JSON/SVG text).
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| Extensible Engine with Pimpl, Command & Visitor patterns | Project | 4.0 |
+| **Topic Total** | | **4.0** |
+
+**Phase 24 Total:** 36 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Implement Pimpl with `std::unique_ptr` (remembering out-of-line destructor definition in `.cpp`) and demonstrate value-based Visitor/Strategy alternatives alongside classic patterns.
+
+### Recommended Resources & Methodology
+- **Resources:** *C++ Software Design* (Klaus Iglberger), *Game Programming Patterns* (Robert Nystrom), *C++ Core Guidelines*.
+- **Methodology:** 20% reading, 40% pattern drills, 25% mini-project, 15% spaced revision.
 
 ---
 
 ## PHASE 25: Advanced C++ Internals and Expert Concepts
 
 - **Difficulty Level:** Expert
-- **Estimated Duration:** 46 Hours (~4 weeks at 2 hrs/day)
+- **Estimated Duration:** 50 Hours (~4.2 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2–3 hours/day
 - **Prerequisites:** Phase 13, Phase 19, Phase 23
-- **Parallelizable With:** Phase 19
+- **Parallelizable With:** —
 
 ### Learning Objectives
 - Reason accurately about the C++ Abstract Machine, object model, and value categories.
@@ -2055,6 +2653,29 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 - [ ] **Categories:** UB (time-travel optimizations), unspecified behavior, implementation-defined behavior.
 - [ ] **Strict Aliasing:** Type punning safely with `std::memcpy` / `std::bit_cast` (C++20) instead of `reinterpret_cast`.
 
+##### Concept Spotlight: Safe Type Punning with `std::bit_cast` vs. Strict Aliasing UB
+
+**What it is:** C++'s strict aliasing rule forbids accessing an object of one type (e.g., `float`) through a pointer or reference to an unrelated type (e.g., `uint32_t*`), making `*reinterpret_cast<uint32_t*>(&f)` Undefined Behavior. `std::bit_cast<To>(from)` (`<bit>`, C++20) safely reinterprets object representations at runtime or compile time (`constexpr`).  
+**Why it matters:** Compilers assume strict aliasing holds and may optimize away or miscompile `reinterpret_cast` type punning under `-O2`/`-O3`.  
+**Prerequisites:** Phase 25.1 (object representation, triviality).  
+**Example (Requires C++20 or later — uses `std::bit_cast`):**
+```cpp
+// Requires C++20 or later (uses std::bit_cast)
+#include <bit>
+#include <cstdint>
+#include <iostream>
+
+int main() {
+    constexpr float f = 1.0f;
+    // UNDEFINED BEHAVIOR: std::uint32_t bad = *reinterpret_cast<const std::uint32_t*>(&f);
+    constexpr auto bits = std::bit_cast<std::uint32_t>(f); // Safe & constexpr!
+    std::cout << std::hex << bits << '\n'; // 3f800000 on IEEE-754 little/big-endian
+}
+```
+**Common mistakes:** Thinking `union` type punning is standard C++ (it is UB in C++ for inactive members, unlike C99) or using `reinterpret_cast` instead of `std::bit_cast` / `std::memcpy`.  
+**Practice:** Inspect `std::bit_cast<std::uint32_t>(f)` vs `std::memcpy` under `-O2` on `godbolt.org` to verify both compile down to zero instructions (`mov` / `vmovd`).  
+**Further reading:** [cppreference: `std::bit_cast`](https://en.cppreference.com/cpp/numeric/bit_cast) and Phase 25.5 (`godbolt.org` assembly verification).
+
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
 | UB vs unspecified vs implementation-defined behavior | Theory | 4.5 |
@@ -2081,7 +2702,27 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Reading x86-64/ARM64 assembly & `godbolt.org` analysis | Practice | 8.0 |
 | **Topic Total** | | **8.0** |
 
-**Phase 25 Total:** 46 Hours
+#### 25.6 Phase 25 Mini-Project — 4 Hours 🟣 Advanced
+- [ ] **Mini-Project: *ABI, Type-Erasure & Zero-Overhead Assembly Verification Report***
+  - **Purpose:** Prove deep understanding of the C++ object model, ABI, strict aliasing, and compiler code generation.
+  - **Prerequisites:** Phase 25.1–25.5.
+  - **Required Features & Technical Concepts:** Small-Buffer-Optimized (SBO) type-erased `AnyCallable` or `Drawable` wrapper, `std::bit_cast` type-punning utility, `c++filt` symbol/ABI inspection, and annotated `-O2` x86-64/ARM64 assembly verification via `godbolt.org`.
+  - **Expected Deliverable & Testing Criteria:** Compilable, UBSan-clean implementation plus a written Markdown analysis comparing virtual dispatch vs SBO type erasure vs template assembly output.
+  - **Optional Extensions:** Inspect coroutine frame allocation elision (HALO) assembly under Clang/GCC.
+
+| Subtopic | Type | Estimated Hours |
+|---|---|---:|
+| SBO type-erasure implementation & assembly analysis report | Project | 4.0 |
+| **Topic Total** | | **4.0** |
+
+**Phase 25 Total:** 50 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Correctly classify arbitrary expressions into `lvalue`/`prvalue`/`xvalue`, eliminate strict-aliasing UB with `std::bit_cast`/`std::memcpy`, and verify zero-overhead abstraction in `-O2` assembly output.
+
+### Recommended Resources & Methodology
+- **Resources:** *Compiler Explorer* (`godbolt.org`), *Itanium C++ ABI* specification, *cppreference* Value Categories & Object Model, CppCon talks by Chandler Carruth & Timur Doumler.
+- **Methodology:** 25% specification/internals reading, 35% `godbolt.org` & ABI experiments, 25% mini-project, 15% spaced revision.
 
 ---
 
@@ -2093,6 +2734,10 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 - **Prerequisites:** Phases 0–25
 
 > **Portfolio Standard:** Every project in Phase 26 must use CMake, Git/GitHub, unit tests (GoogleTest/Catch2), ASan/UBSan/TSan clean CI, `clang-format`/`clang-tidy`, and a clear README with benchmarks.
+
+### Learning Objectives
+- Architect, build, test, fuzz, and benchmark four production-grade C++ systems projects end-to-end.
+- Ship clean, CI-verified, sanitizer-clean repositories suitable for senior engineering portfolio review.
 
 ### Capstone Projects & Detailed Time Breakdown
 
@@ -2118,35 +2763,55 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Load testing, TSan verification & documentation | Testing | 10.0 |
 | **Topic Total** | | **30.0** |
 
-#### 26.3 Project 3: Mini Key-Value / Log-Structured Storage Engine — 35 Hours 🟣 Advanced
-- **Skills Required:** File I/O, binary serialization, B+Tree or LSM-Tree (Memtable + SSTable + WAL), checksums.
-- **Features:** `put`/`get`/`delete`, Write-Ahead Log (WAL) crash recovery, compaction, range scans.
-- **Expected Outcome:** Persistent, crash-safe embedded storage engine with benchmarked read/write throughput.
+#### 26.3 Project 3: Mini Key-Value Storage Engine (MVP Scope) — 35 Hours 🟣 Advanced
+- **Skills Required:** File I/O, binary serialization, in-memory index, append-only log, checksums.
+- **MVP Scope (Required within 35h):**
+  - *In-Memory Storage & Indexing:* `std::unordered_map` / sorted index supporting `put(key, val)`, `get(key)`, `del(key)`, and prefix/range scan.
+  - *Persistence:* Append-only Write-Ahead / Log file with CRC32/hash checksums and startup replay recovery.
+  - *Simple Querying & Testing:* CLI/API test harness verifying crash-restart recovery and read/write benchmarks.
+- **Optional Stretch Extensions (Post-MVP, +15–25h):** Log compaction/SSTable merging, B+Tree page manager, multi-threaded reader-writer locking, or ACID transactions.
+- **Expected Outcome:** Persistent, crash-safe embedded key-value MVP engine with benchmarked throughput and ASan/UBSan-clean tests.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
-| WAL, Memtable, SSTable/B+Tree & binary format | Project | 25.0 |
-| Crash-recovery tests, fuzzing & benchmarks | Testing | 10.0 |
+| In-memory index, binary record framing & append-only log MVP | Project | 25.0 |
+| Crash-recovery tests, fuzzing & throughput benchmarks | Testing | 10.0 |
 | **Topic Total** | | **35.0** |
 
-#### 26.4 Project 4: Bytecode Virtual Machine / Expression Compiler (or Mini-Shell) — 35 Hours 🟣 Advanced
-- **Skills Required:** Lexer, recursive-descent parser, AST (`std::variant`), bytecode compiler, stack-based VM.
-- **Features:** Variables, control flow, functions, closures or arithmetic/logic expressions, disassembler, REPL.
-- **Expected Outcome:** Complete, tested language runtime or Unix-style shell demonstrating systems & compiler engineering.
+#### 26.4 Project 4: Bytecode Virtual Machine / Expression Language (MVP Scope) — 35 Hours 🟣 Advanced
+- **Skills Required:** Lexer, recursive-descent/Pratt parser, bytecode representation, stack-based VM.
+- **MVP Scope (Required within 35h):**
+  - *Instruction Set & Bytecode:* Compact opcode enum (`OP_CONST`, `OP_ADD`, `OP_JMP`, `OP_CALL`, `OP_RET`), constant pool, and disassembler.
+  - *Lexer / Parser:* Tokenizing and compiling arithmetic, variables, `if`/`while`, and simple functions into bytecode.
+  - *VM Execution & Error Handling:* Stack-based interpreter loop, runtime bounds/stack-underflow checks, clear line-numbered errors.
+  - *Testing:* GoogleTest suite covering valid programs, syntax errors, and runtime errors.
+- **Optional Stretch Extensions (Post-MVP, +15–25h):** Closures/upvalues, mark-and-sweep garbage collector, computed-goto dispatch optimization, or JIT compilation.
+- **Expected Outcome:** Complete, fuzzed, well-tested bytecode VM and REPL demonstrating compiler & runtime fundamentals.
 
 | Subtopic | Type | Estimated Hours |
 |---|---|---:|
-| Lexer, parser, AST & bytecode emitter/VM | Project | 25.0 |
-| Test suite, fuzzing & performance profiling | Testing | 10.0 |
+| Instruction set, lexer/parser & stack-based VM MVP | Project | 25.0 |
+| Unit test suite, `libFuzzer` & profiler benchmarks | Testing | 10.0 |
 | **Topic Total** | | **35.0** |
 
 **Phase 26 Total:** 120 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Complete all 4 Phase 26 projects meeting their MVP scopes with CMake builds, $\ge$ 80% test coverage on core logic, clean ASan/UBSan/TSan CI runs, and documented benchmarks.
+
+### Recommended Resources & Methodology
+- **Resources:** *Crafting Interpreters* (Robert Nystrom — bytecode VM design), *Database Internals* (Alex Petrov), *cppreference*, Google Benchmark docs.
+- **Methodology:** 10% design & architecture specs, 65% iterative MVP implementation, 15% testing/fuzzing/benchmarking, 10% code review & documentation.
 
 ---
 
 ## PHASE 27: Specialization Tracks (Optional Post-Core)
 
 > **Important:** Core C++ mastery ends at Phase 26. Choose **one** (or at most two) specialization tracks below based on your career goals.
+
+### Learning Objectives
+- Transition from general C++ mastery to deep domain engineering in your chosen industry specialization.
+- Deliver a realistic, benchmarked or hardware/domain-validated capstone project using industry-standard tooling.
 
 ### Track Summary Table
 
@@ -2168,76 +2833,83 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 ---
 
 ### Track 1: Systems Programming — 100 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–25 (especially Phases 14, 17, 23).
+- **Prerequisites:** Phases 0–25 (especially Phases 14, 17, 18, 23).
 - **Topics:** Linux kernel interfaces & `io_uring` (25h), Filesystems & block/network drivers concepts (20h), Daemons, systemd, seccomp & namespaces/containers (25h), Observability & `perf`/eBPF (10h).
 - **Capstone (20h):** *High-Performance `io_uring` File Copy / Log Aggregator Daemon*.
 - **Resources:** *The Linux Programming Interface* (Michael Kerrisk), `man7.org`, `liburing` docs.
 
 ### Track 2: Embedded Systems and IoT — 100 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–9, 14, 21, 23 (note: `-fno-exceptions -fno-rtti`, zero heap allocation).
-- **Topics:** Bare-metal startup, linker scripts & memory-mapped I/O (25h), Peripherals (GPIO, UART, SPI, I2C, PWM, DMA, interrupts) (25h), Real-Time OS (FreeRTOS tasks, queues, ISRs) (20h), Hardware debugging (JTAG/SWD, logic analyzer) (10h).
-- **Capstone (20h):** *FreeRTOS Sensor Telemetry Node* on STM32 or ESP32 with DMA + UART/MQTT.
+- **Prerequisites:** Phases 0–9, 14.1–14.2 (alignment & placement `new`), 21 (cross-compilation), and 23.3 (`<bit>` & intrinsics). Full POSIX `fork`/`mmap` from Phase 23.1–23.2 is **not** required for bare-metal/RTOS firmware. Note: commonly built with `-fno-exceptions -fno-rtti` and zero dynamic heap allocation.
+- **Topics:** Bare-metal startup, linker scripts, hardware registers, **`volatile` & Memory-Mapped I/O (MMIO)** (25h — clearly distinguishing standard C++ guarantees from hardware-specific memory barriers/datasheet requirements), Peripherals & Interrupts (GPIO, UART, SPI, I2C, PWM, DMA, ISR safety) (25h), Real-Time OS (FreeRTOS tasks, queues, deterministic fixed-pool memory) (20h), Hardware debugging (JTAG/SWD, logic analyzer) (10h).
+- **Capstone (20h):** *FreeRTOS Sensor Telemetry Node* on STM32 or ESP32 with DMA + UART/MQTT and zero dynamic allocation.
 - **Resources:** *Real-Time C++* (Christopher Kormanyos), FreeRTOS documentation, ARM Cortex-M manuals.
 
 ### Track 3: Game Development — 120 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–14, 19, 21.
-- **Topics:** Game loop, fixed timestep, math (vectors, matrices, quaternions) (20h), Rendering pipeline with SDL2/SFML + OpenGL or Vulkan basics (35h), Entity-Component-System (ECS) & Data-Oriented Design (25h), Physics/Collision, Audio & Dear ImGui editor tools (15h).
-- **Capstone (25h):** *2D/3D Mini Game Engine* with ECS, sprite/mesh renderer, and ImGui scene inspector (or Unreal Engine C++ gameplay module).
+- **Prerequisites:** Phases 0–14, 17 (concurrency/job systems), 19 (cache/SIMD), 21, 24 (architecture & design patterns: ECS/Command/Observer/State).
+- **Topics:** Game loop, fixed timestep, input handling & math (vectors, matrices, quaternions) (20h), Rendering pipeline with SDL2/SFML + OpenGL or Vulkan basics (35h), Entity-Component-System (ECS), resource management & Data-Oriented Design (25h), Physics/Collision, Audio & Dear ImGui editor tools (15h).
+- **Capstone (25h):** *2D/3D Mini Game Engine* with ECS, sprite/mesh renderer, resource manager, and ImGui scene inspector (or Unreal Engine C++ gameplay module).
 - **Resources:** *Game Programming Patterns* (Robert Nystrom), `learnopengl.com`, *Real-Time Rendering*.
 
 ### Track 4: Competitive Programming — 100 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–10.
-- **Topics:** Fast I/O & C++ template boilerplate (10h), Advanced Trees & Range Queries (Lazy SegTree, HLD, Treap) (25h), Advanced Graphs (Flows, Max-Flow/Min-Cut, SCC, Bridges) (25h), Number Theory, Combinatorics & String Algorithms (Z-algo, Suffix Automaton) (20h), Timed Contest Simulation (20h).
+- **Prerequisites:** Phases 0–10 (builds beyond core Phase 10 DSA without repeating basic trees/graphs).
+- **Topics:** Fast I/O (`ios::sync_with_stdio(false)`) & GNU `libstdc++` PBDS (`<ext/pb_ds/assoc_container.hpp>`, noting non-standard GCC extension status) (10h), Advanced Trees & Range Queries (Lazy SegTree, HLD, Treap) (25h), Advanced Graphs (Flows, Max-Flow/Min-Cut, SCC, Bridges) (25h), Number Theory, Combinatorics & String Algorithms (Z-algo, Suffix Automaton) (20h), Timed Contest Simulation (20h).
 - **Capstone (included in 20h):** *100+ Rated Problems & 10 Virtual Contests* on Codeforces/AtCoder.
 - **Resources:** *CP-Algorithms* (`cp-algorithms.com`), *Competitive Programmer's Handbook* (Antti Laaksonen), USACO Guide.
 
 ### Track 5: High-Performance Computing (HPC) — 100 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–14, 17, 19.
+- **Prerequisites:** Phases 0–14, 17, 19, 21.
 - **Topics:** Shared-memory parallelism with OpenMP & `oneTBB` (25h), Distributed computing with MPI (25h), GPU programming with CUDA / HIP / SYCL (25h), Numerical linear algebra (BLAS, LAPACK, Eigen) & roofline modeling (10h).
 - **Capstone (15h):** *Parallel 2D/3D Heat/Fluid Simulation* benchmarked across CPU SIMD + OpenMP + CUDA.
 - **Resources:** *Using OpenMP*, NVIDIA CUDA C++ Programming Guide, Eigen documentation.
 
 ### Track 6: Quantitative Finance and Low-Latency Trading — 110 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–19, 25.
-- **Topics:** Ultra-low-latency C++ (zero allocation hot paths, cache warming, `RDTSC`, branchless code) (25h), Lock-free SPSC/MPMC ring buffers & Disruptor pattern (20h), Networking internals (kernel bypass, DPDK/Solarflare concepts, multicast market data) (25h), Financial domain (Limit Order Book, FIX/ITCH/OUCH protocols, matching engines) (20h).
+- **Prerequisites:** Phases 0–19, 23 (OS/syscalls & `<bit>`/intrinsics), 25.
+- **Topics:** Ultra-low-latency C++ (zero allocation hot paths, cache warming, `RDTSC` timestamping, branchless code) (25h), Lock-free SPSC/MPMC ring buffers & Disruptor pattern (20h), Networking internals (kernel bypass, DPDK/Solarflare concepts, multicast market data) (25h), Financial domain (Limit Order Book, FIX/ITCH/OUCH protocols, matching engines) (20h).
 - **Capstone (20h):** *Sub-Microsecond Limit Order Book & Matching Engine* with latency histogram benchmarking (p50/p99/p99.9).
 - **Resources:** Carl Cook's CppCon talk (*When a Microsecond Is an Eternity*), Fedor Pikus's concurrency talks, *Designing Data-Intensive Applications*.
 
 ### Track 7: Robotics — 110 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–14, 17, 21 (plus linear algebra).
+- **Prerequisites:** Phases 0–14, 17, 21 (plus linear algebra & calculus basics).
 - **Topics:** ROS 2 C++ (`rclcpp` nodes, topics, services, actions, TF2) (30h), Kinematics, Dynamics & Control (PID, MPC) with Eigen (25h), Perception & Point Clouds (PCL, LiDAR) (20h), Localization & SLAM basics (EKF, Particle Filter) (15h).
 - **Capstone (20h):** *Autonomous Mobile Robot Navigation Node* in ROS 2 + Gazebo simulation.
 - **Resources:** Official ROS 2 Documentation (`docs.ros.org`), Eigen documentation, *Probabilistic Robotics*.
 
 ### Track 8: Computer Vision — 90 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–11, 19, 21.
+- **Prerequisites:** Phases 0–11, 14 (buffer layout/alignment), 19, 21 (plus linear algebra basics).
 - **Topics:** Image representation, color spaces, filtering & morphology with OpenCV (`cv::Mat`) (25h), Feature detection/matching (ORB, SIFT), homography & camera calibration (25h), Optical flow, object tracking & real-time video pipelines (20h).
 - **Capstone (20h):** *Real-Time Visual Odometry / Document Scanner* in C++ + OpenCV at 60 FPS.
 - **Resources:** OpenCV Official Tutorials (`docs.opencv.org`), *Learning OpenCV 3/4*.
 
 ### Track 9: AI/ML with C++ — 100 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–14, 17, 19.
-- **Topics:** Tensor operations & automatic differentiation concepts with Eigen / `std::mdspan` (20h), Python-C++ interoperability with `pybind11` (20h), High-performance inference with ONNX Runtime & LibTorch C++ API (30h), Quantization, batching & GPU inference (TensorRT concepts) (10h).
+- **Prerequisites:** Phases 0–14, 17, 19, 21 (plus basic Python & linear algebra for `pybind11` and ML tensor workflows).
+- **Topics:** Tensor operations & automatic differentiation concepts with Eigen / `std::mdspan` (20h), Python-C++ interoperability with `pybind11` (20h), High-performance inference with ONNX Runtime & LibTorch C++ API (distinguishing production inference vs Python-first training) (30h), Quantization, batching & GPU inference (TensorRT concepts) (10h).
 - **Capstone (20h):** *Low-Latency C++ Inference Server* wrapping an ONNX/LibTorch vision or LLM model with `pybind11` bindings.
 - **Resources:** `pybind11` docs, ONNX Runtime C++ API docs, PyTorch C++ (LibTorch) docs.
 
 ### Track 10: Networking and Backend Development — 100 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–22, 24.
-- **Topics:** High-concurrency Boost.Asio / Boost.Beast HTTP & WebSocket services (30h), gRPC & Protobuf microservices (20h), Database drivers (PostgreSQL `libpqxx`, Redis `hiredis`/`redis-plus-plus`) & connection pooling (20h), Observability (structured logging, Prometheus metrics, Docker/K8s deployment) (10h).
-- **Capstone (20h):** *Distributed Rate-Limited API Gateway or Chat Microservice* in C++20 + gRPC + Redis.
+- **Prerequisites:** Phases 0–22, 24 (builds beyond Phase 18 core sockets/Asio into production services).
+- **Topics:** Production Boost.Asio / Boost.Beast HTTP/TLS (OpenSSL) & WebSocket services (30h), Production gRPC & Protobuf microservices (interceptors, health checks, streaming) (20h), Database drivers (PostgreSQL `libpqxx`, Redis `hiredis`/`redis-plus-plus`) & connection pooling (20h), Observability & deployment (structured logging, Prometheus metrics, Docker/K8s) (10h).
+- **Capstone (20h):** *Distributed Rate-Limited API Gateway or Chat Microservice* in C++20 + gRPC + Redis + TLS.
 - **Resources:** Boost.Asio & Boost.Beast docs, gRPC C++ Quickstart.
 
 ### Track 11: Desktop Application Development — 90 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–12, 16, 17, 21.
-- **Topics:** Qt 6 Core (Signals & Slots, Meta-Object Compiler, Event Loop) (25h), Qt Widgets & QML/Qt Quick UI design (25h), Multithreaded UI responsiveness (`QThread`, worker patterns) (15h), Cross-platform installers & packaging (CMake/CPack) (10h).
+- **Prerequisites:** Phases 0–12, 16, 17, 21, 24 (Observer/Command/MVC patterns).
+- **Topics:** Qt 6 Core with CMake (Signals & Slots, Meta-Object Compiler, Event Loop) (25h), Qt Widgets & QML/Qt Quick UI design (25h), Multithreaded UI responsiveness (`QThread`, worker patterns) (15h), Cross-platform installers & packaging (CMake/CPack) (10h).
 - **Capstone (15h):** *Cross-Platform Markdown Editor or Audio/Media Organizer* in Qt 6.
 - **Resources:** Official Qt 6 Documentation (`doc.qt.io`), Dear ImGui repository.
 
 ### Track 12: Compiler Development — 120 Hours ⚪ Optional
-- **Prerequisites:** Phases 0–13, 21, 25.
+- **Prerequisites:** Phases 0–14 (especially `10` graph/tree algorithms, `13` templates, `14` arena allocators for AST nodes), 21, 25.
 - **Topics:** Lexical analysis, recursive-descent & Pratt parsing, AST design (25h), Semantic analysis, type checking & symbol tables (20h), SSA Intermediate Representation & LLVM C++ API (35h), Optimization passes (DCE, constant folding, loop invariant code motion) & code generation (20h).
 - **Capstone (20h):** *Statically Typed Toy Language Compiler* targeting LLVM IR and native executables.
 - **Resources:** LLVM Kaleidoscope Tutorial (`llvm.org/docs/tutorial`), *Crafting Interpreters* (Robert Nystrom), *Engineering a Compiler*.
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Select one primary specialization track, fulfill its listed core prerequisites, complete all track topics, and ship its Capstone Project with tests and documentation.
+
+### Recommended Resources & Methodology
+- **Resources:** Track-specific authoritative manuals listed in each specialization file and in [`CPP-Resources.md`](CPP-Resources.md).
+- **Methodology:** 20% domain reading, 30% targeted API/tool drills, 40% capstone build, 10% spaced review & benchmarking.
 
 ---
 
@@ -2254,50 +2926,61 @@ Do **not** treat passive video watching as your primary learning method. C++ mas
 | Intermediate | Contact Management / `Matrix` | 8 | Phases 0–8 | 5.0 | Rule of 5, operator overloading, `std::move` |
 | Intermediate | File-Based Inventory / Expense Tracker | 9 | Phases 0–9 | 5.0 | `unordered_map`, algorithms, `ranges` |
 | Intermediate | DSA Library & Benchmark Suite | 10 | Phases 0–10 | 20+ | Trees, graphs, hash maps, complexity |
+| Intermediate | C++20/23 Log Analyzer & Modernizer | 11 | Phases 0–11 | 4.0 | `ranges`, `format`, `expected`, `string_view` |
+| Intermediate | Resilient Config Parser | 15 | Phases 0–15 | 3.0 | `std::expected`, `std::source_location`, RAII |
+| Intermediate | Binary/JSON Snapshot & FS Indexer | 16 | Phases 0–16 | 3.0 | `std::filesystem`, binary framing, JSON |
+| Intermediate | CI-Verified, Fuzzed & Tested Library | 20 | Phases 0–20 | 3.0 | GoogleTest, `libFuzzer`, ASan, GitHub Actions |
+| Intermediate | Multi-Target CMake Preset Build | 21 | Phases 0–21 | 2.0 | Static/shared targets, `CMakePresets`, CTest |
+| Intermediate | `vcpkg` & `Conan` Packaged CLI Tool | 22 | Phases 0–22 | 3.0 | `fmt`, `spdlog`, `nlohmann/json`, `find_package` |
 | Advanced | Modular Plugin/Event System | 12 | Phases 0–12 | 6.0 | Clean architecture, SOLID, type erasure |
+| Advanced | Generic `FixedVector<T, N>` | 13 | Phases 0–13 | 4.0 | Templates, NTTP, perfect forwarding, Concepts |
+| Advanced | Arena vs. Pool Allocator Prototype | 14 | Phases 0–14 | 4.0 | Alignment, placement `new`, `std::pmr` |
 | Advanced | Thread Pool + Async Chat Server | 17–18 | Phases 0–18 | 10.5 | `mutex`, `condition_variable`, Asio |
+| Advanced | Cache-Aware AoS-to-SoA Report | 19 | Phases 0–19 | 4.0 | Google Benchmark, cache lines, FlameGraphs |
 | Advanced | Mini-Shell | 23 | Phases 0–23 | 10.0 | POSIX/Win32 syscalls, pipes, signals |
-| Expert | Custom Arena/Pool Allocator | 26 | Phases 0–25 | 20.0 | Alignment, `pmr`, Google Benchmark |
+| Advanced | Extensible Document Engine (Pimpl/Command) | 24 | Phases 0–24 | 4.0 | Pimpl, Command undo/redo, `std::visit` |
+| Expert | ABI, Type-Erasure & Assembly Report | 25 | Phases 0–25 | 4.0 | SBO type erasure, `std::bit_cast`, `godbolt` |
+| Expert | Custom Arena/Pool Allocator Suite | 26 | Phases 0–25 | 20.0 | Alignment, `pmr`, Google Benchmark |
 | Expert | Async Multithreaded HTTP Server | 26 | Phases 0–25 | 30.0 | Asio/coroutines, HTTP, TSan, load testing |
-| Expert | Mini Key-Value Storage Engine | 26 | Phases 0–25 | 35.0 | WAL, SSTable/B+Tree, binary I/O |
-| Expert | Bytecode VM / Expression Compiler | 26 | Phases 0–25 | 35.0 | Lexer, parser, AST, VM, fuzzing |
+| Expert | Mini Key-Value Storage Engine (MVP) | 26 | Phases 0–25 | 35.0 | In-memory index, append-only log, checksums |
+| Expert | Bytecode VM / Language Runtime (MVP) | 26 | Phases 0–25 | 35.0 | Lexer, parser, opcode VM, `libFuzzer` |
 
 ---
 
 ## Master Progress Checklist
 
-### Core Foundations & Language (Phases 0–9 — 328 Hours)
+### Core Foundations & Language (Phases 0–9 — 337 Hours)
 - [ ] **Phase 0 (24h):** CS Foundations, binary/hex, OS execution model, Big O
 - [ ] **Phase 1 (16h):** Toolchain setup (GCC/Clang/MSVC), `-Wall -Wextra -Wpedantic`, compilation pipeline
 - [ ] **Phase 2 (30h):** Variables, `{}` init, `const`/`constexpr`, `<cstdint>`, `static_cast`, `auto`
 - [ ] **Phase 3 (24h):** Branching, loops, short-circuiting, basic recursion, Calculator & Guessing Game
 - [ ] **Phase 4 (28h):** Functions, `const&`, overloading, lambdas, `std::function`, multi-file headers
-- [ ] **Phase 5 (34h):** `std::array`, `std::vector`, `std::string_view`, `enum class`, `struct`, `optional`/`variant`, Student System
-- [ ] **Phase 6 (42h):** Stack vs heap, pointers/references, `const` pointers, `unique_ptr`/`shared_ptr`/`weak_ptr`, RAII, Banking App
-- [ ] **Phase 7 (48h):** Classes, Rule of 0/3/5, inheritance, diamond problem, `virtual`/vtables, Library System
-- [ ] **Phase 8 (30h):** Operator overloading, move semantics intro, attributes, preprocessor hygiene
-- [ ] **Phase 9 (52h):** STL containers, iterators & invalidation, `<algorithm>`, `<numeric>`, `std::span`, `std::ranges`
+- [ ] **Phase 5 (36h):** `std::array`, `std::vector`, `initializer_list` trap, `std::string_view` safety, `enum class`, `struct`, `optional`/`variant`, Student System
+- [ ] **Phase 6 (42h):** Stack vs heap, pointers/references, `const` pointers, ASan/UBSan quickstart, `unique_ptr`/`shared_ptr`/`weak_ptr`, RAII, Banking App
+- [ ] **Phase 7 (50h):** Classes, Rule of 0/3/5, Static Init Order Fiasco, inheritance, `virtual`/vtables, ctor/dtor dispatch rules, Library System
+- [ ] **Phase 8 (32h):** Operator overloading, move semantics + `noexcept` primer, attributes, named casts, preprocessor hygiene
+- [ ] **Phase 9 (55h):** STL containers, iterators & reference stability, `<algorithm>`, `<numeric>`, `std::span`, `std::ranges`, `<regex>`
 
-### Intermediate Engineering & Modern C++ (Phases 10–11, 15–16, 20–22 — 262 Hours)
-- [ ] **Phase 10 (80h):** Linear structures, hash tables, trees/heaps/tries, graphs, DSU/SegTree, DP & patterns
-- [ ] **Phase 11 (46h):** C++11/14/17/20/23 mastery + C++26 awareness
-- [ ] **Phase 15 (22h):** Error codes, `assert`, exceptions, safety guarantees, `noexcept`, `std::expected`
-- [ ] **Phase 16 (26h):** File/binary streams, `std::format`/`print`, `std::filesystem`, JSON/XML/binary serialization
-- [ ] **Phase 20 (34h):** GDB/LLDB, ASan/UBSan/TSan, GoogleTest/Catch2, `clang-tidy`/`clang-format`, CI/CD
-- [ ] **Phase 21 (30h):** Translation units, ODR, static/dynamic linking, Modern CMake, Ninja, PCH
-- [ ] **Phase 22 (24h):** `vcpkg`/`Conan`, `fmt`/`spdlog`/`nlohmann/json`, ecosystem orientation
+### Intermediate Engineering & Modern C++ (Phases 10–11, 15–16, 20–22 — 305 Hours)
+- [ ] **Phase 10 (100h):** Linear structures, hash tables, trees/heaps/tries, graphs, DSU/SegTree, DP, spaced retrieval & assessment
+- [ ] **Phase 11 (50h):** C++11/14/17/20/23 mastery + C++26 working-draft awareness + Log Analyzer Mini-Project
+- [ ] **Phase 15 (26h):** Error codes, `assert`, exceptions, `source_location`/`<stacktrace>`, `noexcept`, `std::expected`, Config Parser
+- [ ] **Phase 16 (29h):** File/binary streams, `std::format`/`print`, `std::filesystem`, JSON/XML/binary serialization, FS Indexer
+- [ ] **Phase 20 (40h):** GDB/LLDB, ASan/UBSan/TSan, GoogleTest/GoogleMock/Catch2, `clang-tidy`/`libFuzzer`, CI/CD Mini-Project
+- [ ] **Phase 21 (33h):** Translation units, ODR, static/dynamic linking, Modern CMake, Ninja, module partitions, CMake Preset Mini-Project
+- [ ] **Phase 22 (27h):** `vcpkg`/`Conan`, `fmt`/`spdlog`/`nlohmann/json`, ecosystem orientation & Packaged CLI Mini-Project
 
-### Advanced & Expert Mastery (Phases 12–14, 17–19, 23–26 — 480 Hours)
+### Advanced & Expert Mastery (Phases 12–14, 17–19, 23–26 — 502 Hours)
 - [ ] **Phase 12 (32h):** SOLID in C++, composition, type erasure, Clean/Event-Driven architecture
-- [ ] **Phase 13 (48h):** Templates, variadic/fold expressions, SFINAE, Concepts, CRTP, ADL, `consteval`
-- [ ] **Phase 14 (36h):** Alignment/padding, placement `new`, `std::pmr`, custom Arena/Pool allocators, cache locality
-- [ ] **Phase 17 (56h):** `std::jthread`, mutexes, condition variables, thread pools, atomics/memory model, lock-free
+- [ ] **Phase 13 (52h):** Templates, variadic/fold expressions, SFINAE, Concepts, CRTP, ADL, `consteval`, `FixedVector<T, N>`
+- [ ] **Phase 14 (40h):** Alignment/padding, placement `new`, `std::pmr`, custom Arena/Pool allocators, cache locality + Benchmark Mini-Project
+- [ ] **Phase 17 (58h):** `std::jthread`, mutexes, `call_once`, `thread_local`, condition variables, thread pools, atomics/`volatile`/memory model, lock-free
 - [ ] **Phase 18 (40h):** TCP/UDP sockets, HTTP/REST, Boost.Asio async networking, gRPC/Protobuf
-- [ ] **Phase 19 (36h):** Google Benchmark, CPU caches, false sharing, `perf`/FlameGraphs, LTO/PGO, SIMD
+- [ ] **Phase 19 (40h):** Google Benchmark, CPU caches, false sharing, `perf`/FlameGraphs, LTO/PGO, SIMD + AoS-to-SoA Report
 - [ ] **Phase 23 (34h):** Syscalls, virtual memory/`mmap`, IPC, `<bit>`/intrinsics, Mini-Shell
-- [ ] **Phase 24 (32h):** Creational, Structural (Pimpl), Behavioral patterns, DI, DRY/KISS/YAGNI
-- [ ] **Phase 25 (46h):** Object model, value categories, ABI/name mangling, UB/strict aliasing, assembly reading
-- [ ] **Phase 26 (120h):** 4 Production-level portfolio projects with tests, sanitizers & benchmarks
+- [ ] **Phase 24 (36h):** Creational, Structural (Pimpl), Behavioral patterns, DI, DRY/KISS/YAGNI + Document Engine Mini-Project
+- [ ] **Phase 25 (50h):** Object model, value categories, ABI/name mangling, UB/strict aliasing, assembly reading + Verification Report
+- [ ] **Phase 26 (120h):** 4 Production-level portfolio projects (MVP scopes) with tests, sanitizers & benchmarks
 
 ### Optional Specialization (Phase 27)
 - [ ] Selected Specialization Track completed with Capstone Project

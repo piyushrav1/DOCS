@@ -6,7 +6,7 @@ stage: "7. Specialization"
 difficulty: "Specialization"
 priority: "⚪ Optional"
 estimated_hours: 90
-prerequisites: "Phases 0–11, 19, 21."
+prerequisites: "Phases 0–11, 14 (buffer layout/alignment), 19, 21 (plus linear algebra basics)."
 ---
 
 [← Track 7](./robotics.md) | [🏠 Roadmap Index](../README.md) | [Phase 27 Overview](../phases/27-specialization-tracks.md) | [📚 Resources](../CPP-Resources.md) | [Track 9 →](./ai-ml.md)
@@ -20,11 +20,11 @@ prerequisites: "Phases 0–11, 19, 21."
 | **Difficulty** | Specialization |
 | **Priority** | ⚪ Optional |
 | **Estimated Hours** | 90 Hours |
-| **Prerequisites** | Phases 0–11, 19, 21. |
+| **Prerequisites** | Phases 0–11, 14 (buffer layout/alignment), 19, 21 (plus linear algebra basics). |
 
 ## Curriculum & Capstone
 
-- **Prerequisites:** Phases 0–11, 19, 21.
+- **Prerequisites:** Phases 0–11, 14 (buffer layout/alignment), 19, 21 (plus linear algebra basics).
 - **Topics:** Image representation, color spaces, filtering & morphology with OpenCV (`cv::Mat`) (25h), Feature detection/matching (ORB, SIFT), homography & camera calibration (25h), Optical flow, object tracking & real-time video pipelines (20h).
 - **Capstone (20h):** *Real-Time Visual Odometry / Document Scanner* in C++ + OpenCV at 60 FPS.
 - **Resources:** OpenCV Official Tutorials (`docs.opencv.org`), *Learning OpenCV 3/4*.

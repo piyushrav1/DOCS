@@ -5,8 +5,9 @@ title: "Build Systems, Compilers and Toolchains"
 stage: "5. Professional Engineering"
 difficulty: "Intermediate"
 priority: "🟢 Essential"
-estimated_hours: "30"
+estimated_hours: "33"
 prerequisites: "Phase 8"
+depends_on: ["phase-08"]
 learning_outcomes:
   - "Understand translation units, ODR, linkage, and static vs dynamic libraries."
   - "Write clean, modern target-based `CMakeLists.txt` files and use Ninja/Make/Meson."
@@ -22,7 +23,7 @@ learning_outcomes:
 | **Stage** | 5. Professional Engineering |
 | **Difficulty** | Intermediate |
 | **Priority** | 🟢 Essential |
-| **Estimated Hours** | 30 |
+| **Estimated Hours** | 33 |
 | **Prerequisites** | Phase 8 |
 
 ## Table of Contents
@@ -30,13 +31,14 @@ learning_outcomes:
 - [21.1 Compilation Pipeline, Translation Units & ODR — 7 Hours 🟢 Essential](#p21-t01) (`p21-t01`)
 - [21.2 Static vs Dynamic Linking & Libraries — 6 Hours 🟢 Essential](#p21-t02) (`p21-t02`)
 - [21.3 CMake, Make, Ninja & Meson — 11 Hours 🟢 Essential](#p21-t03) (`p21-t03`)
-- [21.4 Compilers, Flags, PCH & Cross-Compilation — 6 Hours 🔵 Recommended](#p21-t04) (`p21-t04`)
+- [21.4 Compilers, Flags, Modules & Cross-Compilation — 7 Hours 🔵 Recommended](#p21-t04) (`p21-t04`)
+- [21.5 Phase 21 Mini-Project — 2 Hours 🟢 Essential](#p21-t05) (`p21-t05`)
 
 ---
 
 
 - **Difficulty Level:** Intermediate
-- **Estimated Duration:** 30 Hours (~2.5 weeks at 2 hrs/day)
+- **Estimated Duration:** 33 Hours (~2.8 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 8
 - **Parallelizable With:** Phases 9–11
@@ -80,22 +82,38 @@ learning_outcomes:
 | — | **Topic Total** |  | **11.0** |
 
 <a id="p21-t04"></a>
-#### 21.4 Compilers, Flags, PCH & Cross-Compilation — 6 Hours 🔵 Recommended <!-- id: p21-t04 -->
-- [ ] **Ecosystem:** GCC, Clang, MSVC, LLVM architecture; precompiled headers (PCH), C++20 modules build support, cross-compilation toolchains.
+#### 21.4 Compilers, Flags, Modules & Cross-Compilation — 7 Hours 🔵 Recommended <!-- id: p21-t04 -->
+- [ ] **Ecosystem:** GCC, Clang, MSVC, LLVM architecture; precompiled headers (PCH), cross-compilation toolchains.
+- [ ] **C++20 Modules in Practice:** Module interfaces (`export module`), **module partitions** (`export module Foo:Bar`), **header units** (`import <vector>;`), and current CMake (`3.28+` `FILE_SET CXX_MODULES`) / Ninja build requirements.
 
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
-| `p21-t04-s01` | Compiler flags, PCH & C++20 modules build setup | Practice | 4.0 |
+| `p21-t04-s01` | Compiler flags, PCH & C++20 modules/partitions/header units | Practice | 5.0 |
 | `p21-t04-s02` | Cross-compilation toolchain concepts | Theory | 2.0 |
-| — | **Topic Total** |  | **6.0** |
+| — | **Topic Total** |  | **7.0** |
 
-**Phase 21 Total:** 30 Hours
+<a id="p21-t05"></a>
+#### 21.5 Phase 21 Mini-Project — 2 Hours 🟢 Essential <!-- id: p21-t05 -->
+- [ ] **Mini-Project: *Multi-Target CMake Preset Build (Static + Shared + Tests)***
+  - **Purpose:** Consolidate target-based CMake, symbol visibility, `CMakePresets.json`, and `CTest`.
+  - **Prerequisites:** Phase 21.1–21.4.
+  - **Required Features & Technical Concepts:** Separate static core library, shared plugin library with explicit export macros, executable target, and `CMakePresets.json` (`debug-asan`, `release`) using Ninja.
+  - **Expected Deliverable & Testing Criteria:** Clean build and `ctest` pass on both static and shared configurations without exposing private headers.
+  - **Optional Extensions:** Add `CMakeLists.txt` `install()` rules and CPack archive generation.
 
-### Learning Resources
-- See curated references for Phase 21 in [`CPP-Resources.md`](../CPP-Resources.md).
+| ID | Subtopic | Type | Estimated Hours |
+|---|---|---|---|
+| `p21-t05-s01` | Multi-target CMake preset project & CTest verification | Project | 2.0 |
+| — | **Topic Total** |  | **2.0** |
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 21 (`phase-21`).
+**Phase 21 Total:** 33 Hours
+
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Author a clean target-based `CMakeLists.txt` + `CMakePresets.json` building a static library, a shared library with explicit symbol visibility, and a `ctest` executable with zero `include_directories` global pollution.
+
+### Recommended Resources & Methodology
+- **Resources:** *Professional CMake* (Craig Scott), Official CMake Documentation (`cmake.org/documentation`), GCC/Clang/MSVC compiler flag references.
+- **Methodology:** 20% linker/ODR theory, 50% hands-on build labs, 15% mini-project, 15% spaced revision.
 
 ---
 

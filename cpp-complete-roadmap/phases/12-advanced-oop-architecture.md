@@ -7,6 +7,7 @@ difficulty: "Advanced"
 priority: "🟣 Advanced"
 estimated_hours: "32"
 prerequisites: "Phase 11"
+depends_on: ["phase-11"]
 learning_outcomes:
   - "Apply SOLID principles without over-engineering."
   - "Choose between runtime polymorphism (virtual dispatch), type erasure, and static polymorphism (CRTP/Concepts)."
@@ -40,7 +41,7 @@ learning_outcomes:
 - **Estimated Duration:** 32 Hours (~2.5 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 2 hours/day
 - **Prerequisites:** Phase 11
-- **Parallelizable With:** Phase 24
+- **Parallelizable With:** Phase 13, Phase 15
 
 ### Learning Objectives
 - Apply SOLID principles without over-engineering.
@@ -98,11 +99,12 @@ learning_outcomes:
 
 **Phase 12 Total:** 32 Hours
 
-### Learning Resources
-- See curated references for Phase 12 in [`CPP-Resources.md`](../CPP-Resources.md).
+### Expected Learning Outcomes & Completion Criteria
+- **Checkpoint:** Refactor a tightly coupled multi-class hierarchy into decoupled Hexagonal/Event-Driven modules using value semantics (`std::variant`/type erasure) and dependency inversion, verified with zero circular `#include` dependencies.
 
-### Completion Checklist
-- [ ] Complete all topics, exercises, and projects in Phase 12 (`phase-12`).
+### Recommended Resources & Methodology
+- **Resources:** *C++ Core Guidelines* (Interfaces `I.*`, Classes `C.*`), Sean Parent's *Inheritance Is The Base Class of Evil* (GoingNative), *C++ Software Design* (Klaus Iglberger).
+- **Methodology:** 25% reading, 30% architecture diagramming & exercises, 30% refactoring project, 15% spaced review.
 
 ---
 

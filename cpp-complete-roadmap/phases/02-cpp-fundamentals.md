@@ -7,6 +7,7 @@ difficulty: "Beginner"
 priority: "🟢 Essential"
 estimated_hours: "30"
 prerequisites: "Phase 1"
+depends_on: ["phase-01"]
 learning_outcomes:
   - "Declare, initialize, and manipulate variables and constants safely using modern brace initialization."
   - "Choose appropriate primitive types and understand overflow, precision, and implicit/explicit conversions."
@@ -123,6 +124,7 @@ learning_outcomes:
 ### Recommended Resources & Methodology
 - **Resources:** *LearnCpp* Chapters 1–5, *cppreference* Fundamental Types.
 - **Methodology:** 25% reading, 50% small coding exercises, 25% mini-project & debugging.
+
 ---
 
 [← Phase 1](./01-cpp-introduction.md) | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 3 →](./03-control-flow.md)

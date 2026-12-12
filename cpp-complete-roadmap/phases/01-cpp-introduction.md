@@ -7,6 +7,7 @@ difficulty: "Beginner"
 priority: "🟢 Essential"
 estimated_hours: "16"
 prerequisites: "Phase 0"
+depends_on: ["phase-00"]
 learning_outcomes:
   - "Understand C++'s evolution, design philosophy, and differences from C."
   - "Install and configure a modern C++ compiler (GCC, Clang, or MSVC) and IDE/editor."
@@ -40,7 +41,7 @@ learning_outcomes:
 - **Estimated Duration:** 16 Hours (~1.5 weeks at 2 hrs/day)
 - **Recommended Study Hours/Day:** 1.5–2 hours/day
 - **Prerequisites:** Phase 0
-- **Parallelizable With:** Phase 0
+- **Parallelizable With:** —
 
 ### Learning Objectives
 - Understand C++'s evolution, design philosophy, and differences from C.
@@ -64,7 +65,7 @@ learning_outcomes:
 #### 1.2 Toolchains, Compilers & IDEs Setup — 5 Hours 🟢 Essential <!-- id: p01-t02 -->
 - [ ] **Compilers:** GCC (`g++`), Clang (`clang++`), MSVC (`cl.exe`).
 - [ ] **Editors/IDEs:** VS Code (with clangd/C++ extension), CLion, or Visual Studio Community.
-- [ ] **Compiler Flags:** `-std=c++20` (or `c++23`), `-Wall -Wextra -Wpedantic -Werror` (or `/W4 /permissive-` on MSVC).
+- [ ] **Compiler Flags & Diagnostics:** `-std=c++20` (or `c++23`), `-g` (debug symbols), `-Wall -Wextra -Wpedantic -Werror` (or `/W4 /permissive- /Zi` on MSVC), and reading compiler error diagnostics cleanly.
 
 | ID | Subtopic | Type | Estimated Hours |
 |---|---|---|---|
@@ -109,6 +110,7 @@ learning_outcomes:
 ### Recommended Resources & Methodology
 - **Resources:** *LearnCpp* Chapter 0, *Compiler Explorer* (`godbolt.org`), GCC/Clang/MSVC official installation guides.
 - **Methodology:** 30% reading, 70% hands-on setup and terminal compilation.
+
 ---
 
 [← Phase 0](./00-foundations.md) | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 2 →](./02-cpp-fundamentals.md)

@@ -7,6 +7,7 @@ difficulty: "Beginner"
 priority: "🟢 Essential"
 estimated_hours: "24"
 prerequisites: "Phase 2"
+depends_on: ["phase-02"]
 learning_outcomes:
   - "Write clear, bug-free branching and looping constructs."
   - "Prevent common pitfalls such as dangling `else`, switch fallthrough, off-by-one errors, and infinite loops."
@@ -108,6 +109,7 @@ learning_outcomes:
 ### Recommended Resources & Methodology
 - **Resources:** *LearnCpp* Chapter 8 (Control Flow), *cppreference* `<random>`.
 - **Methodology:** 20% reading, 45% coding drills, 35% mini-projects.
+
 ---
 
 [← Phase 2](./02-cpp-fundamentals.md) | [🏠 Roadmap Index](../README.md) | [📚 Resources](../CPP-Resources.md) | [Phase 4 →](./04-functions.md)
