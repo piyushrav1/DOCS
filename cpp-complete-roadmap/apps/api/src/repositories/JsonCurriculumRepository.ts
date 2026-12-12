@@ -612,6 +612,16 @@ export class JsonCurriculumRepository implements CurriculumRepository {
           });
         }
       }
+      for (const topicEdge of this.bundle.topicDependencies) {
+        if (nodeIds.has(topicEdge.dependsOnTopicStableId) && nodeIds.has(topicEdge.topicStableId)) {
+          edges.push({
+            id: `edge:prereq-topic:${topicEdge.dependsOnTopicStableId}->${topicEdge.topicStableId}`,
+            source: topicEdge.dependsOnTopicStableId,
+            target: topicEdge.topicStableId,
+            relationshipType: "prerequisite_topic",
+          });
+        }
+      }
     }
 
     return {

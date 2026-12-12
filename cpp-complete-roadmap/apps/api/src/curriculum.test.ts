@@ -1,5 +1,6 @@
 import request from "supertest";
 import { describe, expect, it } from "vitest";
+import type { CurriculumBundle } from "@cpp-roadmap/curriculum";
 import type { RoadmapGraphDto } from "@cpp-roadmap/shared";
 import { createApp } from "./app.js";
 import { loadEnv } from "./config/env.js";
@@ -128,6 +129,29 @@ describe("Public Curriculum API (Gate 3)", () => {
       expect(subNodeIds.has(edge.source)).toBe(true);
       expect(subNodeIds.has(edge.target)).toBe(true);
     }
+
+    // Verify prerequisite_topic edge emission when topicDependencies exist in a bundle
+    const bundleWithTopicDep = structuredClone(
+      (repository as unknown as { bundle: CurriculumBundle }).bundle,
+    );
+    bundleWithTopicDep.topicDependencies.push({
+      topicStableId: "p06-t02",
+      dependsOnTopicStableId: "p06-t01",
+    });
+    const repoWithTopicDep = new JsonCurriculumRepository(bundleWithTopicDep);
+    const topicDepGraph = repoWithTopicDep.getRoadmapGraph({
+      level: "topic",
+      phase: "phase-06",
+      includeSubtopics: false,
+    });
+    expect(
+      topicDepGraph.edges.some(
+        (e) =>
+          e.relationshipType === "prerequisite_topic" &&
+          e.source === "p06-t01" &&
+          e.target === "p06-t02",
+      ),
+    ).toBe(true);
   });
 
   it("supports search and filtering with validation and pagination", async () => {

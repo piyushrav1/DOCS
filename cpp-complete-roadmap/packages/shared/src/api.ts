@@ -289,7 +289,8 @@ export interface GraphEdgeDto {
     | "hierarchy_stage_phase"
     | "hierarchy_phase_topic"
     | "hierarchy_topic_subtopic"
-    | "prerequisite_phase";
+    | "prerequisite_phase"
+    | "prerequisite_topic";
 }
 
 export interface RoadmapGraphDto {

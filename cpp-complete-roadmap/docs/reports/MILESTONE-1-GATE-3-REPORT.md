@@ -91,3 +91,4 @@ Implement a read-only, type-safe, rate-limited, Zod-validated public REST API un
 
 ## 6. Recommended Next Action
 Review Gate 3 and authorize **Gate 4 — Public Frontend and Roadmap Explorer** (`apps/web` Landing Page, React Flow + ELK.js `/roadmap`, `/curriculum`, `/topics/:id`, `/specializations/:id`, and Global Search).
+
