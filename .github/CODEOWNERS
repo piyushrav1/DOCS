@@ -1,0 +1,14 @@
+# CODEOWNERS — DOCS Multi-Language Roadmap Repository
+# Shared root files, governance config, and templates require repository owner review.
+
+* @piyushrav1
+/.github/ @piyushrav1
+/templates/ @piyushrav1
+/cpp-complete-roadmap/ @piyushrav1
+
+# Future language tracks (uncomment and assign handle when a track maintainer is onboarded):
+# /python-complete-roadmap/ @<python-maintainer-handle> @piyushrav1
+# /rust-complete-roadmap/ @<rust-maintainer-handle> @piyushrav1
+# /java-complete-roadmap/ @<java-maintainer-handle> @piyushrav1
+# /go-complete-roadmap/ @<go-maintainer-handle> @piyushrav1
+# /typescript-complete-roadmap/ @<ts-maintainer-handle> @piyushrav1

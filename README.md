@@ -4,58 +4,44 @@
 
 ---
 
-## Repository Structure (Zero-Clash Multi-Language Layout)
+## Project Purpose
 
-Each programming language lives in its **own isolated top-level folder** (`<language>-complete-roadmap/`) so multiple contributors can develop and push roadmaps in parallel without merge conflicts:
+`DOCS` is an open-source, multi-language developer curriculum hub. Each programming language is organized in its own isolated top-level folder (`<language>-complete-roadmap/`) so contributors can build and maintain roadmaps in parallel while sharing consistent quality standards, metadata schemas, and dual licensing.
 
-```text
-DOCS/
-├── README.md                        # Repository index (this file)
-├── CONTRIBUTING.md                  # Multi-language workflow, isolation rules & standards
-├── templates/
-│   └── language-roadmap-template/   # Starter template for new language roadmaps
-├── cpp-complete-roadmap/            # C++ Complete Roadmap (v1.1.0 + Interactive Platform)
-└── <language>-complete-roadmap/     # Additional language tracks (python, rust, java, go, ...)
-```
+> **Platform Architecture Note:** Each language's interactive application lives inside its own `<language>-complete-roadmap/` directory during development, with a future unified DOCS portal planned to link across validated language tracks.
 
-| Project Directory | Language / Track | Status | Entry Point |
+---
+
+## Available & Planned Tracks
+
+| Directory | Language Track | Status | Entry Point |
 |---|---|---|---|
-| `cpp-complete-roadmap/` | **C++ Complete Roadmap** (28 phases, 12 specializations, 1,144 core hours, 39 projects, interactive platform) | `v1.1.0` Released · Interactive Platform in progress | [`cpp-complete-roadmap/README.md`](./cpp-complete-roadmap/README.md) |
-| `<language>-complete-roadmap/` | **New Language Tracks** (Python, Rust, Java, Go, TypeScript, etc.) | Open for Contributors | [`CONTRIBUTING.md`](./CONTRIBUTING.md) |
+| `cpp-complete-roadmap/` | **C++ Complete Roadmap** (28 phases, 12 specializations, 1,144 core hours, 39 projects) | `v1.1.0` Released · Interactive Platform Milestone 1 on `feature/interactive-learning-platform` | [`cpp-complete-roadmap/README.md`](./cpp-complete-roadmap/README.md) |
+| `<language>-complete-roadmap/` | **Additional Language Tracks** (e.g., Python, Rust, Java, Go, TypeScript) | Open for proposals (none completed yet) | [`CONTRIBUTING.md`](./CONTRIBUTING.md) |
 
 ---
 
-## Featured Project: C++ Complete Roadmap (`v1.1.0`)
+## Contributor Workflow (How to Claim & Build a Track)
 
-- **7 Curriculum Stages / 28 Phases (`00`–`27`):** Foundation, Core C++, Intermediate C++, Advanced C++, Professional Engineering, Expert Concepts, and Optional Specialization.
-- **1,144 Core Learning Hours:** 139 major topics and 327 subtopics with theory/coding/revision breakdowns and 27 core mini-projects/projects.
-- **12 Optional Specialization Tracks:** Systems, Embedded/IoT, Game Dev, Competitive Programming, HPC, Quant Finance, Robotics, Computer Vision, AI/ML, Networking/Backend, Desktop (Qt 6), and Compilers (LLVM).
-- **Automated Quality Assurance:** Structural/DAG/math validator (`scripts/validate_roadmap.py`) and multi-compiler C++ snippet CI (`scripts/test_snippets.py`).
-
-👉 **Start here:** [`cpp-complete-roadmap/README.md`](./cpp-complete-roadmap/README.md) | [`CPP-Quick-Roadmap.md`](./cpp-complete-roadmap/CPP-Quick-Roadmap.md) | [`CPP-Complete-Roadmap.md`](./cpp-complete-roadmap/CPP-Complete-Roadmap.md)
+1. **Claim a Language:** Open a [New Language Roadmap Proposal](./.github/ISSUE_TEMPLATE/new-language-roadmap.md) issue so contributors don't duplicate tracks.
+2. **Read the Guide:** Review [`CONTRIBUTING.md`](./CONTRIBUTING.md) for branch naming, commit conventions, YAML/ID standards, DAG rules, and shared-file policies.
+3. **Copy the Starter Template:** Scaffold `<language>-complete-roadmap/` from [`templates/language-roadmap-template/`](./templates/language-roadmap-template/README.md).
+4. **Stay Isolated:** Keep all track files inside `<language>-complete-roadmap/` on branch `roadmap/<language>`, run `python .github/scripts/check_repo_governance.py`, and open a Pull Request against `main`.
 
 ---
 
-## Contributing a New Language Roadmap
-
-Want to build a roadmap for Python, Rust, Java, Go, JavaScript/TypeScript, or another language?
-
-1. Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the exact folder naming, Git branching workflow, YAML/Markdown schema, and isolation rules.
-2. Copy [`templates/language-roadmap-template/`](./templates/language-roadmap-template/README.md) into `<language>-complete-roadmap/`.
-3. Work on your own branch (`roadmap/<language>`) and keep all edits inside your `<language>-complete-roadmap/` directory so your PR never clashes with other contributors.
-
----
-
-## Licensing
+## Licensing & Attribution
 
 This repository uses a **dual-licensing arrangement** (Copyright © 2026 Piyush Ravi and contributors):
 
-- **Documentation & Original Curriculum Content:** Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** — see [`LICENSE-CC-BY-4.0`](./LICENSE-CC-BY-4.0).
-- **Original Source Code, Scripts & Code Examples:** Licensed under the **MIT License** — see [`LICENSE-MIT`](./LICENSE-MIT).
-- **Third-Party Content:** External resources, libraries, books, and inspiration references remain subject to their respective owners' licenses and are **not** covered by this repository's licenses.
+- **Original Educational Documentation & Diagrams:** Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** — [`LICENSE-CC-BY-4.0`](./LICENSE-CC-BY-4.0).
+- **Original Source Code, Scripts & Code Examples:** Licensed under **MIT License** — [`LICENSE-MIT`](./LICENSE-MIT).
+- **Third-Party Resources:** External URLs, books, and references remain subject to their respective owners' licenses and are **not** covered by this repository's licenses.
 
 ---
 
 ## Security & Community
 
-- **Security Policy:** See [`SECURITY.md`](./SECURITY.md) | **Code of Conduct:** See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
+- **Code Owners:** [`.github/CODEOWNERS`](./.github/CODEOWNERS)
+- **Security Policy:** [`SECURITY.md`](./SECURITY.md)
+- **Code of Conduct:** [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)
