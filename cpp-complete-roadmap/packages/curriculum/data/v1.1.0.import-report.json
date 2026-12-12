@@ -1,0 +1,22 @@
+{
+  "curriculumVersion": "1.1.0",
+  "sourceFilesDiscovered": {
+    "phases": 28,
+    "specializations": 12,
+    "resources": 1
+  },
+  "counts": {
+    "phases": 28,
+    "specializations": 12,
+    "topics": 139,
+    "subtopics": 327,
+    "coreHours": 1144,
+    "projectsAndCapstones": 39,
+    "resources": 49
+  },
+  "sourceFingerprintSha256": "7a6a550f23a047b62484f51488ce446dbcb5cadeff420cc0a596483ea994b12a",
+  "generatedJsonSha256": "0fe665d62668eec69af9ba67e808c2dc7bef96f9155141b2b5bd16f8032752ac",
+  "warnings": [],
+  "errors": [],
+  "invariantsPassed": true
+}

@@ -8,10 +8,258 @@ datasource db {
 }
 
 model CurriculumVersion {
-  id         String   @id @default(cuid())
-  version    String   @unique
-  checksum   String
-  isActive   Boolean  @default(false)
-  importedAt DateTime @default(now())
+  id                  String                @id @default(cuid())
+  version             String                @unique
+  sourceFingerprint   String
+  jsonChecksum        String
+  isActive            Boolean               @default(false)
+  importedAt          DateTime              @default(now())
+  stages              LearningStage[]
+  phases              Phase[]
+  topics              Topic[]
+  subtopics           Subtopic[]
+  phaseDependencies   PhaseDependency[]
+  topicDependencies   TopicDependency[]
+  specializations     Specialization[]
+  specializationTopics SpecializationTopic[]
+  resources           Resource[]
+  exercises           Exercise[]
+  projects            Project[]
 }
 
+model LearningStage {
+  id          String            @id @default(cuid())
+  versionId   String
+  stageNumber Int
+  title       String
+  totalHours  Float
+  version     CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  phases      Phase[]
+
+  @@unique([versionId, stageNumber])
+  @@index([versionId])
+}
+
+model Phase {
+  id                String            @id @default(cuid())
+  versionId         String
+  stageId           String
+  stableId          String
+  phaseNumber       Int
+  title             String
+  difficulty        String
+  priority          String
+  estimatedHours    Float
+  prerequisitesText String
+  learningOutcomes  String[]
+  completionCriteria String[]
+  methodology       String?
+  resourcesSummary  String?
+  miniProjectNotes  String?
+  sourceFile        String
+  sourceHeading     String?
+  version           CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  stage             LearningStage     @relation(fields: [stageId], references: [id], onDelete: Restrict)
+  topics            Topic[]
+  exercises         Exercise[]
+  projects          Project[]
+  prerequisites     PhaseDependency[] @relation("PhaseRequires")
+  dependents        PhaseDependency[] @relation("PhaseRequiredBy")
+
+  @@unique([versionId, stableId])
+  @@unique([versionId, phaseNumber])
+  @@index([versionId])
+  @@index([stageId])
+}
+
+model Topic {
+  id                 String            @id @default(cuid())
+  versionId          String
+  phaseId            String
+  stableId           String
+  code               String
+  title              String
+  difficulty         String
+  priority           String
+  estimatedHours     Float
+  description        String?
+  learningOutcomes   String[]
+  completionCriteria String[]
+  orderIndex         Int
+  sourceFile         String
+  sourceHeading      String?
+  version            CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  phase              Phase             @relation(fields: [phaseId], references: [id], onDelete: Restrict)
+  subtopics          Subtopic[]
+  exercises          Exercise[]
+  prerequisites      TopicDependency[] @relation("TopicRequires")
+  dependents         TopicDependency[] @relation("TopicRequiredBy")
+  specializationRefs SpecializationTopic[]
+
+  @@unique([versionId, stableId])
+  @@index([versionId])
+  @@index([phaseId])
+}
+
+model Subtopic {
+  id             String            @id @default(cuid())
+  versionId      String
+  topicId        String
+  stableId       String
+  title          String
+  workType       String
+  estimatedHours Float
+  orderIndex     Int
+  sourceFile     String
+  sourceHeading  String?
+  version        CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  topic          Topic             @relation(fields: [topicId], references: [id], onDelete: Restrict)
+
+  @@unique([versionId, stableId])
+  @@index([versionId])
+  @@index([topicId])
+}
+
+model PhaseDependency {
+  id               String            @id @default(cuid())
+  versionId        String
+  phaseId          String
+  dependsOnPhaseId String
+  version          CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  phase            Phase             @relation("PhaseRequires", fields: [phaseId], references: [id], onDelete: Restrict)
+  dependsOnPhase   Phase             @relation("PhaseRequiredBy", fields: [dependsOnPhaseId], references: [id], onDelete: Restrict)
+
+  @@unique([versionId, phaseId, dependsOnPhaseId])
+  @@index([phaseId])
+  @@index([dependsOnPhaseId])
+}
+
+model TopicDependency {
+  id               String            @id @default(cuid())
+  versionId        String
+  topicId          String
+  dependsOnTopicId String
+  version          CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  topic            Topic             @relation("TopicRequires", fields: [topicId], references: [id], onDelete: Restrict)
+  dependsOnTopic   Topic             @relation("TopicRequiredBy", fields: [dependsOnTopicId], references: [id], onDelete: Restrict)
+
+  @@unique([versionId, topicId, dependsOnTopicId])
+  @@index([topicId])
+  @@index([dependsOnTopicId])
+}
+
+model Specialization {
+  id                String                @id @default(cuid())
+  versionId         String
+  stableId          String
+  trackNumber       Int
+  title             String
+  stageTitle        String
+  difficulty        String
+  priority          String
+  estimatedHours    Float
+  prerequisitesText String
+  referencedPhases  Int[]
+  resourcesSummary  String?
+  sourceFile        String
+  sourceHeading     String?
+  version           CurriculumVersion     @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  topics            SpecializationTopic[]
+  projects          Project[]
+
+  @@unique([versionId, stableId])
+  @@unique([versionId, trackNumber])
+  @@index([versionId])
+}
+
+model SpecializationTopic {
+  id               String            @id @default(cuid())
+  versionId        String
+  specializationId String
+  sharedTopicId    String?
+  stableId         String
+  title            String
+  estimatedHours   Float?
+  orderIndex       Int
+  version          CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  specialization   Specialization    @relation(fields: [specializationId], references: [id], onDelete: Restrict)
+  sharedTopic      Topic?            @relation(fields: [sharedTopicId], references: [id], onDelete: SetNull)
+
+  @@unique([versionId, stableId])
+  @@index([specializationId])
+}
+
+model Resource {
+  id               String            @id @default(cuid())
+  versionId        String
+  stableId         String
+  title            String
+  url              String
+  category         String
+  teaches          String
+  recommendedStage String
+  cost             String
+  attribution      String
+  sourceFile       String
+  sourceHeading    String?
+  version          CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+
+  @@unique([versionId, stableId])
+  @@index([versionId])
+  @@index([category])
+}
+
+model Exercise {
+  id              String            @id @default(cuid())
+  versionId       String
+  phaseId         String
+  topicId         String?
+  stableId        String
+  kind            String
+  prompt          String
+  isAuthoritative Boolean           @default(true)
+  sourceFile      String
+  sourceHeading   String?
+  version         CurriculumVersion @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  phase           Phase             @relation(fields: [phaseId], references: [id], onDelete: Restrict)
+  topic           Topic?            @relation(fields: [topicId], references: [id], onDelete: SetNull)
+
+  @@unique([versionId, stableId])
+  @@index([phaseId])
+  @@index([topicId])
+}
+
+model Project {
+  id               String             @id @default(cuid())
+  versionId        String
+  phaseId          String?
+  specializationId String?
+  stableId         String
+  title            String
+  kind             String
+  difficulty       String
+  estimatedHours   Float?
+  description      String?
+  sourceFile       String
+  sourceHeading    String?
+  version          CurriculumVersion  @relation(fields: [versionId], references: [id], onDelete: Restrict)
+  phase            Phase?             @relation(fields: [phaseId], references: [id], onDelete: SetNull)
+  specialization   Specialization?    @relation(fields: [specializationId], references: [id], onDelete: SetNull)
+  milestones       ProjectMilestone[]
+
+  @@unique([versionId, stableId])
+  @@index([versionId])
+  @@index([phaseId])
+  @@index([specializationId])
+}
+
+model ProjectMilestone {
+  id         String  @id @default(cuid())
+  projectId  String
+  title      String
+  orderIndex Int
+  project    Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  @@unique([projectId, orderIndex])
+  @@index([projectId])
+}

@@ -63,3 +63,4 @@ Establish a reproducible pnpm monorepo foundation for the interactive C++ Comple
 
 ## 12. Recommended Next Action
 - Review Gate 1 and either install/start Docker Desktop / PostgreSQL 16 (or confirm proceeding with Gate 2 JSON importer + Prisma schema) before authorizing **Gate 2 — Curriculum Importer and Database**.
+

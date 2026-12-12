@@ -22,7 +22,9 @@
     "db:up": "docker compose up -d postgres",
     "db:down": "docker compose down",
     "db:migrate": "prisma migrate dev --schema prisma/schema.prisma",
+    "db:generate": "prisma generate --schema prisma/schema.prisma",
     "db:validate": "prisma validate --schema prisma/schema.prisma",
+    "db:status": "prisma migrate status --schema prisma/schema.prisma",
     "db:seed": "pnpm --filter @cpp-roadmap/import-curriculum run seed",
     "curriculum:validate": "python scripts/validate_roadmap.py",
     "curriculum:import": "pnpm --filter @cpp-roadmap/import-curriculum run import"
@@ -50,5 +52,8 @@
     "typescript-eslint": "^8.26.1",
     "vite": "^6.2.2",
     "vitest": "^3.0.9"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3"
   }
 }
