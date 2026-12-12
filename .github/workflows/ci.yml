@@ -1,0 +1,77 @@
+name: C++ Complete Roadmap CI
+
+on:
+  push:
+    branches: [ main, master, "verify/*" ]
+    paths:
+      - "cpp-complete-roadmap/**"
+      - ".github/workflows/ci.yml"
+  pull_request:
+    branches: [ main, master ]
+    paths:
+      - "cpp-complete-roadmap/**"
+      - ".github/workflows/ci.yml"
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: cpp-complete-roadmap
+
+jobs:
+  validate-curriculum:
+    name: Structural, Link, DAG & Math Validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run repository validator
+        run: python scripts/validate_roadmap.py
+
+  test-snippets-linux:
+    name: Compile Snippets (Linux - ${{ matrix.compiler }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        compiler: [g++-14, clang++-18]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ${{ matrix.compiler }}
+        run: |
+          sudo apt-get update
+          if [ "${{ matrix.compiler }}" = "g++-14" ]; then
+            sudo apt-get install -y g++-14
+          else
+            sudo apt-get install -y clang-18
+          fi
+      - name: Run snippet test suite (${{ matrix.compiler }})
+        run: python scripts/test_snippets.py --compiler ${{ matrix.compiler }}
+
+  test-snippets-macos:
+    name: Compile Snippets (macOS - AppleClang)
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run snippet test suite (clang++)
+        run: python scripts/test_snippets.py --compiler clang++
+
+  test-snippets-windows:
+    name: Compile Snippets (Windows - MSVC)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: ilammy/msvc-dev-cmd@v1
+      - name: Run snippet test suite (cl)
+        run: python scripts/test_snippets.py --compiler cl
+
