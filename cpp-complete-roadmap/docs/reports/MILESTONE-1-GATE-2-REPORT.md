@@ -64,3 +64,4 @@ Inspected all `28` phase files (`phases/00-foundations.md` .. `phases/27-special
 
 ## 5. Recommended Next Action
 Review Gate 2 and authorize **Gate 3 — Public Curriculum API** (`/api/v1/curriculum/*`, `/api/v1/topics/:id/prerequisites`, `/api/v1/roadmap/graph`, OpenAPI spec, and integration tests).
+
