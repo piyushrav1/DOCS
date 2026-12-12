@@ -133,10 +133,11 @@ def main() -> int:
                     if is_msvc:
                         exe_path = td / f"s{idx}_{std}.exe"
                         obj_path = td / f"s{idx}_{std}.obj"
+                        # /wd4324 suppresses MSVC's intentional-padding notice on alignas(64) structs (S11)
                         if has_main:
-                            cmd = [comp, "/nologo", "/Zc:__cplusplus", flag, "/W4", "/WX", "/permissive-", "/EHsc", f"/Fo{obj_path}", f"/Fe{exe_path}", str(cpp_path)]
+                            cmd = [comp, "/nologo", "/Zc:__cplusplus", flag, "/W4", "/WX", "/wd4324", "/permissive-", "/EHsc", f"/Fo{obj_path}", f"/Fe{exe_path}", str(cpp_path)]
                         else:
-                            cmd = [comp, "/nologo", "/Zc:__cplusplus", "/c", flag, "/W4", "/WX", "/permissive-", "/EHsc", f"/Fo{obj_path}", str(cpp_path)]
+                            cmd = [comp, "/nologo", "/Zc:__cplusplus", "/c", flag, "/W4", "/WX", "/wd4324", "/permissive-", "/EHsc", f"/Fo{obj_path}", str(cpp_path)]
                     else:
                         if has_main:
                             exe_path = td / f"s{idx}_{std}.exe"

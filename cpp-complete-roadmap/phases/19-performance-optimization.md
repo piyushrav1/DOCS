@@ -89,7 +89,7 @@ struct PaddedCounters {
     alignas(64) std::uint64_t c2 = 0;
 };
 ```
-**Common mistakes:** Assuming "no shared variables means no contention," or relying unconditionally on `std::hardware_destructive_interference_size` when targeting older toolchains (GCC < 12 / older libc++) where it was omitted for ABI stability reasons.  
+**Common mistakes:** Assuming "no shared variables means no contention," or relying unconditionally on `std::hardware_destructive_interference_size` when targeting older toolchains (GCC < 12 / older libc++) where it was omitted for ABI stability reasons. (Note: under MSVC `/W4 /WX`, `alignas(64)` triggers informational warning `C4324` *"structure was padded due to alignment specifier"*—this padding is intentional here.)  
 **Practice:** Benchmark two threads incrementing `UnpaddedCounters` vs `PaddedCounters` 100M times each and observe the throughput difference.  
 **Further reading:** [cppreference: `hardware_destructive_interference_size`](https://en.cppreference.com/cpp/thread/hardware_destructive_interference_size) and Phase 19.3 (`perf` & profiling).
 

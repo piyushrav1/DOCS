@@ -35,7 +35,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        compiler: [g++-14, clang-18]
+        compiler: [g++-14, clang++-18]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
