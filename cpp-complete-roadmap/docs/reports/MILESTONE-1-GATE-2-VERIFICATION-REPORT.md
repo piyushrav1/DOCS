@@ -67,3 +67,4 @@ Inspected `prisma/schema.prisma` and `prisma/migrations/0001_init_curriculum/mig
 ## 5. Remaining Risks & Gate 3 Recommendation
 - **Remaining Risk:** Live PostgreSQL 16 migration execution, `CHECK` constraint enforcement in Postgres, and double-seed idempotency against a real PostgreSQL instance are pending until Docker Desktop or PostgreSQL 16 is installed.
 - **Recommendation:** All JSON, schema, reconciliation, determinism, and static checks are **100% verified**. Gate 3 (Public Curriculum API) can proceed using `packages/curriculum/data/v1.1.0.json` + Prisma repository abstraction, with live PostgreSQL integration verification run as soon as PostgreSQL 16 is available.
+
