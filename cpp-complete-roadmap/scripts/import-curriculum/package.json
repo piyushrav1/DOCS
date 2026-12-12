@@ -1,0 +1,16 @@
+{
+  "name": "@cpp-roadmap/import-curriculum",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "import": "tsx src/cli.ts --mode=import",
+    "seed": "tsx src/cli.ts --mode=seed"
+  },
+  "dependencies": {
+    "@cpp-roadmap/shared": "workspace:*"
+  }
+}

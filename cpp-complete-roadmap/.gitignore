@@ -33,7 +33,16 @@ Thumbs.db
 # Environment / Secrets
 .env
 .env.*
+!.env.example
 *.pem
 *.key
 *.p12
+
+# Node / Monorepo / Build
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
 

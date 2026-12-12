@@ -153,7 +153,11 @@ def main() -> int:
             errors.append(f"Missing specialization file: specializations/{sf}")
 
     # 2. Internal link & anchor checks
-    all_md = sorted(ROOT.rglob("*.md"))
+    ignored_dirs = {"node_modules", "dist", "coverage", ".git", ".venv", "venv"}
+    all_md = sorted(
+        p for p in ROOT.rglob("*.md")
+        if not any(part in ignored_dirs for part in p.relative_to(ROOT).parts)
+    )
     anchor_cache = {p.resolve(): collect_anchors(p.read_text(encoding="utf-8")) for p in all_md}
     broken_links = 0
     link_re = re.compile(r"\[[^\]]+\]\(([^)]+)\)")

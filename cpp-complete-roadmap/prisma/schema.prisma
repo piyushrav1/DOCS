@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model CurriculumVersion {
+  id         String   @id @default(cuid())
+  version    String   @unique
+  checksum   String
+  isActive   Boolean  @default(false)
+  importedAt DateTime @default(now())
+}
+
